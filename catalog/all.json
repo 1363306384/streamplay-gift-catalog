@@ -582,6 +582,12 @@
     "image": "gift-33920.webp"
   },
   {
+    "giftId": "197394",
+    "name": "ساشا المزدانة",
+    "points": 1,
+    "image": "gift-197394.webp"
+  },
+  {
     "giftId": "25037",
     "name": "صقر الدخلي",
     "points": 1,
@@ -6102,6 +6108,12 @@
     "image": "ai-76981.webp"
   },
   {
+    "giftId": "88945",
+    "name": "Ain't No Holly's",
+    "points": 1,
+    "image": "ain-t-no-holly-s-88945.webp"
+  },
+  {
     "giftId": "1141223",
     "name": "Alba Glow",
     "points": 1,
@@ -6588,6 +6600,12 @@
     "image": "basketball-6926.webp"
   },
   {
+    "giftId": "700548",
+    "name": "Baza",
+    "points": 1,
+    "image": "baza-700548.webp"
+  },
+  {
     "giftId": "140095",
     "name": "Bé Hoả",
     "points": 1,
@@ -6610,6 +6628,12 @@
     "name": "Beijo de Leão",
     "points": 1,
     "image": "beijo-de-leao-90812.webp"
+  },
+  {
+    "giftId": "43951",
+    "name": "BENNYLIVE TEAM",
+    "points": 1,
+    "image": "bennylive-team-43951.webp"
   },
   {
     "giftId": "177887",
@@ -6928,6 +6952,12 @@
     "name": "Capri Charme",
     "points": 1,
     "image": "capri-charme-92497.webp"
+  },
+  {
+    "giftId": "377544",
+    "name": "Captain D",
+    "points": 1,
+    "image": "captain-d-377544.webp"
   },
   {
     "giftId": "350500",
@@ -7692,6 +7722,12 @@
     "image": "ella-bloom-1350533.webp"
   },
   {
+    "giftId": "45646",
+    "name": "Elodie Rose",
+    "points": 1,
+    "image": "elodie-rose-45646.webp"
+  },
+  {
     "giftId": "132235",
     "name": "Emre Legends",
     "points": 1,
@@ -8100,6 +8136,12 @@
     "image": "georgiana-inimi-48585.webp"
   },
   {
+    "giftId": "22736",
+    "name": "Georgie Bandana",
+    "points": 1,
+    "image": "georgie-bandana-22736.webp"
+  },
+  {
     "giftId": "98685",
     "name": "German",
     "points": 1,
@@ -8304,6 +8346,12 @@
     "image": "hanoracul-mov-27086.webp"
   },
   {
+    "giftId": "179699",
+    "name": "Harry HJX",
+    "points": 1,
+    "image": "harry-hjx-179699.webp"
+  },
+  {
     "giftId": "7073",
     "name": "Harvest Festival",
     "points": 1,
@@ -8344,6 +8392,12 @@
     "name": "Heart Puff",
     "points": 1,
     "image": "heart-puff-1316469.webp"
+  },
+  {
+    "giftId": "1311365",
+    "name": "Heart VIP",
+    "points": 1,
+    "image": "heart-vip-1311365.webp"
   },
   {
     "giftId": "30536",
@@ -8460,6 +8514,12 @@
     "image": "il-nik-266221.webp"
   },
   {
+    "giftId": "414477",
+    "name": "Imortal Hawk",
+    "points": 1,
+    "image": "imortal-hawk-414477.webp"
+  },
+  {
     "giftId": "30032",
     "name": "Încredere de Campion",
     "points": 1,
@@ -8536,6 +8596,12 @@
     "name": "Jaguara McQueen",
     "points": 1,
     "image": "jaguara-mcqueen-31824.webp"
+  },
+  {
+    "giftId": "240747",
+    "name": "Jaji Anděl",
+    "points": 1,
+    "image": "jaji-andel-240747.webp"
   },
   {
     "giftId": "43761",
@@ -8698,6 +8764,18 @@
     "name": "Kalej Shock",
     "points": 1,
     "image": "kalej-shock-1461940.webp"
+  },
+  {
+    "giftId": "37223",
+    "name": "Kamil Wiśnia",
+    "points": 1,
+    "image": "kamil-wisnia-37223.webp"
+  },
+  {
+    "giftId": "61011",
+    "name": "Kando XTeam",
+    "points": 1,
+    "image": "kando-xteam-61011.webp"
   },
   {
     "giftId": "49912",
@@ -9348,6 +9426,18 @@
     "image": "mamma-mia-16111.webp"
   },
   {
+    "giftId": "47710",
+    "name": "Mâncăcioși Veseli",
+    "points": 1,
+    "image": "mancaciosi-veseli-47710.webp"
+  },
+  {
+    "giftId": "49751",
+    "name": "Mani Peace",
+    "points": 1,
+    "image": "mani-peace-49751.webp"
+  },
+  {
     "giftId": "12875",
     "name": "Maple Leaf",
     "points": 1,
@@ -9502,6 +9592,12 @@
     "name": "Meatball Pup",
     "points": 1,
     "image": "meatball-pup-64749.webp"
+  },
+  {
+    "giftId": "108644",
+    "name": "Megwan",
+    "points": 1,
+    "image": "megwan-108644.webp"
   },
   {
     "giftId": "459285",
@@ -9664,6 +9760,12 @@
     "name": "Miškin smiech",
     "points": 1,
     "image": "miskin-smiech-30153.webp"
+  },
+  {
+    "giftId": "68221",
+    "name": "Miyo Felina",
+    "points": 1,
+    "image": "miyo-felina-68221.webp"
   },
   {
     "giftId": "38555",
@@ -10926,6 +11028,12 @@
     "image": "sguardo-ombra-22047.webp"
   },
   {
+    "giftId": "36977",
+    "name": "SHA Rose",
+    "points": 1,
+    "image": "sha-rose-36977.webp"
+  },
+  {
     "giftId": "19802",
     "name": "Shae DNA",
     "points": 1,
@@ -11278,6 +11386,12 @@
     "name": "Street Legend",
     "points": 1,
     "image": "street-legend-32342.webp"
+  },
+  {
+    "giftId": "26488",
+    "name": "Strenge Lehrerin",
+    "points": 1,
+    "image": "strenge-lehrerin-26488.webp"
   },
   {
     "giftId": "99226",
@@ -11700,6 +11814,12 @@
     "image": "tom-the-tomato-16379.webp"
   },
   {
+    "giftId": "107168",
+    "name": "Tony",
+    "points": 1,
+    "image": "tony-107168.webp"
+  },
+  {
     "giftId": "1345069",
     "name": "Tooth",
     "points": 1,
@@ -11782,6 +11902,12 @@
     "name": "Tropa do Taspio",
     "points": 1,
     "image": "tropa-do-taspio-1022728.webp"
+  },
+  {
+    "giftId": "103475",
+    "name": "Tropa Gusta",
+    "points": 1,
+    "image": "tropa-gusta-103475.webp"
   },
   {
     "giftId": "271210",
