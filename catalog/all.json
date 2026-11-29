@@ -558,6 +558,12 @@
     "image": "gift-1035752.webp"
   },
   {
+    "giftId": "1111356",
+    "name": "حنين الزهراني",
+    "points": 1,
+    "image": "gift-1111356.webp"
+  },
+  {
     "giftId": "879078",
     "name": "دموع دافئة",
     "points": 1,
@@ -4896,6 +4902,12 @@
     "image": "arcane-card-15464.webp"
   },
   {
+    "giftId": "1493154",
+    "name": "Bolt's Lightning",
+    "points": 5000,
+    "image": "bolt-s-lightning-1493154.webp"
+  },
+  {
     "giftId": "17713",
     "name": "Community Power",
     "points": 5000,
@@ -5280,6 +5292,12 @@
     "image": "you-are-wanted-1402980.webp"
   },
   {
+    "giftId": "1493155",
+    "name": "Blazing Impact",
+    "points": 10000,
+    "image": "blazing-impact-1493155.webp"
+  },
+  {
     "giftId": "973132",
     "name": "Crystal Rod",
     "points": 10000,
@@ -5350,6 +5368,12 @@
     "name": "Red Lightning",
     "points": 12000,
     "image": "red-lightning-8419.webp"
+  },
+  {
+    "giftId": "1544955",
+    "name": "Yala UAE",
+    "points": 12000,
+    "image": "yala-uae-1544955.webp"
   },
   {
     "giftId": "127022",
@@ -5860,6 +5884,12 @@
     "name": "LIVE Legends",
     "points": 29999,
     "image": "live-legends-15438.webp"
+  },
+  {
+    "giftId": "1493156",
+    "name": "Majestic Genesis",
+    "points": 29999,
+    "image": "majestic-genesis-1493156.webp"
   },
   {
     "giftId": "1514427",
@@ -7410,6 +7440,12 @@
     "image": "dannnn-505025.webp"
   },
   {
+    "giftId": "27581",
+    "name": "Dano Roz",
+    "points": 1,
+    "image": "dano-roz-27581.webp"
+  },
+  {
     "giftId": "23375",
     "name": "Dante Universe",
     "points": 1,
@@ -8242,6 +8278,12 @@
     "name": "Gorgor Ogaden",
     "points": 1,
     "image": "gorgor-ogaden-196835.webp"
+  },
+  {
+    "giftId": "1261638",
+    "name": "Gorilla Fam",
+    "points": 1,
+    "image": "gorilla-fam-1261638.webp"
   },
   {
     "giftId": "289018",
@@ -10050,6 +10092,12 @@
     "image": "ninnin-37741.webp"
   },
   {
+    "giftId": "39918",
+    "name": "Nino Mahakama",
+    "points": 1,
+    "image": "nino-mahakama-39918.webp"
+  },
+  {
     "giftId": "283069",
     "name": "Noah Flex",
     "points": 1,
@@ -10312,6 +10360,12 @@
     "name": "Pescador",
     "points": 1,
     "image": "pescador-30733.webp"
+  },
+  {
+    "giftId": "33675",
+    "name": "PhiLLsCommunity",
+    "points": 1,
+    "image": "phillscommunity-33675.webp"
   },
   {
     "giftId": "85952",
@@ -10600,6 +10654,12 @@
     "name": "Queen Cherryz",
     "points": 1,
     "image": "queen-cherryz-113054.webp"
+  },
+  {
+    "giftId": "117624",
+    "name": "Queen dalia",
+    "points": 1,
+    "image": "queen-dalia-117624.webp"
   },
   {
     "giftId": "800638",
@@ -11728,6 +11788,12 @@
     "name": "Tennis Love",
     "points": 1,
     "image": "tennis-love-230831.webp"
+  },
+  {
+    "giftId": "931506",
+    "name": "Teo Suave",
+    "points": 1,
+    "image": "teo-suave-931506.webp"
   },
   {
     "giftId": "570954",
@@ -13642,6 +13708,12 @@
     "name": "ぼくリス大筆",
     "points": 1,
     "image": "gift-36774.webp"
+  },
+  {
+    "giftId": "30036",
+    "name": "まんぷくるみ",
+    "points": 1,
+    "image": "gift-30036.webp"
   },
   {
     "giftId": "20517",
@@ -16906,6 +16978,12 @@
     "name": "志士隊の誓い",
     "points": 199,
     "image": "gift-1326953.webp"
+  },
+  {
+    "giftId": "1328998",
+    "name": "超くるみ",
+    "points": 199,
+    "image": "gift-1328998.webp"
   },
   {
     "giftId": "12700",
