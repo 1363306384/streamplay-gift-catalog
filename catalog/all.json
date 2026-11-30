@@ -306,6 +306,12 @@
     "image": "mantap-1167779.webp"
   },
   {
+    "giftId": "1530137",
+    "name": "Maple Leaf",
+    "points": 1,
+    "image": "maple-leaf-1530137.webp"
+  },
+  {
     "giftId": "1485527",
     "name": "Maro Wave",
     "points": 1,
@@ -636,6 +642,12 @@
     "image": "gift-110637.webp"
   },
   {
+    "giftId": "42928",
+    "name": "قبعة الشيخة",
+    "points": 1,
+    "image": "gift-42928.webp"
+  },
+  {
     "giftId": "671758",
     "name": "قبعة الهيبة",
     "points": 1,
@@ -826,6 +838,12 @@
     "name": "Courage potion",
     "points": 10,
     "image": "courage-potion-1143818.webp"
+  },
+  {
+    "giftId": "1530138",
+    "name": "Crying banana",
+    "points": 10,
+    "image": "crying-banana-1530138.webp"
   },
   {
     "giftId": "1499231",
@@ -1906,6 +1924,12 @@
     "name": "Rose Hand",
     "points": 199,
     "image": "rose-hand-17004.webp"
+  },
+  {
+    "giftId": "11539",
+    "name": "Shiba Inu",
+    "points": 199,
+    "image": "shiba-inu-11539.webp"
   },
   {
     "giftId": "17589",
@@ -3810,6 +3834,12 @@
     "image": "which-bro-1402975.webp"
   },
   {
+    "giftId": "1530141",
+    "name": "Curry Table",
+    "points": 800,
+    "image": "curry-table-1530141.webp"
+  },
+  {
     "giftId": "118817",
     "name": "Epic Pianist",
     "points": 800,
@@ -4390,6 +4420,12 @@
     "name": "Mystery Firework",
     "points": 1999,
     "image": "mystery-firework-7529.webp"
+  },
+  {
+    "giftId": "1530142",
+    "name": "Onsen Capybara",
+    "points": 1999,
+    "image": "onsen-capybara-1530142.webp"
   },
   {
     "giftId": "1501078",
@@ -5248,6 +5284,12 @@
     "name": "Star Throne",
     "points": 7999,
     "image": "star-throne-8420.webp"
+  },
+  {
+    "giftId": "1530143",
+    "name": "Summer Fuji Mountain",
+    "points": 7999,
+    "image": "summer-fuji-mountain-1530143.webp"
   },
   {
     "giftId": "15048",
@@ -6664,6 +6706,12 @@
     "name": "BENNYLIVE TEAM",
     "points": 1,
     "image": "bennylive-team-43951.webp"
+  },
+  {
+    "giftId": "24287",
+    "name": "Beto Soñador",
+    "points": 1,
+    "image": "beto-sonador-24287.webp"
   },
   {
     "giftId": "177887",
@@ -8388,6 +8436,12 @@
     "image": "hanoracul-mov-27086.webp"
   },
   {
+    "giftId": "1530106",
+    "name": "Happy Mother's Day",
+    "points": 1,
+    "image": "happy-mother-s-day-1530106.webp"
+  },
+  {
     "giftId": "179699",
     "name": "Harry HJX",
     "points": 1,
@@ -8922,6 +8976,12 @@
     "image": "king-family-1440735.webp"
   },
   {
+    "giftId": "133384",
+    "name": "Kingston Wura",
+    "points": 1,
+    "image": "kingston-wura-133384.webp"
+  },
+  {
     "giftId": "1448921",
     "name": "Klaudia Glow",
     "points": 1,
@@ -9316,6 +9376,12 @@
     "name": "Love Letter",
     "points": 1,
     "image": "love-letter-1514410.webp"
+  },
+  {
+    "giftId": "1530103",
+    "name": "Love potion",
+    "points": 1,
+    "image": "love-potion-1530103.webp"
   },
   {
     "giftId": "550033",
@@ -10176,6 +10242,12 @@
     "image": "ogorek-pop-1125076.webp"
   },
   {
+    "giftId": "22640",
+    "name": "Olhar Destemido",
+    "points": 1,
+    "image": "olhar-destemido-22640.webp"
+  },
+  {
     "giftId": "38801",
     "name": "OMG and KRIS",
     "points": 1,
@@ -10396,6 +10468,12 @@
     "name": "Pink Benson",
     "points": 1,
     "image": "pink-benson-48408.webp"
+  },
+  {
+    "giftId": "1530105",
+    "name": "Pink Heart",
+    "points": 1,
+    "image": "pink-heart-1530105.webp"
   },
   {
     "giftId": "34339",
@@ -11272,6 +11350,12 @@
     "name": "SongTeam 스타",
     "points": 1,
     "image": "songteam-48321.webp"
+  },
+  {
+    "giftId": "1246620",
+    "name": "Sonia",
+    "points": 1,
+    "image": "sonia-1246620.webp"
   },
   {
     "giftId": "57547",
@@ -13248,6 +13332,12 @@
     "image": "gift-28537.webp"
   },
   {
+    "giftId": "89653",
+    "name": "안나뷰",
+    "points": 1,
+    "image": "gift-89653.webp"
+  },
+  {
     "giftId": "117796",
     "name": "안정훈 배우",
     "points": 1,
@@ -13470,6 +13560,12 @@
     "image": "gift-56225.webp"
   },
   {
+    "giftId": "37314",
+    "name": "포근한 힐링 마스코트",
+    "points": 1,
+    "image": "gift-37314.webp"
+  },
+  {
     "giftId": "1180591",
     "name": "포도포동",
     "points": 1,
@@ -13662,6 +13758,12 @@
     "image": "gift-19698.webp"
   },
   {
+    "giftId": "35480",
+    "name": "のえかわちい",
+    "points": 1,
+    "image": "gift-35480.webp"
+  },
+  {
     "giftId": "22884",
     "name": "はちゃんのうさぎ",
     "points": 1,
@@ -13828,6 +13930,18 @@
     "name": "安室日记",
     "points": 1,
     "image": "gift-31408.webp"
+  },
+  {
+    "giftId": "30311",
+    "name": "小豬開懷",
+    "points": 1,
+    "image": "gift-30311.webp"
+  },
+  {
+    "giftId": "126997",
+    "name": "掌心渃娜",
+    "points": 1,
+    "image": "gift-126997.webp"
   },
   {
     "giftId": "29855",
@@ -15814,6 +15928,12 @@
     "name": "Best Movie",
     "points": 199,
     "image": "best-movie-60922.webp"
+  },
+  {
+    "giftId": "1542451",
+    "name": "Best Movie",
+    "points": 199,
+    "image": "best-movie-1542451.webp"
   },
   {
     "giftId": "17754",
@@ -21384,6 +21504,12 @@
     "image": "shining-stage-1516337.webp"
   },
   {
+    "giftId": "1542449",
+    "name": "Victory Trophy",
+    "points": 2999,
+    "image": "victory-trophy-1542449.webp"
+  },
+  {
     "giftId": "1064204",
     "name": "Balloon and Dart",
     "points": 3000,
@@ -21894,6 +22020,12 @@
     "image": "pink-star-gun-32362.webp"
   },
   {
+    "giftId": "1530107",
+    "name": "Pink Star Gun",
+    "points": 5000,
+    "image": "pink-star-gun-1530107.webp"
+  },
+  {
     "giftId": "1509193",
     "name": "Raya Vibes",
     "points": 5000,
@@ -22368,6 +22500,12 @@
     "image": "wealth-haven-12739.webp"
   },
   {
+    "giftId": "1544624",
+    "name": "Sagittarius",
+    "points": 9999,
+    "image": "sagittarius-1544624.webp"
+  },
+  {
     "giftId": "18369",
     "name": "Santa Town",
     "points": 9999,
@@ -22636,6 +22774,12 @@
     "name": "Summer Pass XL",
     "points": 13500,
     "image": "summer-pass-xl-15542.webp"
+  },
+  {
+    "giftId": "1542448",
+    "name": "Summer Pass XL",
+    "points": 13500,
+    "image": "summer-pass-xl-1542448.webp"
   },
   {
     "giftId": "17065",
@@ -23092,6 +23236,12 @@
     "name": "throne",
     "points": 20000,
     "image": "throne-1276914.webp"
+  },
+  {
+    "giftId": "1542450",
+    "name": "Throne",
+    "points": 20000,
+    "image": "throne-1542450.webp"
   },
   {
     "giftId": "1264190",

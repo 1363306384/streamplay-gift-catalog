@@ -411,6 +411,16 @@
   },
   {
     "giftIds": [
+      "1530137",
+      "12875",
+      "947618"
+    ],
+    "name": "Maple Leaf",
+    "points": 1,
+    "image": "maple-leaf-1530137.webp"
+  },
+  {
+    "giftIds": [
       "1485527"
     ],
     "name": "Maro Wave",
@@ -853,6 +863,14 @@
   },
   {
     "giftIds": [
+      "42928"
+    ],
+    "name": "قبعة الشيخة",
+    "points": 1,
+    "image": "gift-42928.webp"
+  },
+  {
+    "giftIds": [
       "671758"
     ],
     "name": "قبعة الهيبة",
@@ -1106,6 +1124,14 @@
     "name": "Courage potion",
     "points": 10,
     "image": "courage-potion-1143818.webp"
+  },
+  {
+    "giftIds": [
+      "1530138"
+    ],
+    "name": "Crying banana",
+    "points": 10,
+    "image": "crying-banana-1530138.webp"
   },
   {
     "giftIds": [
@@ -2597,6 +2623,15 @@
     "name": "Rose Hand",
     "points": 199,
     "image": "rose-hand-16896.webp"
+  },
+  {
+    "giftIds": [
+      "11539",
+      "7839"
+    ],
+    "name": "Shiba Inu",
+    "points": 199,
+    "image": "shiba-inu-11539.webp"
   },
   {
     "giftIds": [
@@ -5263,6 +5298,14 @@
   },
   {
     "giftIds": [
+      "1530141"
+    ],
+    "name": "Curry Table",
+    "points": 800,
+    "image": "curry-table-1530141.webp"
+  },
+  {
+    "giftIds": [
       "118817"
     ],
     "name": "Epic Pianist",
@@ -6061,6 +6104,14 @@
     "name": "Mystery Firework",
     "points": 1999,
     "image": "mystery-firework-7529.webp"
+  },
+  {
+    "giftIds": [
+      "1530142"
+    ],
+    "name": "Onsen Capybara",
+    "points": 1999,
+    "image": "onsen-capybara-1530142.webp"
   },
   {
     "giftIds": [
@@ -7204,6 +7255,14 @@
     "name": "Star Throne",
     "points": 7999,
     "image": "star-throne-7764.webp"
+  },
+  {
+    "giftIds": [
+      "1530143"
+    ],
+    "name": "Summer Fuji Mountain",
+    "points": 7999,
+    "image": "summer-fuji-mountain-1530143.webp"
   },
   {
     "giftIds": [
@@ -9075,6 +9134,14 @@
     "name": "BENNYLIVE TEAM",
     "points": 1,
     "image": "bennylive-team-43951.webp"
+  },
+  {
+    "giftIds": [
+      "24287"
+    ],
+    "name": "Beto Soñador",
+    "points": 1,
+    "image": "beto-sonador-24287.webp"
   },
   {
     "giftIds": [
@@ -11317,6 +11384,14 @@
   },
   {
     "giftIds": [
+      "1530106"
+    ],
+    "name": "Happy Mother's Day",
+    "points": 1,
+    "image": "happy-mother-s-day-1530106.webp"
+  },
+  {
+    "giftIds": [
       "179699"
     ],
     "name": "Harry HJX",
@@ -11994,6 +12069,14 @@
   },
   {
     "giftIds": [
+      "133384"
+    ],
+    "name": "Kingston Wura",
+    "points": 1,
+    "image": "kingston-wura-133384.webp"
+  },
+  {
+    "giftIds": [
       "1448921"
     ],
     "name": "Klaudia Glow",
@@ -12500,6 +12583,14 @@
   },
   {
     "giftIds": [
+      "1530103"
+    ],
+    "name": "Love potion",
+    "points": 1,
+    "image": "love-potion-1530103.webp"
+  },
+  {
+    "giftIds": [
       "550033"
     ],
     "name": "LOVLLYGIRL",
@@ -12713,15 +12804,6 @@
     "name": "Mani Peace",
     "points": 1,
     "image": "mani-peace-49751.webp"
-  },
-  {
-    "giftIds": [
-      "12875",
-      "947618"
-    ],
-    "name": "Maple Leaf",
-    "points": 1,
-    "image": "maple-leaf-12875.webp"
   },
   {
     "giftIds": [
@@ -13630,6 +13712,14 @@
   },
   {
     "giftIds": [
+      "22640"
+    ],
+    "name": "Olhar Destemido",
+    "points": 1,
+    "image": "olhar-destemido-22640.webp"
+  },
+  {
+    "giftIds": [
       "38801"
     ],
     "name": "OMG and KRIS",
@@ -13923,6 +14013,14 @@
     "name": "Pink Benson",
     "points": 1,
     "image": "pink-benson-48408.webp"
+  },
+  {
+    "giftIds": [
+      "1530105"
+    ],
+    "name": "Pink Heart",
+    "points": 1,
+    "image": "pink-heart-1530105.webp"
   },
   {
     "giftIds": [
@@ -15047,6 +15145,14 @@
     "name": "SongTeam 스타",
     "points": 1,
     "image": "songteam-48321.webp"
+  },
+  {
+    "giftIds": [
+      "1246620"
+    ],
+    "name": "Sonia",
+    "points": 1,
+    "image": "sonia-1246620.webp"
   },
   {
     "giftIds": [
@@ -17661,6 +17767,14 @@
   },
   {
     "giftIds": [
+      "89653"
+    ],
+    "name": "안나뷰",
+    "points": 1,
+    "image": "gift-89653.webp"
+  },
+  {
+    "giftIds": [
       "117796"
     ],
     "name": "안정훈 배우",
@@ -17957,6 +18071,14 @@
   },
   {
     "giftIds": [
+      "37314"
+    ],
+    "name": "포근한 힐링 마스코트",
+    "points": 1,
+    "image": "gift-37314.webp"
+  },
+  {
+    "giftIds": [
       "1180591"
     ],
     "name": "포도포동",
@@ -18213,6 +18335,14 @@
   },
   {
     "giftIds": [
+      "35480"
+    ],
+    "name": "のえかわちい",
+    "points": 1,
+    "image": "gift-35480.webp"
+  },
+  {
+    "giftIds": [
       "22884"
     ],
     "name": "はちゃんのうさぎ",
@@ -18434,6 +18564,22 @@
     "name": "安室日记",
     "points": 1,
     "image": "gift-31408.webp"
+  },
+  {
+    "giftIds": [
+      "30311"
+    ],
+    "name": "小豬開懷",
+    "points": 1,
+    "image": "gift-30311.webp"
+  },
+  {
+    "giftIds": [
+      "126997"
+    ],
+    "name": "掌心渃娜",
+    "points": 1,
+    "image": "gift-126997.webp"
   },
   {
     "giftIds": [
@@ -20465,7 +20611,8 @@
   },
   {
     "giftIds": [
-      "60922"
+      "60922",
+      "1542451"
     ],
     "name": "Best Movie",
     "points": 199,
@@ -20955,14 +21102,6 @@
     "name": "Sending positivity",
     "points": 199,
     "image": "sending-positivity-8600.webp"
-  },
-  {
-    "giftIds": [
-      "7839"
-    ],
-    "name": "Shiba Inu",
-    "points": 199,
-    "image": "shiba-inu-7839.webp"
   },
   {
     "giftIds": [
@@ -24337,6 +24476,14 @@
   },
   {
     "giftIds": [
+      "1542449"
+    ],
+    "name": "Victory Trophy",
+    "points": 2999,
+    "image": "victory-trophy-1542449.webp"
+  },
+  {
+    "giftIds": [
       "1064204"
     ],
     "name": "Balloon and Dart",
@@ -24830,7 +24977,8 @@
   },
   {
     "giftIds": [
-      "32362"
+      "32362",
+      "1530107"
     ],
     "name": "Pink Star Gun",
     "points": 5000,
@@ -25300,6 +25448,14 @@
   },
   {
     "giftIds": [
+      "1544624"
+    ],
+    "name": "Sagittarius",
+    "points": 9999,
+    "image": "sagittarius-1544624.webp"
+  },
+  {
+    "giftIds": [
       "18369"
     ],
     "name": "Santa Town",
@@ -25599,7 +25755,8 @@
   },
   {
     "giftIds": [
-      "15542"
+      "15542",
+      "1542448"
     ],
     "name": "Summer Pass XL",
     "points": 13500,
@@ -26084,6 +26241,14 @@
     "name": "throne",
     "points": 20000,
     "image": "throne-1276914.webp"
+  },
+  {
+    "giftIds": [
+      "1542450"
+    ],
+    "name": "Throne",
+    "points": 20000,
+    "image": "throne-1542450.webp"
   },
   {
     "giftIds": [
