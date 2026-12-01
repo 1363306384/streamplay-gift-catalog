@@ -8752,6 +8752,14 @@
   },
   {
     "giftIds": [
+      "59130"
+    ],
+    "name": "Anno",
+    "points": 1,
+    "image": "anno-59130.webp"
+  },
+  {
+    "giftIds": [
       "46131"
     ],
     "name": "Anthony Galáctico",
@@ -9735,6 +9743,14 @@
     "name": "CHINO",
     "points": 1,
     "image": "chino-288752.webp"
+  },
+  {
+    "giftIds": [
+      "19684"
+    ],
+    "name": "Chris T",
+    "points": 1,
+    "image": "chris-t-19684.webp"
   },
   {
     "giftIds": [
@@ -11909,6 +11925,14 @@
   },
   {
     "giftIds": [
+      "20647"
+    ],
+    "name": "kabiスター",
+    "points": 1,
+    "image": "kabi-20647.webp"
+  },
+  {
+    "giftIds": [
       "1461940"
     ],
     "name": "Kalej Shock",
@@ -12170,6 +12194,14 @@
     "name": "LA DEA Bionda",
     "points": 1,
     "image": "la-dea-bionda-23318.webp"
+  },
+  {
+    "giftIds": [
+      "980874"
+    ],
+    "name": "La Pulpiza",
+    "points": 1,
+    "image": "la-pulpiza-980874.webp"
   },
   {
     "giftIds": [
@@ -12780,6 +12812,14 @@
     "name": "Mamba Neagră",
     "points": 1,
     "image": "mamba-neagra-44161.webp"
+  },
+  {
+    "giftIds": [
+      "1269373"
+    ],
+    "name": "Mameli",
+    "points": 1,
+    "image": "mameli-1269373.webp"
   },
   {
     "giftIds": [
@@ -14259,6 +14299,14 @@
   },
   {
     "giftIds": [
+      "1544957"
+    ],
+    "name": "Pumpkin",
+    "points": 1,
+    "image": "pumpkin-1544957.webp"
+  },
+  {
+    "giftIds": [
       "17568"
     ],
     "name": "Pumpkin Pie",
@@ -14368,6 +14416,14 @@
     "name": "Radiant Luck",
     "points": 1,
     "image": "radiant-luck-19568.webp"
+  },
+  {
+    "giftIds": [
+      "58907"
+    ],
+    "name": "Radosna Rozrabiaka",
+    "points": 1,
+    "image": "radosna-rozrabiaka-58907.webp"
   },
   {
     "giftIds": [
@@ -15097,6 +15153,14 @@
     "name": "Smoothie",
     "points": 1,
     "image": "smoothie-17234.webp"
+  },
+  {
+    "giftIds": [
+      "1534133"
+    ],
+    "name": "Snowy Heart",
+    "points": 1,
+    "image": "snowy-heart-1534133.webp"
   },
   {
     "giftIds": [
@@ -18335,6 +18399,14 @@
   },
   {
     "giftIds": [
+      "170302"
+    ],
+    "name": "なつのささやき",
+    "points": 1,
+    "image": "gift-170302.webp"
+  },
+  {
+    "giftIds": [
       "35480"
     ],
     "name": "のえかわちい",
@@ -18604,6 +18676,14 @@
     "name": "村長の余裕",
     "points": 1,
     "image": "gift-29770.webp"
+  },
+  {
+    "giftIds": [
+      "137215"
+    ],
+    "name": "桃家军",
+    "points": 1,
+    "image": "gift-137215.webp"
   },
   {
     "giftIds": [
@@ -21239,6 +21319,22 @@
   },
   {
     "giftIds": [
+      "1326462"
+    ],
+    "name": "TRAIN GANG",
+    "points": 199,
+    "image": "train-gang-1326462.webp"
+  },
+  {
+    "giftIds": [
+      "1316342"
+    ],
+    "name": "Tt桃家军",
+    "points": 199,
+    "image": "tt-1316342.webp"
+  },
+  {
+    "giftIds": [
       "10216"
     ],
     "name": "Tyubeteika",
@@ -21628,6 +21724,14 @@
     "name": "PK Paw Bump",
     "points": 249,
     "image": "pk-paw-bump-1487486.webp"
+  },
+  {
+    "giftIds": [
+      "1534132"
+    ],
+    "name": "Snowy Penguin",
+    "points": 249,
+    "image": "snowy-penguin-1534132.webp"
   },
   {
     "giftIds": [
@@ -22768,6 +22872,14 @@
   },
   {
     "giftIds": [
+      "1534131"
+    ],
+    "name": "Snowy Seal",
+    "points": 500,
+    "image": "snowy-seal-1534131.webp"
+  },
+  {
+    "giftIds": [
       "1487487"
     ],
     "name": "Spark Ring Fire",
@@ -22895,6 +23007,14 @@
     "name": "BKB Ring",
     "points": 600,
     "image": "bkb-ring-1529436.webp"
+  },
+  {
+    "giftIds": [
+      "1544956"
+    ],
+    "name": "Kitty's Marmalade",
+    "points": 600,
+    "image": "kitty-s-marmalade-1544956.webp"
   },
   {
     "giftIds": [
@@ -24043,6 +24163,14 @@
   },
   {
     "giftIds": [
+      "1544958"
+    ],
+    "name": "Duden Waterfalls",
+    "points": 2000,
+    "image": "duden-waterfalls-1544958.webp"
+  },
+  {
+    "giftIds": [
       "1428273"
     ],
     "name": "Hot Churrasco",
@@ -24473,6 +24601,14 @@
     "name": "Shining Stage",
     "points": 2999,
     "image": "shining-stage-1516337.webp"
+  },
+  {
+    "giftIds": [
+      "1534130"
+    ],
+    "name": "Snowy Lynx",
+    "points": 2999,
+    "image": "snowy-lynx-1534130.webp"
   },
   {
     "giftIds": [
@@ -25212,6 +25348,14 @@
     "name": "Irasutoya Family",
     "points": 6999,
     "image": "irasutoya-family-1525608.webp"
+  },
+  {
+    "giftIds": [
+      "1534129"
+    ],
+    "name": "Snowy Bear",
+    "points": 6999,
+    "image": "snowy-bear-1534129.webp"
   },
   {
     "giftIds": [
@@ -26152,6 +26296,14 @@
     "name": "Diamond flight",
     "points": 18000,
     "image": "diamond-flight-8708.webp"
+  },
+  {
+    "giftIds": [
+      "1534128"
+    ],
+    "name": "Snowy Reindeer",
+    "points": 18000,
+    "image": "snowy-reindeer-1534128.webp"
   },
   {
     "giftIds": [
