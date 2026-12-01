@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "version": 74,
-  "updatedAt": "2026-12-01T02:38:00.584Z",
+  "version": 75,
+  "updatedAt": "2026-12-01T18:34:20.678Z",
   "scope": "worldwide-reference",
   "catalog": {
     "path": "catalog/all.json",
@@ -47,6 +47,6 @@
   },
   "studioCatalog": {
     "path": "catalog/studio.json",
-    "sha256": "051e791b90f9440b9a5e3944f037258530b06ddc6afb74b5652709d53e4b795c"
+    "sha256": "8ba9f4e7a384b02326de80866afabc79b6ea4ff952cd50ff5c1c49b79b960778"
   }
 }

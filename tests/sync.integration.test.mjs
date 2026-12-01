@@ -129,11 +129,12 @@ test('Studio index publishes exact regional membership with one manifest revisio
   const validate = () => spawnSync(process.execPath, ['scripts/validate.mjs', '--require-studio-catalog'], {
     cwd: f.root, encoding: 'utf8'
   });
-  const generate = async (baseVersion, jpIds) => {
+  const generate = async (baseVersion, jpIds, usIds = ['3']) => {
     const source = path.join(f.root, 'regional-fixture.json');
     await fs.writeFile(source, JSON.stringify([
       { country: 'AE', valid: true, gifts: [2, 9, 2].map(id => ({ id })) },
-      { country: 'JP', valid: true, gifts: jpIds.map(id => ({ id })) }
+      { country: 'JP', valid: true, gifts: jpIds.map(id => ({ id })) },
+      { country: 'US', valid: true, gifts: usIds.map(id => ({ id })) }
     ]));
     return spawnSync(process.execPath, ['scripts/regional-catalogs.mjs', `--source=${source}`], {
       cwd: f.root, encoding: 'utf8', env: { GIFT_CATALOG_BASE_VERSION: String(baseVersion) }
@@ -149,9 +150,10 @@ test('Studio index publishes exact regional membership with one manifest revisio
   assert.equal(first.version, 1);
   assert.deepEqual(first.studioCatalog, { path: 'catalog/studio.json', sha256: checksum(indexText) });
   assert.deepEqual(JSON.parse(indexText), {
-    schemaVersion: 1, groups: [['1', '2'], ['3']], regions: { AE: ['2'], JP: ['1', '3'] }
+    schemaVersion: 1, groups: [['1', '2'], ['3']], regions: { AE: ['2'], JP: ['1', '3'], US: ['3'] }
   });
   assert.deepEqual(JSON.parse(await f.read('catalog/ae.json'))[0].giftIds, ['2', '1']);
+  assert.deepEqual(JSON.parse(await f.read('catalog/us.json')).map(group => group.giftIds), [['3'], ['1', '2']]);
   assert.equal(validate().status, 0);
 
   assert.equal((await generate(1, ['1', '3', '1'])).status, 0);
@@ -162,7 +164,9 @@ test('Studio index publishes exact regional membership with one manifest revisio
     assert.deepEqual(await manifest(), first);
   }
 
-  assert.equal((await generate(1, ['1'])).status, 0);
+  assert.notEqual((await generate(1, ['1', '3'], [])).status, 0);
+  assert.equal(await f.read('catalog/studio.json'), indexText);
+  assert.equal((await generate(1, ['1', '3'], ['2'])).status, 0);
   const regionalOnly = await manifest();
   assert.equal(regionalOnly.version, 2);
   assert.deepEqual(regionalOnly.catalog, first.catalog);

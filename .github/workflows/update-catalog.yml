@@ -57,7 +57,7 @@ jobs:
           echo "GIFT_CATALOG_BASE_VERSION=$catalog_base_version" >> "$GITHUB_ENV"
           npm run sync
 
-      - name: Generate the Studio index and grouped AE and JP catalogs
+      - name: Generate the Studio index and grouped AE, JP and US catalogs
         env:
           TIKTOOLS_API_KEY: ${{ secrets.TIKTOOLS_API_KEY }}
         run: node scripts/regional-catalogs.mjs
@@ -77,6 +77,8 @@ jobs:
           console.log(`- Gifts: ${manifest.catalog.count}`);
           console.log(`- Unique images: ${manifest.images.count}`);
           console.log(`- Priority regions: ${(manifest.ordering?.regions ?? []).join(', ')}`);
+          const studio = JSON.parse(fs.readFileSync(manifest.studioCatalog.path, 'utf8'));
+          for (const [region, ids] of Object.entries(studio.regions)) console.log(`- ${region} Studio gift IDs: ${ids.length}`);
           const ae = JSON.parse(fs.readFileSync('catalog/priority/ae.json', 'utf8'));
           console.log(`- AE gifts: ${ae.giftIds.length}`);
           console.log(`- AE snapshot time: ${ae.checkedAt ?? 'unknown'}`);
@@ -87,7 +89,7 @@ jobs:
       - name: Commit and publish changes
         if: ${{ !inputs.dry_run }}
         run: |
-          git add catalog/all.json catalog/details.json catalog/image-index.json catalog/priority/ae.json catalog/ae.json catalog/jp.json catalog/studio.json manifest.json images/
+          git add catalog/all.json catalog/details.json catalog/image-index.json catalog/priority/ae.json catalog/ae.json catalog/jp.json catalog/us.json catalog/studio.json manifest.json images/
           git diff --cached --check
           if git diff --cached --quiet; then
             echo 'Catalog unchanged; no commit needed.'

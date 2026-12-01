@@ -80,9 +80,10 @@ Actions → Update gift catalog → Run workflow 可手动更新，勾选 `dry_r
 
 - `catalog/ae.json`: UAE gift groups first, then the rest of the full catalog.
 - `catalog/jp.json`: Japan gift groups first, then the rest of the full catalog.
+- `catalog/us.json`: United States gift groups first, then the rest of the full catalog.
 
 Each entry has `giftIds` (an array, including single-ID groups), `name`, `points`, and `image`. Groups require the same exact trimmed name, coin value, and image content hash. Different prices or images remain separate. Every ID from `catalog/all.json` occurs exactly once in each export. Region membership affects order only; it never filters out an ID. Images reuse the existing `images/` directory.
 
-The six-hour update workflow regenerates these exports after the normal catalog sync. It also publishes `catalog/studio.json`, a compact index for clients using `catalog/all.json` as their source of gift data. The index contains the canonical groups ordered by price, name, and ID, and two lists of IDs observed in the AE and JP panels. Only observed IDs present in the full catalog are included. The workflow validates the index, regional exports and checksums together, and publishes them with `manifest.studioCatalog` in one commit. Existing clients can continue using the grouped regional exports.
+The six-hour update workflow regenerates these exports after the normal catalog sync. It also publishes `catalog/studio.json`, a compact index for clients using `catalog/all.json` as their source of gift data. The index contains the canonical groups ordered by price, name, and ID, and the IDs observed in each of the AE, JP and US panels. Only observed IDs present in the full catalog are included. The workflow validates the index, regional exports and checksums together, and publishes them with `manifest.studioCatalog` in one commit. Existing clients can continue using the grouped regional exports.
 
 The original manifest version in the manual sync commands keeps a combined update to one manifest revision.

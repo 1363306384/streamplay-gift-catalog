@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { serialize, checksum, id } from './catalog.mjs';
 
-const countries = ['AE', 'JP'];
+const countries = ['AE', 'JP', 'US'];
 export const studioCatalogPath = 'catalog/studio.json';
 
 export function groupedCatalog(gifts, imageHashes, regionalIds) {
