@@ -66,6 +66,14 @@
   },
   {
     "giftIds": [
+      "5612"
+    ],
+    "name": "Candy Cane",
+    "points": 1,
+    "image": "candy-cane-5612.webp"
+  },
+  {
+    "giftIds": [
       "5745"
     ],
     "name": "Cat Paws",
@@ -274,6 +282,14 @@
   },
   {
     "giftIds": [
+      "1483533"
+    ],
+    "name": "Ivory Grace",
+    "points": 1,
+    "image": "ivory-grace-1483533.webp"
+  },
+  {
+    "giftIds": [
       "20647"
     ],
     "name": "kabiスター",
@@ -430,6 +446,14 @@
   },
   {
     "giftIds": [
+      "1540258"
+    ],
+    "name": "Natsuki Glow",
+    "points": 1,
+    "image": "natsuki-glow-1540258.webp"
+  },
+  {
+    "giftIds": [
       "12202"
     ],
     "name": "Nice to meet you",
@@ -462,6 +486,14 @@
   },
   {
     "giftIds": [
+      "1483482"
+    ],
+    "name": "Power Veil",
+    "points": 1,
+    "image": "power-veil-1483482.webp"
+  },
+  {
+    "giftIds": [
       "59313"
     ],
     "name": "Red Lightning",
@@ -483,6 +515,15 @@
     "name": "SEA Shell",
     "points": 1,
     "image": "sea-shell-1347195.webp"
+  },
+  {
+    "giftIds": [
+      "1534133",
+      "1545257"
+    ],
+    "name": "Snowy Heart",
+    "points": 1,
+    "image": "snowy-heart-1534133.webp"
   },
   {
     "giftIds": [
@@ -647,6 +688,14 @@
   },
   {
     "giftIds": [
+      "25878"
+    ],
+    "name": "ご機嫌パオン",
+    "points": 1,
+    "image": "gift-25878.webp"
+  },
+  {
+    "giftIds": [
       "154046"
     ],
     "name": "さいたん",
@@ -796,14 +845,6 @@
     "name": "みら様",
     "points": 1,
     "image": "gift-68032.webp"
-  },
-  {
-    "giftIds": [
-      "22423"
-    ],
-    "name": "ミントぶぅちゃん",
-    "points": 1,
-    "image": "gift-22423.webp"
   },
   {
     "giftIds": [
@@ -3074,6 +3115,15 @@
   },
   {
     "giftIds": [
+      "1534132",
+      "1545258"
+    ],
+    "name": "Snowy Penguin",
+    "points": 249,
+    "image": "snowy-penguin-1534132.webp"
+  },
+  {
+    "giftIds": [
       "15752"
     ],
     "name": "Star Goggles",
@@ -3996,6 +4046,14 @@
   },
   {
     "giftIds": [
+      "1483534"
+    ],
+    "name": "Lightbearer",
+    "points": 399,
+    "image": "lightbearer-1483534.webp"
+  },
+  {
+    "giftIds": [
       "9825"
     ],
     "name": "Magic Rhythm",
@@ -4161,6 +4219,14 @@
     "name": "Tom's Hug",
     "points": 399,
     "image": "tom-s-hug-11181.webp"
+  },
+  {
+    "giftIds": [
+      "1483490"
+    ],
+    "name": "Vindicator",
+    "points": 399,
+    "image": "vindicator-1483490.webp"
   },
   {
     "giftIds": [
@@ -5153,6 +5219,15 @@
     "name": "Shell of a Warrior",
     "points": 500,
     "image": "shell-of-a-warrior-59882.webp"
+  },
+  {
+    "giftIds": [
+      "1534131",
+      "1545266"
+    ],
+    "name": "Snowy Seal",
+    "points": 500,
+    "image": "snowy-seal-1534131.webp"
   },
   {
     "giftIds": [
@@ -6760,6 +6835,15 @@
   },
   {
     "giftIds": [
+      "1534130",
+      "1545269"
+    ],
+    "name": "Snowy Lynx",
+    "points": 2999,
+    "image": "snowy-lynx-1534130.webp"
+  },
+  {
+    "giftIds": [
       "54726"
     ],
     "name": "Surprise Baby Mob",
@@ -6893,6 +6977,14 @@
     "name": "Go Home",
     "points": 3999,
     "image": "go-home-14544.webp"
+  },
+  {
+    "giftIds": [
+      "6099"
+    ],
+    "name": "Happy Holidays",
+    "points": 3999,
+    "image": "happy-holidays-6099.webp"
   },
   {
     "giftIds": [
@@ -7030,6 +7122,14 @@
     "name": "Sugar Whiskers",
     "points": 4918,
     "image": "sugar-whiskers-17957.webp"
+  },
+  {
+    "giftIds": [
+      "1483492"
+    ],
+    "name": "Enigmatic Creed",
+    "points": 4999,
+    "image": "enigmatic-creed-1483492.webp"
   },
   {
     "giftIds": [
@@ -7352,6 +7452,14 @@
   },
   {
     "giftIds": [
+      "13275"
+    ],
+    "name": "Christmas Tree",
+    "points": 5999,
+    "image": "christmas-tree-13275.webp"
+  },
+  {
+    "giftIds": [
       "14659"
     ],
     "name": "Devoted Heart",
@@ -7531,6 +7639,15 @@
   },
   {
     "giftIds": [
+      "1534129",
+      "1545272"
+    ],
+    "name": "Snowy Bear",
+    "points": 6999,
+    "image": "snowy-bear-1534129.webp"
+  },
+  {
+    "giftIds": [
       "57890"
     ],
     "name": "Fireworks Spectacular",
@@ -7706,6 +7823,14 @@
     "name": "Interstellar",
     "points": 10000,
     "image": "interstellar-6149.webp"
+  },
+  {
+    "giftIds": [
+      "7481"
+    ],
+    "name": "Lights On",
+    "points": 10000,
+    "image": "lights-on-7481.webp"
   },
   {
     "giftIds": [
@@ -8176,6 +8301,14 @@
   },
   {
     "giftIds": [
+      "1483535"
+    ],
+    "name": "Dawn Prince",
+    "points": 18000,
+    "image": "dawn-prince-1483535.webp"
+  },
+  {
+    "giftIds": [
       "10165"
     ],
     "name": "Diamond Flight",
@@ -8184,11 +8317,28 @@
   },
   {
     "giftIds": [
+      "1483494"
+    ],
+    "name": "Dusk Lord",
+    "points": 18000,
+    "image": "dusk-lord-1483494.webp"
+  },
+  {
+    "giftIds": [
       "1347187"
     ],
     "name": "Shell Castle",
     "points": 18000,
     "image": "shell-castle-1347187.webp"
+  },
+  {
+    "giftIds": [
+      "1534128",
+      "1545274"
+    ],
+    "name": "Snowy Reindeer",
+    "points": 18000,
+    "image": "snowy-reindeer-1534128.webp"
   },
   {
     "giftIds": [
@@ -8681,6 +8831,14 @@
     "name": "7amodyy",
     "points": 1,
     "image": "7amodyy-1531590.webp"
+  },
+  {
+    "giftIds": [
+      "175059"
+    ],
+    "name": "A A Ron Love",
+    "points": 1,
+    "image": "a-a-ron-love-175059.webp"
   },
   {
     "giftIds": [
@@ -9506,6 +9664,14 @@
     "name": "Bekir Cat",
     "points": 1,
     "image": "bekir-cat-41723.webp"
+  },
+  {
+    "giftIds": [
+      "291246"
+    ],
+    "name": "BELLa",
+    "points": 1,
+    "image": "bella-291246.webp"
   },
   {
     "giftIds": [
@@ -11539,6 +11705,14 @@
   },
   {
     "giftIds": [
+      "239558"
+    ],
+    "name": "Gianina",
+    "points": 1,
+    "image": "gianina-239558.webp"
+  },
+  {
+    "giftIds": [
       "20863"
     ],
     "name": "Giany Joker",
@@ -12045,6 +12219,14 @@
     "name": "Indho Cas",
     "points": 1,
     "image": "indho-cas-209421.webp"
+  },
+  {
+    "giftIds": [
+      "89370"
+    ],
+    "name": "Inked Leyla",
+    "points": 1,
+    "image": "inked-leyla-89370.webp"
   },
   {
     "giftIds": [
@@ -13258,6 +13440,14 @@
   },
   {
     "giftIds": [
+      "1251991"
+    ],
+    "name": "Male god",
+    "points": 1,
+    "image": "male-god-1251991.webp"
+  },
+  {
+    "giftIds": [
       "1502865"
     ],
     "name": "Małpeczki",
@@ -14056,6 +14246,14 @@
     "name": "Nicky Nightmare",
     "points": 1,
     "image": "nicky-nightmare-276748.webp"
+  },
+  {
+    "giftIds": [
+      "312985"
+    ],
+    "name": "Nicoleta Roja",
+    "points": 1,
+    "image": "nicoleta-roja-312985.webp"
   },
   {
     "giftIds": [
@@ -15649,15 +15847,6 @@
   },
   {
     "giftIds": [
-      "1534133",
-      "1545257"
-    ],
-    "name": "Snowy Heart",
-    "points": 1,
-    "image": "snowy-heart-1534133.webp"
-  },
-  {
-    "giftIds": [
       "77761"
     ],
     "name": "SNS On Top",
@@ -16176,6 +16365,14 @@
     "name": "Team Eagle",
     "points": 1,
     "image": "team-eagle-22193.webp"
+  },
+  {
+    "giftIds": [
+      "45624"
+    ],
+    "name": "Team Ell Crown",
+    "points": 1,
+    "image": "team-ell-crown-45624.webp"
   },
   {
     "giftIds": [
@@ -17868,6 +18065,14 @@
   },
   {
     "giftIds": [
+      "115789"
+    ],
+    "name": "صقر روف",
+    "points": 1,
+    "image": "gift-115789.webp"
+  },
+  {
+    "giftIds": [
       "51315"
     ],
     "name": "طارق الأزرق",
@@ -17977,6 +18182,14 @@
     "name": "قبعة الهيبة",
     "points": 1,
     "image": "gift-671758.webp"
+  },
+  {
+    "giftIds": [
+      "54482"
+    ],
+    "name": "كبس ودعس",
+    "points": 1,
+    "image": "gift-54482.webp"
   },
   {
     "giftIds": [
@@ -18452,6 +18665,14 @@
   },
   {
     "giftIds": [
+      "47180"
+    ],
+    "name": "미오그룹",
+    "points": 1,
+    "image": "gift-47180.webp"
+  },
+  {
+    "giftIds": [
       "79809"
     ],
     "name": "민콩업",
@@ -18713,6 +18934,14 @@
     "name": "안정훈 배우",
     "points": 1,
     "image": "gift-117796.webp"
+  },
+  {
+    "giftIds": [
+      "32212"
+    ],
+    "name": "야구여신 공서영",
+    "points": 1,
+    "image": "gift-32212.webp"
   },
   {
     "giftIds": [
@@ -19180,6 +19409,22 @@
   },
   {
     "giftIds": [
+      "22423"
+    ],
+    "name": "ミントぶぅちゃん",
+    "points": 1,
+    "image": "gift-22423.webp"
+  },
+  {
+    "giftIds": [
+      "684114"
+    ],
+    "name": "倩倩公主",
+    "points": 1,
+    "image": "gift-684114.webp"
+  },
+  {
+    "giftIds": [
       "31408"
     ],
     "name": "安室日记",
@@ -19257,6 +19502,14 @@
     "name": "Blue Bead",
     "points": 5,
     "image": "blue-bead-5319.webp"
+  },
+  {
+    "giftIds": [
+      "1560058"
+    ],
+    "name": "Boxing Gloves",
+    "points": 5,
+    "image": "boxing-gloves-1560058.webp"
   },
   {
     "giftIds": [
@@ -19733,7 +19986,8 @@
   },
   {
     "giftIds": [
-      "5853"
+      "5853",
+      "1560059"
     ],
     "name": "Gold Boxing Gloves",
     "points": 10,
@@ -21421,6 +21675,14 @@
   },
   {
     "giftIds": [
+      "1321001"
+    ],
+    "name": "Lighthouse",
+    "points": 199,
+    "image": "lighthouse-1321001.webp"
+  },
+  {
+    "giftIds": [
       "1329805"
     ],
     "name": "Lil Decks",
@@ -21915,6 +22177,14 @@
   },
   {
     "giftIds": [
+      "1322131"
+    ],
+    "name": "الضغط العالي",
+    "points": 199,
+    "image": "gift-1322131.webp"
+  },
+  {
+    "giftIds": [
       "1335002"
     ],
     "name": "えいぢゃんCLUB",
@@ -22183,15 +22453,6 @@
     "name": "Oud",
     "points": 249,
     "image": "oud-106027.webp"
-  },
-  {
-    "giftIds": [
-      "1534132",
-      "1545258"
-    ],
-    "name": "Snowy Penguin",
-    "points": 249,
-    "image": "snowy-penguin-1534132.webp"
   },
   {
     "giftIds": [
@@ -23338,15 +23599,6 @@
     "name": "Snake Manifesting",
     "points": 500,
     "image": "snake-manifesting-24797.webp"
-  },
-  {
-    "giftIds": [
-      "1534131",
-      "1545266"
-    ],
-    "name": "Snowy Seal",
-    "points": 500,
-    "image": "snowy-seal-1534131.webp"
   },
   {
     "giftIds": [
@@ -24852,15 +25104,6 @@
   },
   {
     "giftIds": [
-      "1534130",
-      "1545269"
-    ],
-    "name": "Snowy Lynx",
-    "points": 2999,
-    "image": "snowy-lynx-1534130.webp"
-  },
-  {
-    "giftIds": [
       "1542449"
     ],
     "name": "Victory Trophy",
@@ -25108,7 +25351,8 @@
   },
   {
     "giftIds": [
-      "134377"
+      "134377",
+      "1560057"
     ],
     "name": "Pride Superstar",
     "points": 4088,
@@ -25563,15 +25807,6 @@
   },
   {
     "giftIds": [
-      "1534129",
-      "1545272"
-    ],
-    "name": "Snowy Bear",
-    "points": 6999,
-    "image": "snowy-bear-1534129.webp"
-  },
-  {
-    "giftIds": [
       "10176"
     ],
     "name": "2nd Anniversary",
@@ -25903,6 +26138,14 @@
   },
   {
     "giftIds": [
+      "1560060"
+    ],
+    "name": "Match Arena",
+    "points": 11000,
+    "image": "match-arena-1560060.webp"
+  },
+  {
+    "giftIds": [
       "1276939"
     ],
     "name": "Queen Statue",
@@ -26127,6 +26370,14 @@
     "name": "Ending Fairy",
     "points": 13999,
     "image": "ending-fairy-1190509.webp"
+  },
+  {
+    "giftIds": [
+      "1548860"
+    ],
+    "name": "Royal Arabian",
+    "points": 13999,
+    "image": "royal-arabian-1548860.webp"
   },
   {
     "giftIds": [
@@ -26559,15 +26810,6 @@
     "name": "Golden Hall",
     "points": 18000,
     "image": "golden-hall-17230.webp"
-  },
-  {
-    "giftIds": [
-      "1534128",
-      "1545274"
-    ],
-    "name": "Snowy Reindeer",
-    "points": 18000,
-    "image": "snowy-reindeer-1534128.webp"
   },
   {
     "giftIds": [

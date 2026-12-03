@@ -1,6 +1,14 @@
 [
   {
     "giftIds": [
+      "175059"
+    ],
+    "name": "A A Ron Love",
+    "points": 1,
+    "image": "a-a-ron-love-175059.webp"
+  },
+  {
+    "giftIds": [
       "59881"
     ],
     "name": "A Shard of Hope",
@@ -137,6 +145,14 @@
   },
   {
     "giftIds": [
+      "291246"
+    ],
+    "name": "BELLa",
+    "points": 1,
+    "image": "bella-291246.webp"
+  },
+  {
+    "giftIds": [
       "30599"
     ],
     "name": "Big Love Nation",
@@ -215,6 +231,14 @@
     "name": "Cake Slice",
     "points": 1,
     "image": "cake-slice-6784.webp"
+  },
+  {
+    "giftIds": [
+      "5612"
+    ],
+    "name": "Candy Cane",
+    "points": 1,
+    "image": "candy-cane-5612.webp"
   },
   {
     "giftIds": [
@@ -771,6 +795,14 @@
     "name": "It's Match Time",
     "points": 1,
     "image": "it-s-match-time-131882.webp"
+  },
+  {
+    "giftIds": [
+      "1483533"
+    ],
+    "name": "Ivory Grace",
+    "points": 1,
+    "image": "ivory-grace-1483533.webp"
   },
   {
     "giftIds": [
@@ -1382,6 +1414,14 @@
     "name": "PoPoPo",
     "points": 1,
     "image": "popopo-204892.webp"
+  },
+  {
+    "giftIds": [
+      "1483482"
+    ],
+    "name": "Power Veil",
+    "points": 1,
+    "image": "power-veil-1483482.webp"
   },
   {
     "giftIds": [
@@ -2262,7 +2302,8 @@
   },
   {
     "giftIds": [
-      "5853"
+      "5853",
+      "1560059"
     ],
     "name": "Gold Boxing Gloves",
     "points": 10,
@@ -2323,14 +2364,6 @@
     "name": "League Baseball",
     "points": 10,
     "image": "league-baseball-1358433.webp"
-  },
-  {
-    "giftIds": [
-      "1195081"
-    ],
-    "name": "Level Up Arcade",
-    "points": 10,
-    "image": "level-up-arcade-1195081.webp"
   },
   {
     "giftIds": [
@@ -3825,6 +3858,14 @@
     "name": "Lemonade",
     "points": 199,
     "image": "lemonade-1343022.webp"
+  },
+  {
+    "giftIds": [
+      "1321001"
+    ],
+    "name": "Lighthouse",
+    "points": 199,
+    "image": "lighthouse-1321001.webp"
   },
   {
     "giftIds": [
@@ -5424,6 +5465,14 @@
   },
   {
     "giftIds": [
+      "1483534"
+    ],
+    "name": "Lightbearer",
+    "points": 399,
+    "image": "lightbearer-1483534.webp"
+  },
+  {
+    "giftIds": [
       "9825"
     ],
     "name": "Magic Rhythm",
@@ -5576,19 +5625,19 @@
   },
   {
     "giftIds": [
-      "17378"
-    ],
-    "name": "Tiny Diny reading",
-    "points": 399,
-    "image": "tiny-diny-reading-17378.webp"
-  },
-  {
-    "giftIds": [
       "11181"
     ],
     "name": "Tom's Hug",
     "points": 399,
     "image": "tom-s-hug-11181.webp"
+  },
+  {
+    "giftIds": [
+      "1483490"
+    ],
+    "name": "Vindicator",
+    "points": 399,
+    "image": "vindicator-1483490.webp"
   },
   {
     "giftIds": [
@@ -7397,15 +7446,6 @@
   },
   {
     "giftIds": [
-      "18000",
-      "8964"
-    ],
-    "name": "Gaming Chair",
-    "points": 1200,
-    "image": "gaming-chair-18000.webp"
-  },
-  {
-    "giftIds": [
       "1401041",
       "12631"
     ],
@@ -8313,6 +8353,14 @@
   },
   {
     "giftIds": [
+      "6099"
+    ],
+    "name": "Happy Holidays",
+    "points": 3999,
+    "image": "happy-holidays-6099.webp"
+  },
+  {
+    "giftIds": [
       "1404044"
     ],
     "name": "Leg Stomp",
@@ -8374,15 +8422,6 @@
     "name": "Compact EV",
     "points": 4000,
     "image": "compact-ev-1322363.webp"
-  },
-  {
-    "giftIds": [
-      "17944",
-      "10396"
-    ],
-    "name": "Gaming Keyboard",
-    "points": 4000,
-    "image": "gaming-keyboard-17944.webp"
   },
   {
     "giftIds": [
@@ -8464,6 +8503,14 @@
     "name": "Sugar Whiskers",
     "points": 4918,
     "image": "sugar-whiskers-17957.webp"
+  },
+  {
+    "giftIds": [
+      "1483492"
+    ],
+    "name": "Enigmatic Creed",
+    "points": 4999,
+    "image": "enigmatic-creed-1483492.webp"
   },
   {
     "giftIds": [
@@ -8802,6 +8849,14 @@
     "name": "Valiant Odyssey",
     "points": 5888,
     "image": "valiant-odyssey-17960.webp"
+  },
+  {
+    "giftIds": [
+      "13275"
+    ],
+    "name": "Christmas Tree",
+    "points": 5999,
+    "image": "christmas-tree-13275.webp"
   },
   {
     "giftIds": [
@@ -9171,6 +9226,14 @@
   },
   {
     "giftIds": [
+      "7481"
+    ],
+    "name": "Lights On",
+    "points": 10000,
+    "image": "lights-on-7481.webp"
+  },
+  {
+    "giftIds": [
       "6203"
     ],
     "name": "Sunset Speedway",
@@ -9518,15 +9581,6 @@
   },
   {
     "giftIds": [
-      "16982",
-      "11091"
-    ],
-    "name": "Gaming Console",
-    "points": 15000,
-    "image": "gaming-console-16982.webp"
-  },
-  {
-    "giftIds": [
       "1484518"
     ],
     "name": "Gobble Grab",
@@ -9689,11 +9743,27 @@
   },
   {
     "giftIds": [
+      "1483535"
+    ],
+    "name": "Dawn Prince",
+    "points": 18000,
+    "image": "dawn-prince-1483535.webp"
+  },
+  {
+    "giftIds": [
       "10165"
     ],
     "name": "Diamond Flight",
     "points": 18000,
     "image": "diamond-flight-10165.webp"
+  },
+  {
+    "giftIds": [
+      "1483494"
+    ],
+    "name": "Dusk Lord",
+    "points": 18000,
+    "image": "dusk-lord-1483494.webp"
   },
   {
     "giftIds": [
@@ -12660,6 +12730,14 @@
   },
   {
     "giftIds": [
+      "239558"
+    ],
+    "name": "Gianina",
+    "points": 1,
+    "image": "gianina-239558.webp"
+  },
+  {
+    "giftIds": [
       "20863"
     ],
     "name": "Giany Joker",
@@ -13083,6 +13161,14 @@
     "name": "Indho Cas",
     "points": 1,
     "image": "indho-cas-209421.webp"
+  },
+  {
+    "giftIds": [
+      "89370"
+    ],
+    "name": "Inked Leyla",
+    "points": 1,
+    "image": "inked-leyla-89370.webp"
   },
   {
     "giftIds": [
@@ -14144,6 +14230,14 @@
   },
   {
     "giftIds": [
+      "1251991"
+    ],
+    "name": "Male god",
+    "points": 1,
+    "image": "male-god-1251991.webp"
+  },
+  {
+    "giftIds": [
       "1502865"
     ],
     "name": "Małpeczki",
@@ -14705,6 +14799,14 @@
   },
   {
     "giftIds": [
+      "1540258"
+    ],
+    "name": "Natsuki Glow",
+    "points": 1,
+    "image": "natsuki-glow-1540258.webp"
+  },
+  {
+    "giftIds": [
       "635916"
     ],
     "name": "Naz Peace",
@@ -14782,6 +14884,14 @@
     "name": "Nice To Meet You",
     "points": 1,
     "image": "nice-to-meet-you-15181.webp"
+  },
+  {
+    "giftIds": [
+      "312985"
+    ],
+    "name": "Nicoleta Roja",
+    "points": 1,
+    "image": "nicoleta-roja-312985.webp"
   },
   {
     "giftIds": [
@@ -16542,6 +16652,14 @@
   },
   {
     "giftIds": [
+      "45624"
+    ],
+    "name": "Team Ell Crown",
+    "points": 1,
+    "image": "team-ell-crown-45624.webp"
+  },
+  {
+    "giftIds": [
       "82810"
     ],
     "name": "Team Estrellitas",
@@ -18039,6 +18157,14 @@
   },
   {
     "giftIds": [
+      "115789"
+    ],
+    "name": "صقر روف",
+    "points": 1,
+    "image": "gift-115789.webp"
+  },
+  {
+    "giftIds": [
       "51315"
     ],
     "name": "طارق الأزرق",
@@ -18148,6 +18274,14 @@
     "name": "قبعة الهيبة",
     "points": 1,
     "image": "gift-671758.webp"
+  },
+  {
+    "giftIds": [
+      "54482"
+    ],
+    "name": "كبس ودعس",
+    "points": 1,
+    "image": "gift-54482.webp"
   },
   {
     "giftIds": [
@@ -18599,6 +18733,14 @@
   },
   {
     "giftIds": [
+      "47180"
+    ],
+    "name": "미오그룹",
+    "points": 1,
+    "image": "gift-47180.webp"
+  },
+  {
+    "giftIds": [
       "79809"
     ],
     "name": "민콩업",
@@ -18860,6 +19002,14 @@
     "name": "안정훈 배우",
     "points": 1,
     "image": "gift-117796.webp"
+  },
+  {
+    "giftIds": [
+      "32212"
+    ],
+    "name": "야구여신 공서영",
+    "points": 1,
+    "image": "gift-32212.webp"
   },
   {
     "giftIds": [
@@ -19343,6 +19493,14 @@
   },
   {
     "giftIds": [
+      "25878"
+    ],
+    "name": "ご機嫌パオン",
+    "points": 1,
+    "image": "gift-25878.webp"
+  },
+  {
+    "giftIds": [
       "154046"
     ],
     "name": "さいたん",
@@ -19623,6 +19781,14 @@
   },
   {
     "giftIds": [
+      "684114"
+    ],
+    "name": "倩倩公主",
+    "points": 1,
+    "image": "gift-684114.webp"
+  },
+  {
+    "giftIds": [
       "97760"
     ],
     "name": "偽あべし",
@@ -19820,6 +19986,14 @@
     "name": "Blue Bead",
     "points": 5,
     "image": "blue-bead-5319.webp"
+  },
+  {
+    "giftIds": [
+      "1560058"
+    ],
+    "name": "Boxing Gloves",
+    "points": 5,
+    "image": "boxing-gloves-1560058.webp"
   },
   {
     "giftIds": [
@@ -20362,6 +20536,14 @@
     "name": "Ice Lolly",
     "points": 10,
     "image": "ice-lolly-6544.webp"
+  },
+  {
+    "giftIds": [
+      "1195081"
+    ],
+    "name": "Level Up Arcade",
+    "points": 10,
+    "image": "level-up-arcade-1195081.webp"
   },
   {
     "giftIds": [
@@ -22058,6 +22240,14 @@
   },
   {
     "giftIds": [
+      "1322131"
+    ],
+    "name": "الضغط العالي",
+    "points": 199,
+    "image": "gift-1322131.webp"
+  },
+  {
+    "giftIds": [
       "1335002"
     ],
     "name": "えいぢゃんCLUB",
@@ -22905,6 +23095,14 @@
     "name": "Teddy Rocker",
     "points": 399,
     "image": "teddy-rocker-1370384.webp"
+  },
+  {
+    "giftIds": [
+      "17378"
+    ],
+    "name": "Tiny Diny reading",
+    "points": 399,
+    "image": "tiny-diny-reading-17378.webp"
   },
   {
     "giftIds": [
@@ -24107,6 +24305,15 @@
   },
   {
     "giftIds": [
+      "8964",
+      "18000"
+    ],
+    "name": "Gaming Chair",
+    "points": 1200,
+    "image": "gaming-chair-8964.webp"
+  },
+  {
+    "giftIds": [
       "17564"
     ],
     "name": "French Metro",
@@ -25119,6 +25326,15 @@
   },
   {
     "giftIds": [
+      "10396",
+      "17944"
+    ],
+    "name": "Gaming Keyboard",
+    "points": 4000,
+    "image": "gaming-keyboard-10396.webp"
+  },
+  {
+    "giftIds": [
       "6506"
     ],
     "name": "Island of Love",
@@ -25211,7 +25427,8 @@
   },
   {
     "giftIds": [
-      "134377"
+      "134377",
+      "1560057"
     ],
     "name": "Pride Superstar",
     "points": 4088,
@@ -25962,6 +26179,14 @@
   },
   {
     "giftIds": [
+      "1560060"
+    ],
+    "name": "Match Arena",
+    "points": 11000,
+    "image": "match-arena-1560060.webp"
+  },
+  {
+    "giftIds": [
       "1276939"
     ],
     "name": "Queen Statue",
@@ -26205,6 +26430,14 @@
   },
   {
     "giftIds": [
+      "1548860"
+    ],
+    "name": "Royal Arabian",
+    "points": 13999,
+    "image": "royal-arabian-1548860.webp"
+  },
+  {
+    "giftIds": [
       "6588",
       "7620"
     ],
@@ -26316,6 +26549,15 @@
     "name": "Flame Towers",
     "points": 15000,
     "image": "flame-towers-12041.webp"
+  },
+  {
+    "giftIds": [
+      "11091",
+      "16982"
+    ],
+    "name": "Gaming Console",
+    "points": 15000,
+    "image": "gaming-console-11091.webp"
   },
   {
     "giftIds": [
