@@ -570,6 +570,12 @@
     "image": "gift-38009.webp"
   },
   {
+    "giftId": "1326009",
+    "name": "بريك الشلوي",
+    "points": 1,
+    "image": "gift-1326009.webp"
+  },
+  {
     "giftId": "162961",
     "name": "بهبهاني",
     "points": 1,
@@ -3036,6 +3042,12 @@
     "image": "spartan-helmet-971136.webp"
   },
   {
+    "giftId": "1501082",
+    "name": "Spring Serenade",
+    "points": 399,
+    "image": "spring-serenade-1501082.webp"
+  },
+  {
     "giftId": "1283013",
     "name": "Starry Wish",
     "points": 399,
@@ -3334,6 +3346,12 @@
     "name": "Cupid Koala",
     "points": 450,
     "image": "cupid-koala-19306.webp"
+  },
+  {
+    "giftId": "1370385",
+    "name": "Disco Hat",
+    "points": 450,
+    "image": "disco-hat-1370385.webp"
   },
   {
     "giftId": "1473068",
@@ -3730,6 +3748,12 @@
     "name": "Prince",
     "points": 500,
     "image": "prince-16557.webp"
+  },
+  {
+    "giftId": "1487248",
+    "name": "Punk Mohawk",
+    "points": 500,
+    "image": "punk-mohawk-1487248.webp"
   },
   {
     "giftId": "15064",
@@ -4992,6 +5016,12 @@
     "image": "hero-space-ship-16314.webp"
   },
   {
+    "giftId": "1544053",
+    "name": "Merry Mix Moose",
+    "points": 4999,
+    "image": "merry-mix-moose-1544053.webp"
+  },
+  {
     "giftId": "14384",
     "name": "Sage’s Venture",
     "points": 4999,
@@ -6148,6 +6178,12 @@
     "name": "Fire Phoenix",
     "points": 41999,
     "image": "fire-phoenix-9092.webp"
+  },
+  {
+    "giftId": "1564316",
+    "name": "SS vision",
+    "points": 41999,
+    "image": "ss-vision-1564316.webp"
   },
   {
     "giftId": "59712",
@@ -9168,6 +9204,12 @@
     "image": "karmel-pupil-92480.webp"
   },
   {
+    "giftId": "1533700",
+    "name": "KatChan",
+    "points": 1,
+    "image": "katchan-1533700.webp"
+  },
+  {
     "giftId": "1462536",
     "name": "Kate",
     "points": 1,
@@ -9244,6 +9286,12 @@
     "name": "Kingston Wura",
     "points": 1,
     "image": "kingston-wura-133384.webp"
+  },
+  {
+    "giftId": "682004",
+    "name": "KK7",
+    "points": 1,
+    "image": "kk7-682004.webp"
   },
   {
     "giftId": "1448921",
@@ -9412,6 +9460,12 @@
     "name": "Le Chat Martoxz",
     "points": 1,
     "image": "le-chat-martoxz-52054.webp"
+  },
+  {
+    "giftId": "39780",
+    "name": "Léa Couronne",
+    "points": 1,
+    "image": "lea-couronne-39780.webp"
   },
   {
     "giftId": "37130",
@@ -11412,6 +11466,12 @@
     "image": "samsoniiiiteuuuu-88306.webp"
   },
   {
+    "giftId": "1562236",
+    "name": "Santa Heart",
+    "points": 1,
+    "image": "santa-heart-1562236.webp"
+  },
+  {
     "giftId": "61256",
     "name": "Sarah en Violet",
     "points": 1,
@@ -12348,6 +12408,12 @@
     "image": "tota-dourado-117844.webp"
   },
   {
+    "giftId": "26675",
+    "name": "Trapstar",
+    "points": 1,
+    "image": "trapstar-26675.webp"
+  },
+  {
     "giftId": "118930",
     "name": "Travelove Love",
     "points": 1,
@@ -12508,6 +12574,12 @@
     "name": "Valery Hero",
     "points": 1,
     "image": "valery-hero-46837.webp"
+  },
+  {
+    "giftId": "225348",
+    "name": "Vân Hạ",
+    "points": 1,
+    "image": "van-ha-225348.webp"
   },
   {
     "giftId": "513389",
@@ -12760,6 +12832,12 @@
     "name": "Yashil Hadeje",
     "points": 1,
     "image": "yashil-hadeje-209192.webp"
+  },
+  {
+    "giftId": "260065",
+    "name": "Yeri",
+    "points": 1,
+    "image": "yeri-260065.webp"
   },
   {
     "giftId": "120472",
@@ -14184,6 +14262,12 @@
     "image": "gift-25391.webp"
   },
   {
+    "giftId": "23942",
+    "name": "テディ",
+    "points": 1,
+    "image": "gift-23942.webp"
+  },
+  {
     "giftId": "19698",
     "name": "なおのプードル",
     "points": 1,
@@ -15246,6 +15330,12 @@
     "image": "star-62837.webp"
   },
   {
+    "giftId": "1502159",
+    "name": "Stargazer",
+    "points": 10,
+    "image": "stargazer-1502159.webp"
+  },
+  {
     "giftId": "1012732",
     "name": "Taiko no Tatujin",
     "points": 10,
@@ -15366,6 +15456,12 @@
     "image": "appetizers-6106.webp"
   },
   {
+    "giftId": "1541006",
+    "name": "AWW Frog",
+    "points": 20,
+    "image": "aww-frog-1541006.webp"
+  },
+  {
     "giftId": "1213615",
     "name": "Blossom Po",
     "points": 20,
@@ -15442,6 +15538,24 @@
     "name": "Little Kisses",
     "points": 20,
     "image": "little-kisses-666186.webp"
+  },
+  {
+    "giftId": "1501871",
+    "name": "LOL Frog",
+    "points": 20,
+    "image": "lol-frog-1501871.webp"
+  },
+  {
+    "giftId": "1501873",
+    "name": "LOVE Frog",
+    "points": 20,
+    "image": "love-frog-1501873.webp"
+  },
+  {
+    "giftId": "1501874",
+    "name": "OMG Frog",
+    "points": 20,
+    "image": "omg-frog-1501874.webp"
   },
   {
     "giftId": "1233328",
@@ -15550,6 +15664,12 @@
     "name": "Parfait",
     "points": 30,
     "image": "parfait-866344.webp"
+  },
+  {
+    "giftId": "1502161",
+    "name": "Satellite",
+    "points": 30,
+    "image": "satellite-1502161.webp"
   },
   {
     "giftId": "1131762",
@@ -17622,6 +17742,12 @@
     "image": "gift-1326953.webp"
   },
   {
+    "giftId": "1327886",
+    "name": "蛇姫応援",
+    "points": 199,
+    "image": "gift-1327886.webp"
+  },
+  {
     "giftId": "1328998",
     "name": "超くるみ",
     "points": 199,
@@ -18708,6 +18834,12 @@
     "image": "music-shower-1266824.webp"
   },
   {
+    "giftId": "1513175",
+    "name": "Satellite Dish",
+    "points": 300,
+    "image": "satellite-dish-1513175.webp"
+  },
+  {
     "giftId": "15797",
     "name": "Summer Sunset",
     "points": 300,
@@ -18742,6 +18874,12 @@
     "name": "Singing frogs",
     "points": 398,
     "image": "singing-frogs-8392.webp"
+  },
+  {
+    "giftId": "17715",
+    "name": "Singing frogs",
+    "points": 398,
+    "image": "singing-frogs-17715.webp"
   },
   {
     "giftId": "17893",
@@ -20280,6 +20418,12 @@
     "image": "unity-ballon-18537.webp"
   },
   {
+    "giftId": "9772",
+    "name": "Xmas Tree",
+    "points": 800,
+    "image": "xmas-tree-9772.webp"
+  },
+  {
     "giftId": "6132",
     "name": "Beach Date",
     "points": 899,
@@ -20428,6 +20572,12 @@
     "name": "Snowfalls",
     "points": 999,
     "image": "snowfalls-9918.webp"
+  },
+  {
+    "giftId": "158557",
+    "name": "Super Panda",
+    "points": 999,
+    "image": "super-panda-158557.webp"
   },
   {
     "giftId": "12683",
@@ -20716,6 +20866,12 @@
     "name": "Snitch Chase",
     "points": 1000,
     "image": "snitch-chase-1516764.webp"
+  },
+  {
+    "giftId": "1513179",
+    "name": "Star Fall",
+    "points": 1000,
+    "image": "star-fall-1513179.webp"
   },
   {
     "giftId": "15910",
@@ -22782,6 +22938,12 @@
     "image": "league-home-run-1358436.webp"
   },
   {
+    "giftId": "1562237",
+    "name": "Santa’s Express",
+    "points": 5999,
+    "image": "santa-s-express-1562237.webp"
+  },
+  {
     "giftId": "14163",
     "name": "Star Hero Stage",
     "points": 5999,
@@ -22798,6 +22960,12 @@
     "name": "Elephant Nature Reserve",
     "points": 6000,
     "image": "elephant-nature-reserve-14410.webp"
+  },
+  {
+    "giftId": "1556659",
+    "name": "Exploring Rover",
+    "points": 6000,
+    "image": "exploring-rover-1556659.webp"
   },
   {
     "giftId": "105814",
@@ -23092,6 +23260,12 @@
     "name": "Santa Town",
     "points": 9999,
     "image": "santa-town-18369.webp"
+  },
+  {
+    "giftId": "1562238",
+    "name": "Santa Town",
+    "points": 9999,
+    "image": "santa-town-1562238.webp"
   },
   {
     "giftId": "9669",
