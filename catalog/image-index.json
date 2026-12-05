@@ -10679,6 +10679,11 @@
     "sha256": "52ec86244f95088e47de10f0e43e55e29e4f3897dc2073483c95e3937faa1af9",
     "bytes": 63120
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1774338568463_0.aa9e669975aa376f9893e5699642a5cc.png~tplv-obj.webp": {
+    "path": "images/1132f4beb0ad6f91ee8710a75d76101489a7450bc2c8fa2e4446c2b266309071.webp",
+    "sha256": "1132f4beb0ad6f91ee8710a75d76101489a7450bc2c8fa2e4446c2b266309071",
+    "bytes": 71736
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1774338620673_0.6c45e64e43ab4da4eeb5f747303d28b4.png~tplv-obj.webp": {
     "path": "images/5c887efc0660bd284acf181c9e731e93acd1897451126723b88e2111bff18e0c.webp",
     "sha256": "5c887efc0660bd284acf181c9e731e93acd1897451126723b88e2111bff18e0c",
