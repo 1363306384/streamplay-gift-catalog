@@ -15762,6 +15762,14 @@
   },
   {
     "giftIds": [
+      "30729"
+    ],
+    "name": "Racket Cat",
+    "points": 1,
+    "image": "racket-cat-30729.webp"
+  },
+  {
+    "giftIds": [
       "19568"
     ],
     "name": "Radiant Luck",
@@ -19741,6 +19749,14 @@
   },
   {
     "giftIds": [
+      "41810"
+    ],
+    "name": "ここちゅ",
+    "points": 1,
+    "image": "gift-41810.webp"
+  },
+  {
+    "giftIds": [
       "25878"
     ],
     "name": "ご機嫌パオン",
@@ -20170,6 +20186,14 @@
     "name": "白咲はるかミント",
     "points": 1,
     "image": "gift-20474.webp"
+  },
+  {
+    "giftIds": [
+      "20686"
+    ],
+    "name": "白澤0201",
+    "points": 1,
+    "image": "0201-20686.webp"
   },
   {
     "giftIds": [
