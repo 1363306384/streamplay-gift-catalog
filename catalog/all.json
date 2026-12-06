@@ -5724,6 +5724,12 @@
     "image": "abux-277852.webp"
   },
   {
+    "giftId": "137948",
+    "name": "ACE",
+    "points": 1,
+    "image": "ace-137948.webp"
+  },
+  {
     "giftId": "84993",
     "name": "Aceno Lzz",
     "points": 1,
@@ -6328,6 +6334,12 @@
     "name": "BELLa",
     "points": 1,
     "image": "bella-291246.webp"
+  },
+  {
+    "giftId": "51939",
+    "name": "Ben Toye Legends",
+    "points": 1,
+    "image": "ben-toye-legends-51939.webp"
   },
   {
     "giftId": "43951",
@@ -7722,6 +7734,12 @@
     "image": "fioletowy-kevinek-34535.webp"
   },
   {
+    "giftId": "103941",
+    "name": "Fioletowy Team Sasza",
+    "points": 1,
+    "image": "fioletowy-team-sasza-103941.webp"
+  },
+  {
     "giftId": "5583",
     "name": "Fire",
     "points": 1,
@@ -7834,6 +7852,12 @@
     "name": "Fried",
     "points": 1,
     "image": "fried-15046.webp"
+  },
+  {
+    "giftId": "50192",
+    "name": "Friendly Brother",
+    "points": 1,
+    "image": "friendly-brother-50192.webp"
   },
   {
     "giftId": "35660",
@@ -8176,6 +8200,12 @@
     "name": "Headphone",
     "points": 1,
     "image": "headphone-10715.webp"
+  },
+  {
+    "giftId": "1197200",
+    "name": "Heart Hoop",
+    "points": 1,
+    "image": "heart-hoop-1197200.webp"
   },
   {
     "giftId": "9967",
@@ -8854,6 +8884,12 @@
     "name": "Laughing Taco",
     "points": 1,
     "image": "laughing-taco-1218238.webp"
+  },
+  {
+    "giftId": "1186058",
+    "name": "Launix",
+    "points": 1,
+    "image": "launix-1186058.webp"
   },
   {
     "giftId": "1529439",
@@ -10080,6 +10116,12 @@
     "image": "only-deck-232672.webp"
   },
   {
+    "giftId": "1298012",
+    "name": "OpahMama",
+    "points": 1,
+    "image": "opahmama-1298012.webp"
+  },
+  {
     "giftId": "180459",
     "name": "Ora",
     "points": 1,
@@ -10884,6 +10926,12 @@
     "image": "saiti-giraffen-26144.webp"
   },
   {
+    "giftId": "1417056",
+    "name": "Sajt",
+    "points": 1,
+    "image": "sajt-1417056.webp"
+  },
+  {
     "giftId": "108971",
     "name": "Salut Lady",
     "points": 1,
@@ -11158,6 +11206,12 @@
     "name": "Smoothie",
     "points": 1,
     "image": "smoothie-17234.webp"
+  },
+  {
+    "giftId": "1562516",
+    "name": "Snowflake",
+    "points": 1,
+    "image": "snowflake-1562516.webp"
   },
   {
     "giftId": "1545257",
@@ -13938,6 +13992,12 @@
     "image": "gift-22501.webp"
   },
   {
+    "giftId": "23678",
+    "name": "夢乃まりドーナツ",
+    "points": 1,
+    "image": "gift-23678.webp"
+  },
+  {
     "giftId": "28429",
     "name": "夢幻おにぎり",
     "points": 1,
@@ -14058,6 +14118,12 @@
     "image": "gift-37046.webp"
   },
   {
+    "giftId": "32610",
+    "name": "薇恩猫耳",
+    "points": 1,
+    "image": "gift-32610.webp"
+  },
+  {
     "giftId": "31980",
     "name": "青春の絆",
     "points": 1,
@@ -14116,6 +14182,12 @@
     "name": "Coconut Drink",
     "points": 5,
     "image": "coconut-drink-1232387.webp"
+  },
+  {
+    "giftId": "16149",
+    "name": "Cry onion",
+    "points": 5,
+    "image": "cry-onion-16149.webp"
   },
   {
     "giftId": "8655",
@@ -19968,6 +20040,12 @@
     "image": "cute-cat-9650.webp"
   },
   {
+    "giftId": "1562517",
+    "name": "New Year Miracle",
+    "points": 799,
+    "image": "new-year-miracle-1562517.webp"
+  },
+  {
     "giftId": "5835",
     "name": "Sunset in Bali",
     "points": 799,
@@ -21996,6 +22074,12 @@
     "image": "snowy-lynx-1545269.webp"
   },
   {
+    "giftId": "1562554",
+    "name": "Snowy Lynx",
+    "points": 2999,
+    "image": "snowy-lynx-1562554.webp"
+  },
+  {
     "giftId": "54726",
     "name": "Surprise Baby Mob",
     "points": 2999,
@@ -22288,6 +22372,12 @@
     "name": "Award",
     "points": 4500,
     "image": "award-56253.webp"
+  },
+  {
+    "giftId": "1562518",
+    "name": "Snow Leopard",
+    "points": 4500,
+    "image": "snow-leopard-1562518.webp"
   },
   {
     "giftId": "12944",
@@ -23410,6 +23500,12 @@
     "name": "95 Fireworks",
     "points": 13500,
     "image": "95-fireworks-230821.webp"
+  },
+  {
+    "giftId": "56334",
+    "name": "Gate of Glory",
+    "points": 13500,
+    "image": "gate-of-glory-56334.webp"
   },
   {
     "giftId": "165416",
