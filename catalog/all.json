@@ -498,6 +498,12 @@
     "image": "gift-1374453.webp"
   },
   {
+    "giftId": "1458876",
+    "name": "الأميره إكرام",
+    "points": 1,
+    "image": "gift-1458876.webp"
+  },
+  {
     "giftId": "1298723",
     "name": "البومبر C",
     "points": 1,
@@ -9000,6 +9006,12 @@
     "image": "leon-de-altura-1174840.webp"
   },
   {
+    "giftId": "43440",
+    "name": "Leopardo da Gigi",
+    "points": 1,
+    "image": "leopardo-da-gigi-43440.webp"
+  },
+  {
     "giftId": "966714",
     "name": "Level Zero",
     "points": 1,
@@ -10564,6 +10576,12 @@
     "name": "Pumpkin Pie",
     "points": 1,
     "image": "pumpkin-pie-17568.webp"
+  },
+  {
+    "giftId": "1311541",
+    "name": "Puniaki",
+    "points": 1,
+    "image": "puniaki-1311541.webp"
   },
   {
     "giftId": "19614",
@@ -14100,6 +14118,12 @@
     "image": "gift-546041.webp"
   },
   {
+    "giftId": "31600",
+    "name": "猫耳ハグ",
+    "points": 1,
+    "image": "gift-31600.webp"
+  },
+  {
     "giftId": "33058",
     "name": "猫耳みれさま",
     "points": 1,
@@ -14134,6 +14158,12 @@
     "name": "白黒の悪魔",
     "points": 1,
     "image": "gift-32254.webp"
+  },
+  {
+    "giftId": "30462",
+    "name": "皮崽崽",
+    "points": 1,
+    "image": "gift-30462.webp"
   },
   {
     "giftId": "20672",
@@ -22924,6 +22954,12 @@
     "name": "Sword of Maiden",
     "points": 5999,
     "image": "sword-of-maiden-1493447.webp"
+  },
+  {
+    "giftId": "1548734",
+    "name": "Antalya Nights",
+    "points": 6000,
+    "image": "antalya-nights-1548734.webp"
   },
   {
     "giftId": "54727",
