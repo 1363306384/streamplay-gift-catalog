@@ -2232,6 +2232,12 @@
     "image": "golden-crown-13230.webp"
   },
   {
+    "giftId": "1572750",
+    "name": "Habibi",
+    "points": 299,
+    "image": "habibi-1572750.webp"
+  },
+  {
     "giftId": "16669",
     "name": "Hi! Rosie!",
     "points": 299,
@@ -12150,6 +12156,12 @@
     "image": "umbrella-115510.webp"
   },
   {
+    "giftId": "95853",
+    "name": "UNISON",
+    "points": 1,
+    "image": "unison-95853.webp"
+  },
+  {
     "giftId": "23279",
     "name": "Uroczy Niedźwiadek",
     "points": 1,
@@ -13512,6 +13524,12 @@
     "image": "gift-263882.webp"
   },
   {
+    "giftId": "267169",
+    "name": "이채이사랑해",
+    "points": 1,
+    "image": "gift-267169.webp"
+  },
+  {
     "giftId": "326776",
     "name": "인아냥",
     "points": 1,
@@ -13546,6 +13564,12 @@
     "name": "젠트리",
     "points": 1,
     "image": "gift-1225283.webp"
+  },
+  {
+    "giftId": "21067",
+    "name": "젤린 냥펀치",
+    "points": 1,
+    "image": "gift-21067.webp"
   },
   {
     "giftId": "38736",
@@ -14062,6 +14086,12 @@
     "name": "るなるリボン",
     "points": 1,
     "image": "gift-45408.webp"
+  },
+  {
+    "giftId": "1170646",
+    "name": "れいりー",
+    "points": 1,
+    "image": "gift-1170646.webp"
   },
   {
     "giftId": "29247",
