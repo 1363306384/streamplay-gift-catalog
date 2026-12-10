@@ -474,6 +474,12 @@
     "image": "gift-39220.webp"
   },
   {
+    "giftId": "47849",
+    "name": "أناقة مريومة",
+    "points": 1,
+    "image": "gift-47849.webp"
+  },
+  {
     "giftId": "197418",
     "name": "أوش",
     "points": 1,
@@ -526,6 +532,12 @@
     "name": "اوشا وبابوس",
     "points": 1,
     "image": "gift-38009.webp"
+  },
+  {
+    "giftId": "1009676",
+    "name": "ايوشة",
+    "points": 1,
+    "image": "gift-1009676.webp"
   },
   {
     "giftId": "1326009",
@@ -610,6 +622,12 @@
     "name": "صقر روف",
     "points": 1,
     "image": "gift-115789.webp"
+  },
+  {
+    "giftId": "1179206",
+    "name": "صقور ماجد",
+    "points": 1,
+    "image": "gift-1179206.webp"
   },
   {
     "giftId": "106370",
@@ -994,6 +1012,12 @@
     "name": "Lyric Mail",
     "points": 15,
     "image": "lyric-mail-1329117.webp"
+  },
+  {
+    "giftId": "1564463",
+    "name": "Embrace Destiny",
+    "points": 20,
+    "image": "embrace-destiny-1564463.webp"
   },
   {
     "giftId": "626064",
@@ -3876,6 +3900,12 @@
     "image": "flamingo-groove-14399.webp"
   },
   {
+    "giftId": "1564465",
+    "name": "Flip a Tarot",
+    "points": 1000,
+    "image": "flip-a-tarot-1564465.webp"
+  },
+  {
     "giftId": "11046",
     "name": "Galaxy",
     "points": 1000,
@@ -4440,6 +4470,12 @@
     "image": "match-maniac-131894.webp"
   },
   {
+    "giftId": "1563927",
+    "name": "Misty Maniac",
+    "points": 2999,
+    "image": "misty-maniac-1563927.webp"
+  },
+  {
     "giftId": "17762",
     "name": "Party Bus",
     "points": 2999,
@@ -4786,6 +4822,12 @@
     "name": "Leon's Sigil Cape",
     "points": 5000,
     "image": "leon-s-sigil-cape-56861.webp"
+  },
+  {
+    "giftId": "1564464",
+    "name": "Let Fate Speak",
+    "points": 5000,
+    "image": "let-fate-speak-1564464.webp"
   },
   {
     "giftId": "973116",
@@ -5814,6 +5856,12 @@
     "image": "alba-glow-1141223.webp"
   },
   {
+    "giftId": "56451",
+    "name": "Albex TMO",
+    "points": 1,
+    "image": "albex-tmo-56451.webp"
+  },
+  {
     "giftId": "174570",
     "name": "Ale",
     "points": 1,
@@ -6378,6 +6426,12 @@
     "image": "ben-toye-legends-51939.webp"
   },
   {
+    "giftId": "959602",
+    "name": "Bene47",
+    "points": 1,
+    "image": "bene47-959602.webp"
+  },
+  {
     "giftId": "43951",
     "name": "BENNYLIVE TEAM",
     "points": 1,
@@ -6804,6 +6858,12 @@
     "image": "champion-du-monde-38960.webp"
   },
   {
+    "giftId": "28151",
+    "name": "Chanclazo Yiyos",
+    "points": 1,
+    "image": "chanclazo-yiyos-28151.webp"
+  },
+  {
     "giftId": "118781",
     "name": "Chateau lovers",
     "points": 1,
@@ -7140,6 +7200,12 @@
     "image": "creeper-54724.webp"
   },
   {
+    "giftId": "265169",
+    "name": "Crisito33",
+    "points": 1,
+    "image": "crisito33-265169.webp"
+  },
+  {
     "giftId": "199940",
     "name": "Crisp Bee",
     "points": 1,
@@ -7420,6 +7486,12 @@
     "name": "Doamna Mirela",
     "points": 1,
     "image": "doamna-mirela-217063.webp"
+  },
+  {
+    "giftId": "64055",
+    "name": "Doğuş La Familia",
+    "points": 1,
+    "image": "dogus-la-familia-64055.webp"
   },
   {
     "giftId": "16110",
@@ -8814,6 +8886,12 @@
     "image": "kaycee-steam-24293.webp"
   },
   {
+    "giftId": "125436",
+    "name": "Kaysh Flutter",
+    "points": 1,
+    "image": "kaysh-flutter-125436.webp"
+  },
+  {
     "giftId": "29730",
     "name": "Kaziu Prezes",
     "points": 1,
@@ -9244,6 +9322,12 @@
     "name": "Liz Marrenta",
     "points": 1,
     "image": "liz-marrenta-90928.webp"
+  },
+  {
+    "giftId": "93849",
+    "name": "LLLLLLLLLLLLLLLL",
+    "points": 1,
+    "image": "llllllllllllllll-93849.webp"
   },
   {
     "giftId": "216611",
@@ -9936,6 +10020,12 @@
     "image": "ms-angels-332270.webp"
   },
   {
+    "giftId": "68549",
+    "name": "Mücasso",
+    "points": 1,
+    "image": "mucasso-68549.webp"
+  },
+  {
     "giftId": "974256",
     "name": "MURDAPXRINCESS",
     "points": 1,
@@ -9996,10 +10086,22 @@
     "image": "myszki-viki-33092.webp"
   },
   {
+    "giftId": "1338218",
+    "name": "Na",
+    "points": 1,
+    "image": "na-1338218.webp"
+  },
+  {
     "giftId": "180353",
     "name": "Nao",
     "points": 1,
     "image": "nao-180353.webp"
+  },
+  {
+    "giftId": "32197",
+    "name": "Narancs Patrik",
+    "points": 1,
+    "image": "narancs-patrik-32197.webp"
   },
   {
     "giftId": "5588",
@@ -10230,6 +10332,12 @@
     "image": "ogorek-pop-1125076.webp"
   },
   {
+    "giftId": "20212",
+    "name": "OH YEP",
+    "points": 1,
+    "image": "oh-yep-20212.webp"
+  },
+  {
     "giftId": "22640",
     "name": "Olhar Destemido",
     "points": 1,
@@ -10342,6 +10450,12 @@
     "name": "Păpușă Veselă",
     "points": 1,
     "image": "papusa-vesela-361060.webp"
+  },
+  {
+    "giftId": "923230",
+    "name": "Pari",
+    "points": 1,
+    "image": "pari-923230.webp"
   },
   {
     "giftId": "17338",
@@ -10528,6 +10642,12 @@
     "name": "Pollito",
     "points": 1,
     "image": "pollito-106888.webp"
+  },
+  {
+    "giftId": "40801",
+    "name": "Pomber UwU",
+    "points": 1,
+    "image": "pomber-uwu-40801.webp"
   },
   {
     "giftId": "47123",
@@ -10768,6 +10888,12 @@
     "name": "Queen Family",
     "points": 1,
     "image": "queen-family-800638.webp"
+  },
+  {
+    "giftId": "1267354",
+    "name": "Queenisback",
+    "points": 1,
+    "image": "queenisback-1267354.webp"
   },
   {
     "giftId": "657926",
@@ -11014,6 +11140,12 @@
     "name": "RoRo Schwan",
     "points": 1,
     "image": "roro-schwan-1427285.webp"
+  },
+  {
+    "giftId": "1539639",
+    "name": "Rose Portrait",
+    "points": 1,
+    "image": "rose-portrait-1539639.webp"
   },
   {
     "giftId": "363067",
@@ -11634,6 +11766,12 @@
     "image": "stephanie-rosa-34479.webp"
   },
   {
+    "giftId": "1265688",
+    "name": "Steve Coconut",
+    "points": 1,
+    "image": "steve-coconut-1265688.webp"
+  },
+  {
     "giftId": "16102",
     "name": "Steven Wingman",
     "points": 1,
@@ -11772,6 +11910,12 @@
     "image": "szwagi-sniezynka-31221.webp"
   },
   {
+    "giftId": "1513866",
+    "name": "T Huyền đẳng cấp",
+    "points": 1,
+    "image": "t-huyen-ang-cap-1513866.webp"
+  },
+  {
     "giftId": "47768",
     "name": "Tailleur Rosso",
     "points": 1,
@@ -11782,6 +11926,12 @@
     "name": "Tamimi LOVE",
     "points": 1,
     "image": "tamimi-love-1021222.webp"
+  },
+  {
+    "giftId": "23824",
+    "name": "Tatanapełenej",
+    "points": 1,
+    "image": "tatanape-enej-23824.webp"
   },
   {
     "giftId": "32946",
@@ -12096,6 +12246,12 @@
     "image": "tim-lion-19650.webp"
   },
   {
+    "giftId": "28835",
+    "name": "Tinig ng Pinuno",
+    "points": 1,
+    "image": "tinig-ng-pinuno-28835.webp"
+  },
+  {
     "giftId": "1124058",
     "name": "tish",
     "points": 1,
@@ -12346,6 +12502,12 @@
     "name": "Vân Hạ",
     "points": 1,
     "image": "van-ha-225348.webp"
+  },
+  {
+    "giftId": "636734",
+    "name": "Vargas LMV",
+    "points": 1,
+    "image": "vargas-lmv-636734.webp"
   },
   {
     "giftId": "513389",
@@ -12606,6 +12768,12 @@
     "image": "yeri-260065.webp"
   },
   {
+    "giftId": "87399",
+    "name": "Yess Traviesa",
+    "points": 1,
+    "image": "yess-traviesa-87399.webp"
+  },
+  {
     "giftId": "120472",
     "name": "Yoani",
     "points": 1,
@@ -12652,6 +12820,12 @@
     "name": "yovera",
     "points": 1,
     "image": "yovera-26991.webp"
+  },
+  {
+    "giftId": "56978",
+    "name": "Yoyo咖啡",
+    "points": 1,
+    "image": "yoyo-56978.webp"
   },
   {
     "giftId": "27264",
@@ -12904,6 +13078,12 @@
     "name": "Оливка у вінку",
     "points": 1,
     "image": "gift-48837.webp"
+  },
+  {
+    "giftId": "484015",
+    "name": "Прайд Зовёт",
+    "points": 1,
+    "image": "gift-484015.webp"
   },
   {
     "giftId": "1241934",
@@ -13198,6 +13378,24 @@
     "name": "กระต่ายหน้ามึน",
     "points": 1,
     "image": "gift-31751.webp"
+  },
+  {
+    "giftId": "24496",
+    "name": "นารี",
+    "points": 1,
+    "image": "gift-24496.webp"
+  },
+  {
+    "giftId": "43515",
+    "name": "พิมโม่จุ๊กกรู๊",
+    "points": 1,
+    "image": "gift-43515.webp"
+  },
+  {
+    "giftId": "42953",
+    "name": "ကလေးဆိုးလေး",
+    "points": 1,
+    "image": "gift-42953.webp"
   },
   {
     "giftId": "255166",
@@ -14004,6 +14202,12 @@
     "image": "gift-21381.webp"
   },
   {
+    "giftId": "21549",
+    "name": "ギリギリウィンク",
+    "points": 1,
+    "image": "gift-21549.webp"
+  },
+  {
     "giftId": "31550",
     "name": "こうやレッド",
     "points": 1,
@@ -14064,6 +14268,12 @@
     "image": "gift-43125.webp"
   },
   {
+    "giftId": "22893",
+    "name": "タロリスアザラシ",
+    "points": 1,
+    "image": "gift-22893.webp"
+  },
+  {
     "giftId": "29006",
     "name": "ちぇおんチーム",
     "points": 1,
@@ -14098,6 +14308,12 @@
     "name": "なつのささやき",
     "points": 1,
     "image": "gift-170302.webp"
+  },
+  {
+    "giftId": "29741",
+    "name": "なりたメガネ",
+    "points": 1,
+    "image": "gift-29741.webp"
   },
   {
     "giftId": "35480",
@@ -14146,6 +14362,12 @@
     "name": "ふわり招き猫",
     "points": 1,
     "image": "gift-65389.webp"
+  },
+  {
+    "giftId": "29564",
+    "name": "べにじゃタコ",
+    "points": 1,
+    "image": "gift-29564.webp"
   },
   {
     "giftId": "36774",
@@ -14262,6 +14484,12 @@
     "image": "gift-29247.webp"
   },
   {
+    "giftId": "1470997",
+    "name": "你是唯一",
+    "points": 1,
+    "image": "gift-1470997.webp"
+  },
+  {
     "giftId": "684114",
     "name": "倩倩公主",
     "points": 1,
@@ -14298,6 +14526,12 @@
     "image": "gift-28429.webp"
   },
   {
+    "giftId": "1015092",
+    "name": "天總會亮的你也會",
+    "points": 1,
+    "image": "gift-1015092.webp"
+  },
+  {
     "giftId": "31408",
     "name": "安室日记",
     "points": 1,
@@ -14326,6 +14560,12 @@
     "name": "星のエール",
     "points": 1,
     "image": "gift-119287.webp"
+  },
+  {
+    "giftId": "997656",
+    "name": "杏鈊瑤",
+    "points": 1,
+    "image": "gift-997656.webp"
   },
   {
     "giftId": "29770",
@@ -15288,6 +15528,12 @@
     "image": "pier-popsicle-666260.webp"
   },
   {
+    "giftId": "1428922",
+    "name": "PK Cheer bump",
+    "points": 10,
+    "image": "pk-cheer-bump-1428922.webp"
+  },
+  {
     "giftId": "1487485",
     "name": "PK Cheer bump",
     "points": 10,
@@ -16156,6 +16402,12 @@
     "name": "Pixel GG",
     "points": 99,
     "image": "pixel-gg-14617.webp"
+  },
+  {
+    "giftId": "1428921",
+    "name": "PK Cheer Towel",
+    "points": 99,
+    "image": "pk-cheer-towel-1428921.webp"
   },
   {
     "giftId": "17293",
@@ -17370,6 +17622,12 @@
     "image": "nakamachi-pirate-1339699.webp"
   },
   {
+    "giftId": "1335311",
+    "name": "Naree",
+    "points": 199,
+    "image": "naree-1335311.webp"
+  },
+  {
     "giftId": "1326331",
     "name": "NAZRY NATION",
     "points": 199,
@@ -18448,6 +18706,12 @@
     "name": "Ostrich Attack",
     "points": 249,
     "image": "ostrich-attack-1542212.webp"
+  },
+  {
+    "giftId": "1428924",
+    "name": "PK Paw Bump",
+    "points": 249,
+    "image": "pk-paw-bump-1428924.webp"
   },
   {
     "giftId": "1487486",
