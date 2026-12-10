@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "version": 88,
-  "updatedAt": "2026-12-10T03:20:53.319Z",
+  "version": 89,
+  "updatedAt": "2026-12-10T23:08:21.496Z",
   "scope": "worldwide-reference",
   "catalog": {
     "path": "catalog/all.json",
-    "count": 4271,
-    "sha256": "f580de5d4ee3113f76148476c3aceba7258bfacbd29872bfdd5f11dab383ced1"
+    "count": 4325,
+    "sha256": "73f0103b5ad0868d556eb324af3190d9fc1927eb26c6f6dbda11f4ff52e6fc35"
   },
   "regions": {},
   "sources": {
     "tiktools": {
       "endpoint": "https://api.tik.tools/webcast/gift_info",
-      "count": 4037
+      "count": 4090
     },
     "legacy": {
       "retainedOnly": 1,
@@ -23,14 +23,14 @@
     "hosting": "github",
     "baseUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/",
     "directory": "images/",
-    "count": 3439,
-    "totalBytes": 168457788,
+    "count": 3493,
+    "totalBytes": 174071740,
     "index": {
       "path": "catalog/image-index.json",
-      "sha256": "011677af8c9be49b883e419335417b81262939af608c569a2b73769de5c0b3e9"
+      "sha256": "0d8e7161ce4a3adcb705d717acc8840f324e6dfa7cbeca84f9a8085ce38a5d95"
     },
     "publicBaseUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/",
-    "publicFileCount": 4271
+    "publicFileCount": 4325
   },
   "ordering": {
     "path": "catalog/priority/ae.json",
@@ -43,10 +43,10 @@
   },
   "details": {
     "path": "catalog/details.json",
-    "sha256": "510d8b3e8b90a9874858a160e30cf9c12e147486c1b7eeeb9ac2ab112c203197"
+    "sha256": "82c42ce919aaa1b62af1af1ad7d6f3369bd065acd9428738cc5799d85e42b6d8"
   },
   "studioCatalog": {
     "path": "catalog/studio.json",
-    "sha256": "753f849b2e23d5709cf12906e9fdc55a805a4e76ef15db107881f9c0b8d1cf53"
+    "sha256": "b7effc76eac0845fe8da1e3a7362d3d2a2c1be18c2a023e6c79c0ae11a603693"
   }
 }
