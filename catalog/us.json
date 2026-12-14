@@ -1757,7 +1757,8 @@
   {
     "giftIds": [
       "1534133",
-      "1545257"
+      "1545257",
+      "1585365"
     ],
     "name": "Snowy Heart",
     "points": 1,
@@ -1914,6 +1915,14 @@
     "name": "Techno LH",
     "points": 1,
     "image": "techno-lh-51562.webp"
+  },
+  {
+    "giftIds": [
+      "34626"
+    ],
+    "name": "Techno Planet",
+    "points": 1,
+    "image": "techno-planet-34626.webp"
   },
   {
     "giftIds": [
@@ -4735,7 +4744,8 @@
   {
     "giftIds": [
       "1534132",
-      "1545258"
+      "1545258",
+      "1585364"
     ],
     "name": "Snowy Penguin",
     "points": 249,
@@ -6558,7 +6568,8 @@
   },
   {
     "giftIds": [
-      "9688"
+      "9688",
+      "1577641"
     ],
     "name": "Snowglobe",
     "points": 499,
@@ -6988,7 +6999,8 @@
   {
     "giftIds": [
       "1534131",
-      "1545266"
+      "1545266",
+      "1585363"
     ],
     "name": "Snowy Seal",
     "points": 500,
@@ -8448,6 +8460,7 @@
   {
     "giftIds": [
       "8889",
+      "13552",
       "13643",
       "14031",
       "14037",
@@ -8586,7 +8599,8 @@
     "giftIds": [
       "1534130",
       "1545269",
-      "1562554"
+      "1562554",
+      "1585361"
     ],
     "name": "Snowy Lynx",
     "points": 2999,
@@ -9483,7 +9497,8 @@
   {
     "giftIds": [
       "1534129",
-      "1545272"
+      "1545272",
+      "1585360"
     ],
     "name": "Snowy Bear",
     "points": 6999,
@@ -9677,7 +9692,8 @@
   },
   {
     "giftIds": [
-      "13289"
+      "13289",
+      "13487"
     ],
     "name": "Cookie Clique",
     "points": 10999,
@@ -11128,6 +11144,14 @@
   },
   {
     "giftIds": [
+      "52910"
+    ],
+    "name": "Anggun Josss",
+    "points": 1,
+    "image": "anggun-josss-52910.webp"
+  },
+  {
+    "giftIds": [
       "208202"
     ],
     "name": "Angika",
@@ -11293,6 +11317,14 @@
     "name": "Arrow Hug",
     "points": 1,
     "image": "arrow-hug-1453824.webp"
+  },
+  {
+    "giftIds": [
+      "152641"
+    ],
+    "name": "Ashley",
+    "points": 1,
+    "image": "ashley-152641.webp"
   },
   {
     "giftIds": [
@@ -11890,6 +11922,14 @@
   },
   {
     "giftIds": [
+      "153326"
+    ],
+    "name": "Bunny Mila",
+    "points": 1,
+    "image": "bunny-mila-153326.webp"
+  },
+  {
+    "giftIds": [
       "23241"
     ],
     "name": "Burrito buds",
@@ -12143,6 +12183,14 @@
     "name": "Chateau lovers",
     "points": 1,
     "image": "chateau-lovers-118781.webp"
+  },
+  {
+    "giftIds": [
+      "59837"
+    ],
+    "name": "Chế Ba Lan Hồ",
+    "points": 1,
+    "image": "che-ba-lan-ho-59837.webp"
   },
   {
     "giftIds": [
@@ -12476,6 +12524,14 @@
   },
   {
     "giftIds": [
+      "40756"
+    ],
+    "name": "Corona Cañita",
+    "points": 1,
+    "image": "corona-canita-40756.webp"
+  },
+  {
+    "giftIds": [
       "747358"
     ],
     "name": "Cory Bloom",
@@ -12538,6 +12594,14 @@
     "name": "Crispy Glow",
     "points": 1,
     "image": "crispy-glow-1258576.webp"
+  },
+  {
+    "giftIds": [
+      "1346380"
+    ],
+    "name": "Cristi",
+    "points": 1,
+    "image": "cristi-1346380.webp"
   },
   {
     "giftIds": [
@@ -13921,6 +13985,14 @@
   },
   {
     "giftIds": [
+      "1580538"
+    ],
+    "name": "Habibi Bolt",
+    "points": 1,
+    "image": "habibi-bolt-1580538.webp"
+  },
+  {
+    "giftIds": [
       "1483033"
     ],
     "name": "Habibi Topuz",
@@ -14287,6 +14359,14 @@
     "name": "Ismael Cotillas",
     "points": 1,
     "image": "ismael-cotillas-31182.webp"
+  },
+  {
+    "giftIds": [
+      "33146"
+    ],
+    "name": "iu heartme",
+    "points": 1,
+    "image": "iu-heartme-33146.webp"
   },
   {
     "giftIds": [
@@ -14674,6 +14754,14 @@
   },
   {
     "giftIds": [
+      "138499"
+    ],
+    "name": "Karen Rizos",
+    "points": 1,
+    "image": "karen-rizos-138499.webp"
+  },
+  {
+    "giftIds": [
       "164812"
     ],
     "name": "Karina Pose",
@@ -14826,11 +14914,27 @@
   },
   {
     "giftIds": [
+      "1535017"
+    ],
+    "name": "King R",
+    "points": 1,
+    "image": "king-r-1535017.webp"
+  },
+  {
+    "giftIds": [
       "133384"
     ],
     "name": "Kingston Wura",
     "points": 1,
     "image": "kingston-wura-133384.webp"
+  },
+  {
+    "giftIds": [
+      "163258"
+    ],
+    "name": "Kitchen Mama",
+    "points": 1,
+    "image": "kitchen-mama-163258.webp"
   },
   {
     "giftIds": [
@@ -15660,6 +15764,14 @@
   },
   {
     "giftIds": [
+      "1507498"
+    ],
+    "name": "MARI",
+    "points": 1,
+    "image": "mari-1507498.webp"
+  },
+  {
+    "giftIds": [
       "108865"
     ],
     "name": "Maria c",
@@ -16221,6 +16333,14 @@
   },
   {
     "giftIds": [
+      "382441"
+    ],
+    "name": "Nachia Senyum",
+    "points": 1,
+    "image": "nachia-senyum-382441.webp"
+  },
+  {
+    "giftIds": [
       "180353"
     ],
     "name": "Nao",
@@ -16426,6 +16546,14 @@
     "name": "No.1 Saludo",
     "points": 1,
     "image": "no-1-saludo-50496.webp"
+  },
+  {
+    "giftIds": [
+      "306137"
+    ],
+    "name": "Nocellina",
+    "points": 1,
+    "image": "nocellina-306137.webp"
   },
   {
     "giftIds": [
@@ -17456,6 +17584,14 @@
   },
   {
     "giftIds": [
+      "1533717"
+    ],
+    "name": "Riaverse",
+    "points": 1,
+    "image": "riaverse-1533717.webp"
+  },
+  {
+    "giftIds": [
       "1533298"
     ],
     "name": "Rice",
@@ -17797,6 +17933,14 @@
     "name": "SAV فاميليا",
     "points": 1,
     "image": "sav-51371.webp"
+  },
+  {
+    "giftIds": [
+      "110628"
+    ],
+    "name": "SCORPION",
+    "points": 1,
+    "image": "scorpion-110628.webp"
   },
   {
     "giftIds": [
@@ -18490,6 +18634,14 @@
   },
   {
     "giftIds": [
+      "1021956"
+    ],
+    "name": "Tamily",
+    "points": 1,
+    "image": "tamily-1021956.webp"
+  },
+  {
+    "giftIds": [
       "1021222"
     ],
     "name": "Tamimi LOVE",
@@ -18615,6 +18767,14 @@
     "name": "Team Ezther",
     "points": 1,
     "image": "team-ezther-125937.webp"
+  },
+  {
+    "giftIds": [
+      "282452"
+    ],
+    "name": "Team Fani",
+    "points": 1,
+    "image": "team-fani-282452.webp"
   },
   {
     "giftIds": [
@@ -18871,6 +19031,14 @@
     "name": "Tia Vicky",
     "points": 1,
     "image": "tia-vicky-229199.webp"
+  },
+  {
+    "giftIds": [
+      "24307"
+    ],
+    "name": "Tianny",
+    "points": 1,
+    "image": "tianny-24307.webp"
   },
   {
     "giftIds": [
@@ -19175,6 +19343,14 @@
     "name": "UNISON",
     "points": 1,
     "image": "unison-95853.webp"
+  },
+  {
+    "giftIds": [
+      "62270"
+    ],
+    "name": "Univer Chảy",
+    "points": 1,
+    "image": "univer-chay-62270.webp"
   },
   {
     "giftIds": [
@@ -19531,6 +19707,14 @@
   },
   {
     "giftIds": [
+      "895360"
+    ],
+    "name": "Xaaji",
+    "points": 1,
+    "image": "xaaji-895360.webp"
+  },
+  {
+    "giftIds": [
       "439255"
     ],
     "name": "XآرتستX",
@@ -19683,6 +19867,14 @@
   },
   {
     "giftIds": [
+      "71272"
+    ],
+    "name": "Zaga Charge",
+    "points": 1,
+    "image": "zaga-charge-71272.webp"
+  },
+  {
+    "giftIds": [
       "168632"
     ],
     "name": "Zara Yuragi",
@@ -19824,6 +20016,14 @@
     "name": "Анора",
     "points": 1,
     "image": "gift-171225.webp"
+  },
+  {
+    "giftIds": [
+      "50763"
+    ],
+    "name": "Асхаттың Ашлямфуы",
+    "points": 1,
+    "image": "gift-50763.webp"
   },
   {
     "giftIds": [
@@ -20403,6 +20603,14 @@
   },
   {
     "giftIds": [
+      "1000292"
+    ],
+    "name": "الإيثاريين",
+    "points": 1,
+    "image": "gift-1000292.webp"
+  },
+  {
+    "giftIds": [
       "186337"
     ],
     "name": "البسطاوي King",
@@ -20696,6 +20904,14 @@
     "name": "سيرينا",
     "points": 1,
     "image": "gift-210010.webp"
+  },
+  {
+    "giftIds": [
+      "598008"
+    ],
+    "name": "سيفورا",
+    "points": 1,
+    "image": "gift-598008.webp"
   },
   {
     "giftIds": [
@@ -21240,6 +21456,14 @@
     "name": "다미 냥이",
     "points": 1,
     "image": "gift-38593.webp"
+  },
+  {
+    "giftIds": [
+      "47303"
+    ],
+    "name": "다정한 손인사",
+    "points": 1,
+    "image": "gift-47303.webp"
   },
   {
     "giftIds": [
@@ -22379,6 +22603,14 @@
   },
   {
     "giftIds": [
+      "122527"
+    ],
+    "name": "ハチのしっぽ",
+    "points": 1,
+    "image": "gift-122527.webp"
+  },
+  {
+    "giftIds": [
       "22884"
     ],
     "name": "はちゃんのうさぎ",
@@ -22787,6 +23019,14 @@
   },
   {
     "giftIds": [
+      "224037"
+    ],
+    "name": "心有林浠",
+    "points": 1,
+    "image": "gift-224037.webp"
+  },
+  {
+    "giftIds": [
       "151403"
     ],
     "name": "我鳥很大",
@@ -22843,11 +23083,27 @@
   },
   {
     "giftIds": [
+      "26474"
+    ],
+    "name": "束縛の合図",
+    "points": 1,
+    "image": "gift-26474.webp"
+  },
+  {
+    "giftIds": [
       "137215"
     ],
     "name": "桃家军",
     "points": 1,
     "image": "gift-137215.webp"
+  },
+  {
+    "giftIds": [
+      "1495820"
+    ],
+    "name": "桉桉",
+    "points": 1,
+    "image": "gift-1495820.webp"
   },
   {
     "giftIds": [
@@ -23980,6 +24236,14 @@
   },
   {
     "giftIds": [
+      "1577610"
+    ],
+    "name": "Tom Christmas",
+    "points": 10,
+    "image": "tom-christmas-1577610.webp"
+  },
+  {
+    "giftIds": [
       "934834"
     ],
     "name": "Travel With Me",
@@ -24247,6 +24511,14 @@
     "name": "Giftstar Christmas",
     "points": 25,
     "image": "giftstar-christmas-1481334.webp"
+  },
+  {
+    "giftIds": [
+      "1557909"
+    ],
+    "name": "Giftstar Snow",
+    "points": 25,
+    "image": "giftstar-snow-1557909.webp"
   },
   {
     "giftIds": [
@@ -24747,7 +25019,8 @@
   },
   {
     "giftIds": [
-      "17566"
+      "17566",
+      "1557911"
     ],
     "name": "Coffee on me",
     "points": 100,
@@ -25109,6 +25382,14 @@
     "name": "Chas kar",
     "points": 199,
     "image": "chas-kar-1323503.webp"
+  },
+  {
+    "giftIds": [
+      "1323138"
+    ],
+    "name": "Chế ba 528",
+    "points": 199,
+    "image": "che-ba-528-1323138.webp"
   },
   {
     "giftIds": [
@@ -27284,6 +27565,14 @@
   },
   {
     "giftIds": [
+      "1557915"
+    ],
+    "name": "Soup for the Soul",
+    "points": 550,
+    "image": "soup-for-the-soul-1557915.webp"
+  },
+  {
+    "giftIds": [
       "1272112"
     ],
     "name": "fruit Treasure Box",
@@ -28014,6 +28303,14 @@
   },
   {
     "giftIds": [
+      "1557916"
+    ],
+    "name": "A Cozy Winter",
+    "points": 1500,
+    "image": "a-cozy-winter-1557916.webp"
+  },
+  {
+    "giftIds": [
       "136273"
     ],
     "name": "Audience Laughter",
@@ -28292,7 +28589,8 @@
   },
   {
     "giftIds": [
-      "17573"
+      "17573",
+      "1557912"
     ],
     "name": "Fall Candle",
     "points": 1999,
@@ -29387,6 +29685,14 @@
     "name": "Simi Charro",
     "points": 5000,
     "image": "simi-charro-1189578.webp"
+  },
+  {
+    "giftIds": [
+      "1577650"
+    ],
+    "name": "Snowman",
+    "points": 5000,
+    "image": "snowman-1577650.webp"
   },
   {
     "giftIds": [
