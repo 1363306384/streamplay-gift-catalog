@@ -660,6 +660,12 @@
     "image": "gift-46097.webp"
   },
   {
+    "giftId": "53673",
+    "name": "تحية تقدير",
+    "points": 1,
+    "image": "gift-53673.webp"
+  },
+  {
     "giftId": "706062",
     "name": "تحية جويد",
     "points": 1,
@@ -898,6 +904,12 @@
     "name": "نوفي",
     "points": 1,
     "image": "gift-189189.webp"
+  },
+  {
+    "giftId": "154373",
+    "name": "هابوشي سيلفي",
+    "points": 1,
+    "image": "gift-154373.webp"
   },
   {
     "giftId": "22268",
@@ -6324,6 +6336,12 @@
     "image": "alpha-artaevius-1232951.webp"
   },
   {
+    "giftId": "23610",
+    "name": "Alxndr León",
+    "points": 1,
+    "image": "alxndr-leon-23610.webp"
+  },
+  {
     "giftId": "25851",
     "name": "Amani Wings",
     "points": 1,
@@ -7362,6 +7380,12 @@
     "image": "cat-tee-wave-1114758.webp"
   },
   {
+    "giftId": "1263765",
+    "name": "CC小公舉",
+    "points": 1,
+    "image": "cc-1263765.webp"
+  },
+  {
     "giftId": "44288",
     "name": "Celina Chains",
     "points": 1,
@@ -7992,6 +8016,12 @@
     "image": "dano-roz-27581.webp"
   },
   {
+    "giftId": "31298",
+    "name": "Dantas Cinza",
+    "points": 1,
+    "image": "dantas-cinza-31298.webp"
+  },
+  {
     "giftId": "23375",
     "name": "Dante Universe",
     "points": 1,
@@ -8584,6 +8614,12 @@
     "name": "FAMILY INFINITY",
     "points": 1,
     "image": "family-infinity-36024.webp"
+  },
+  {
+    "giftId": "114565",
+    "name": "Famous",
+    "points": 1,
+    "image": "famous-114565.webp"
   },
   {
     "giftId": "15563",
@@ -9642,10 +9678,22 @@
     "image": "ivy-38494.webp"
   },
   {
+    "giftId": "26945",
+    "name": "Izzue Geram",
+    "points": 1,
+    "image": "izzue-geram-26945.webp"
+  },
+  {
     "giftId": "1277974",
     "name": "J L V",
     "points": 1,
     "image": "j-l-v-1277974.webp"
+  },
+  {
+    "giftId": "21151",
+    "name": "J4mes Army Bat",
+    "points": 1,
+    "image": "j4mes-army-bat-21151.webp"
   },
   {
     "giftId": "41479",
@@ -10164,6 +10212,12 @@
     "image": "kk7-682004.webp"
   },
   {
+    "giftId": "1200959",
+    "name": "KL Charm",
+    "points": 1,
+    "image": "kl-charm-1200959.webp"
+  },
+  {
     "giftId": "1448921",
     "name": "Klaudia Glow",
     "points": 1,
@@ -10216,6 +10270,12 @@
     "name": "Kue Tabi",
     "points": 1,
     "image": "kue-tabi-1213613.webp"
+  },
+  {
+    "giftId": "1486231",
+    "name": "Kuşum",
+    "points": 1,
+    "image": "kusum-1486231.webp"
   },
   {
     "giftId": "889728",
@@ -10330,6 +10390,12 @@
     "name": "Laura Heart",
     "points": 1,
     "image": "laura-heart-1446057.webp"
+  },
+  {
+    "giftId": "1235178",
+    "name": "Laura Wink",
+    "points": 1,
+    "image": "laura-wink-1235178.webp"
   },
   {
     "giftId": "24178",
@@ -10654,6 +10720,12 @@
     "name": "Loup Masqué",
     "points": 1,
     "image": "loup-masque-1092076.webp"
+  },
+  {
+    "giftId": "991310",
+    "name": "Love",
+    "points": 1,
+    "image": "love-991310.webp"
   },
   {
     "giftId": "1414991",
@@ -11886,6 +11958,12 @@
     "image": "pan-kropka-771294.webp"
   },
   {
+    "giftId": "1273354",
+    "name": "Panda in Cover",
+    "points": 1,
+    "image": "panda-in-cover-1273354.webp"
+  },
+  {
     "giftId": "536259",
     "name": "Pandora Viva",
     "points": 1,
@@ -11950,6 +12028,12 @@
     "name": "Patis Patitas",
     "points": 1,
     "image": "patis-patitas-73759.webp"
+  },
+  {
+    "giftId": "33027",
+    "name": "Patito",
+    "points": 1,
+    "image": "patito-33027.webp"
   },
   {
     "giftId": "149189",
@@ -12222,6 +12306,12 @@
     "image": "positive-1044982.webp"
   },
   {
+    "giftId": "302842",
+    "name": "Pow",
+    "points": 1,
+    "image": "pow-302842.webp"
+  },
+  {
     "giftId": "10996",
     "name": "Power hug",
     "points": 1,
@@ -12256,6 +12346,12 @@
     "name": "Prenses Selamı",
     "points": 1,
     "image": "prenses-selam-226400.webp"
+  },
+  {
+    "giftId": "1592479",
+    "name": "Present",
+    "points": 1,
+    "image": "present-1592479.webp"
   },
   {
     "giftId": "54155",
@@ -13384,6 +13480,12 @@
     "name": "SOS Squad Ribbon",
     "points": 1,
     "image": "sos-squad-ribbon-40120.webp"
+  },
+  {
+    "giftId": "183215",
+    "name": "Sosa Charge",
+    "points": 1,
+    "image": "sosa-charge-183215.webp"
   },
   {
     "giftId": "22708",
@@ -14622,6 +14724,12 @@
     "image": "walter-dorado-121200.webp"
   },
   {
+    "giftId": "1326337",
+    "name": "Warm Embrace",
+    "points": 1,
+    "image": "warm-embrace-1326337.webp"
+  },
+  {
     "giftId": "1410189",
     "name": "WaZe",
     "points": 1,
@@ -15174,6 +15282,12 @@
     "image": "gift-187080.webp"
   },
   {
+    "giftId": "982050",
+    "name": "Ислам",
+    "points": 1,
+    "image": "gift-982050.webp"
+  },
+  {
     "giftId": "1289258",
     "name": "Іспанська Корона",
     "points": 1,
@@ -15724,6 +15838,12 @@
     "name": "นารี",
     "points": 1,
     "image": "gift-24496.webp"
+  },
+  {
+    "giftId": "170580",
+    "name": "เปิดไพ่ทำนาย",
+    "points": 1,
+    "image": "gift-170580.webp"
   },
   {
     "giftId": "43515",
@@ -17040,10 +17160,22 @@
     "image": "gift-31408.webp"
   },
   {
+    "giftId": "28760",
+    "name": "家に帰れない旅人",
+    "points": 1,
+    "image": "gift-28760.webp"
+  },
+  {
     "giftId": "37227",
     "name": "小Z好帥",
     "points": 1,
     "image": "z-37227.webp"
+  },
+  {
+    "giftId": "1524848",
+    "name": "小星是我麻麻",
+    "points": 1,
+    "image": "gift-1524848.webp"
   },
   {
     "giftId": "34365",
@@ -17296,6 +17428,12 @@
     "name": "進撃の奇想天外",
     "points": 1,
     "image": "gift-21421.webp"
+  },
+  {
+    "giftId": "22832",
+    "name": "金髪のゆうが",
+    "points": 1,
+    "image": "gift-22832.webp"
   },
   {
     "giftId": "69455",
@@ -21172,6 +21310,12 @@
     "name": "蛇姫応援",
     "points": 199,
     "image": "gift-1327886.webp"
+  },
+  {
+    "giftId": "1322401",
+    "name": "赤の踊り子エール",
+    "points": 199,
+    "image": "gift-1322401.webp"
   },
   {
     "giftId": "1328998",
@@ -25152,6 +25296,12 @@
     "image": "moonlight-flower-9588.webp"
   },
   {
+    "giftId": "1592361",
+    "name": "Santa Melody",
+    "points": 1400,
+    "image": "santa-melody-1592361.webp"
+  },
+  {
     "giftId": "12253",
     "name": "Secret Society",
     "points": 1400,
@@ -25816,6 +25966,12 @@
     "name": "Dancing Capybaras",
     "points": 2200,
     "image": "dancing-capybaras-8806.webp"
+  },
+  {
+    "giftId": "1592570",
+    "name": "Fireworks show",
+    "points": 2200,
+    "image": "fireworks-show-1592570.webp"
   },
   {
     "giftId": "12709",
