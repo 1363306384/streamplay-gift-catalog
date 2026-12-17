@@ -1,5 +1,11 @@
 [
   {
+    "giftId": "18812",
+    "name": "2026",
+    "points": 1,
+    "image": "2026-18812.webp"
+  },
+  {
     "giftId": "1531590",
     "name": "7amodyy",
     "points": 1,
@@ -366,6 +372,12 @@
     "image": "nood-1564193.webp"
   },
   {
+    "giftId": "1546655",
+    "name": "Nusantara Coin",
+    "points": 1,
+    "image": "nusantara-coin-1546655.webp"
+  },
+  {
     "giftId": "19439",
     "name": "Oldies",
     "points": 1,
@@ -672,6 +684,12 @@
     "image": "gift-879078.webp"
   },
   {
+    "giftId": "929356",
+    "name": "دندونه",
+    "points": 1,
+    "image": "gift-929356.webp"
+  },
+  {
     "giftId": "158479",
     "name": "ربعي يلا",
     "points": 1,
@@ -694,6 +712,12 @@
     "name": "ساشا المزدانة",
     "points": 1,
     "image": "gift-197394.webp"
+  },
+  {
+    "giftId": "214421",
+    "name": "سحب RQ",
+    "points": 1,
+    "image": "rq-214421.webp"
   },
   {
     "giftId": "210010",
@@ -1654,6 +1678,12 @@
     "name": "Mountain Baby",
     "points": 100,
     "image": "mountain-baby-1462840.webp"
+  },
+  {
+    "giftId": "1546657",
+    "name": "Nusantara Treasure",
+    "points": 100,
+    "image": "nusantara-treasure-1546657.webp"
   },
   {
     "giftId": "59317",
@@ -3606,6 +3636,12 @@
     "image": "drum-pop-139584.webp"
   },
   {
+    "giftId": "1546658",
+    "name": "Eureka Moment",
+    "points": 500,
+    "image": "eureka-moment-1546658.webp"
+  },
+  {
     "giftId": "5831",
     "name": "Flower Show",
     "points": 500,
@@ -4530,6 +4566,12 @@
     "image": "stage-dive-1462895.webp"
   },
   {
+    "giftId": "1557863",
+    "name": "2026 Blind box",
+    "points": 2026,
+    "image": "2026-blind-box-1557863.webp"
+  },
+  {
     "giftId": "6820",
     "name": "Whale Diving",
     "points": 2150,
@@ -5262,6 +5304,12 @@
     "image": "blueberry-monster-1428940.webp"
   },
   {
+    "giftId": "1546668",
+    "name": "Nusantara Wonder",
+    "points": 7000,
+    "image": "nusantara-wonder-1546668.webp"
+  },
+  {
     "giftId": "1322365",
     "name": "Rally Car",
     "points": 7000,
@@ -5676,6 +5724,12 @@
     "image": "white-tiger-14440.webp"
   },
   {
+    "giftId": "1557871",
+    "name": "LIVE best stage",
+    "points": 16999,
+    "image": "live-best-stage-1557871.webp"
+  },
+  {
     "giftId": "9466",
     "name": "Amusement Park",
     "points": 17000,
@@ -6066,6 +6120,12 @@
     "image": "aceno-lzz-84993.webp"
   },
   {
+    "giftId": "607779",
+    "name": "Adler 717",
+    "points": 1,
+    "image": "adler-717-607779.webp"
+  },
+  {
     "giftId": "502367",
     "name": "Adriana Vrăjită",
     "points": 1,
@@ -6408,6 +6468,12 @@
     "image": "anjo-281872.webp"
   },
   {
+    "giftId": "1517701",
+    "name": "Annemmm",
+    "points": 1,
+    "image": "annemmm-1517701.webp"
+  },
+  {
     "giftId": "238027",
     "name": "Annina",
     "points": 1,
@@ -6628,6 +6694,12 @@
     "name": "Aziz Flex",
     "points": 1,
     "image": "aziz-flex-120606.webp"
+  },
+  {
+    "giftId": "49105",
+    "name": "Babado Forte",
+    "points": 1,
+    "image": "babado-forte-49105.webp"
   },
   {
     "giftId": "32674",
@@ -7170,6 +7242,12 @@
     "image": "camdade-roar-30043.webp"
   },
   {
+    "giftId": "957616",
+    "name": "Camila G",
+    "points": 1,
+    "image": "camila-g-957616.webp"
+  },
+  {
     "giftId": "37645",
     "name": "Camille Azur",
     "points": 1,
@@ -7432,6 +7510,12 @@
     "name": "Chlo",
     "points": 1,
     "image": "chlo-1416419.webp"
+  },
+  {
+    "giftId": "162101",
+    "name": "Chris",
+    "points": 1,
+    "image": "chris-162101.webp"
   },
   {
     "giftId": "19684",
@@ -7798,6 +7882,12 @@
     "name": "Cupid kiss",
     "points": 1,
     "image": "cupid-kiss-1528556.webp"
+  },
+  {
+    "giftId": "1314222",
+    "name": "Cute Riley",
+    "points": 1,
+    "image": "cute-riley-1314222.webp"
   },
   {
     "giftId": "39221",
@@ -8752,6 +8842,12 @@
     "name": "Fuky",
     "points": 1,
     "image": "fuky-1255770.webp"
+  },
+  {
+    "giftId": "21958",
+    "name": "Furia Bestial",
+    "points": 1,
+    "image": "furia-bestial-21958.webp"
   },
   {
     "giftId": "48063",
@@ -10860,6 +10956,12 @@
     "image": "marian-inima-1397797.webp"
   },
   {
+    "giftId": "47797",
+    "name": "Mariana Aurie",
+    "points": 1,
+    "image": "mariana-aurie-47797.webp"
+  },
+  {
     "giftId": "49732",
     "name": "Mariana Orb",
     "points": 1,
@@ -11238,6 +11340,12 @@
     "image": "monique-chic-177525.webp"
   },
   {
+    "giftId": "19681",
+    "name": "Monkey Mischief",
+    "points": 1,
+    "image": "monkey-mischief-19681.webp"
+  },
+  {
     "giftId": "102763",
     "name": "MonPetitBebeVino",
     "points": 1,
@@ -11598,12 +11706,6 @@
     "image": "nupe-durag-36096.webp"
   },
   {
-    "giftId": "1546655",
-    "name": "Nusantara Coin",
-    "points": 1,
-    "image": "nusantara-coin-1546655.webp"
-  },
-  {
     "giftId": "46998",
     "name": "Nyugodt Apróság",
     "points": 1,
@@ -11838,6 +11940,12 @@
     "image": "patrik-211907.webp"
   },
   {
+    "giftId": "58515",
+    "name": "Patrizia XOXO",
+    "points": 1,
+    "image": "patrizia-xoxo-58515.webp"
+  },
+  {
     "giftId": "25526",
     "name": "Patrona Daya",
     "points": 1,
@@ -11956,6 +12064,12 @@
     "name": "Pink Bowl Slime",
     "points": 1,
     "image": "pink-bowl-slime-1511179.webp"
+  },
+  {
+    "giftId": "23591",
+    "name": "Pink Crashout",
+    "points": 1,
+    "image": "pink-crashout-23591.webp"
   },
   {
     "giftId": "1530105",
@@ -12712,6 +12826,12 @@
     "name": "Rycerski Znak",
     "points": 1,
     "image": "rycerski-znak-96869.webp"
+  },
+  {
+    "giftId": "33834",
+    "name": "Ryssi Matsala",
+    "points": 1,
+    "image": "ryssi-matsala-33834.webp"
   },
   {
     "giftId": "212479",
@@ -14232,6 +14352,12 @@
     "image": "udon-noodles-1473157.webp"
   },
   {
+    "giftId": "1533637",
+    "name": "Uliverso",
+    "points": 1,
+    "image": "uliverso-1533637.webp"
+  },
+  {
     "giftId": "115510",
     "name": "umbrella",
     "points": 1,
@@ -14278,6 +14404,18 @@
     "name": "Út đáng iu",
     "points": 1,
     "image": "ut-ang-iu-102474.webp"
+  },
+  {
+    "giftId": "564552",
+    "name": "V",
+    "points": 1,
+    "image": "v-564552.webp"
+  },
+  {
+    "giftId": "86389",
+    "name": "Val Pulgar Arriba",
+    "points": 1,
+    "image": "val-pulgar-arriba-86389.webp"
   },
   {
     "giftId": "115686",
@@ -15334,6 +15472,12 @@
     "name": "خنسا رانی",
     "points": 1,
     "image": "gift-48882.webp"
+  },
+  {
+    "giftId": "53266",
+    "name": "راجہ ایگل",
+    "points": 1,
+    "image": "gift-53266.webp"
   },
   {
     "giftId": "820102",
@@ -17100,6 +17244,12 @@
     "image": "gift-52744.webp"
   },
   {
+    "giftId": "152424",
+    "name": "阿彌陀佛",
+    "points": 1,
+    "image": "gift-152424.webp"
+  },
+  {
     "giftId": "21355",
     "name": "阿澤眼鏡",
     "points": 1,
@@ -17650,6 +17800,12 @@
     "name": "Drum",
     "points": 10,
     "image": "drum-1404025.webp"
+  },
+  {
+    "giftId": "1585499",
+    "name": "Elf SIMI",
+    "points": 10,
+    "image": "elf-simi-1585499.webp"
   },
   {
     "giftId": "11108",
@@ -18210,6 +18366,12 @@
     "image": "romanian-polenta-6540.webp"
   },
   {
+    "giftId": "1585500",
+    "name": "Santa SIMI",
+    "points": 15,
+    "image": "santa-simi-1585500.webp"
+  },
+  {
     "giftId": "1188303",
     "name": "SIMI KISS",
     "points": 15,
@@ -18436,6 +18598,12 @@
     "name": "Choco Strawberries",
     "points": 30,
     "image": "choco-strawberries-13978.webp"
+  },
+  {
+    "giftId": "1585501",
+    "name": "Deer SIMI",
+    "points": 30,
+    "image": "deer-simi-1585501.webp"
   },
   {
     "giftId": "1359369",
@@ -19234,12 +19402,6 @@
     "name": "Music Bubbles",
     "points": 100,
     "image": "music-bubbles-1137988.webp"
-  },
-  {
-    "giftId": "1546657",
-    "name": "Nusantara Treasure",
-    "points": 100,
-    "image": "nusantara-treasure-1546657.webp"
   },
   {
     "giftId": "1044866",
@@ -20152,6 +20314,12 @@
     "name": "Miss P",
     "points": 199,
     "image": "miss-p-1314930.webp"
+  },
+  {
+    "giftId": "1327718",
+    "name": "Monkey Magic",
+    "points": 199,
+    "image": "monkey-magic-1327718.webp"
   },
   {
     "giftId": "1340750",
@@ -22596,6 +22764,12 @@
     "image": "magic-knight-1493453.webp"
   },
   {
+    "giftId": "1585497",
+    "name": "SIMI Giftbox",
+    "points": 449,
+    "image": "simi-giftbox-1585497.webp"
+  },
+  {
     "giftId": "16449",
     "name": "Terminator Face",
     "points": 449,
@@ -23044,12 +23218,6 @@
     "name": "Durian Best Friends",
     "points": 500,
     "image": "durian-best-friends-9402.webp"
-  },
-  {
-    "giftId": "1546658",
-    "name": "Eureka Moment",
-    "points": 500,
-    "image": "eureka-moment-1546658.webp"
   },
   {
     "giftId": "16568",
@@ -27184,12 +27352,6 @@
     "name": "Neon Ferris Wheel",
     "points": 7000,
     "image": "neon-ferris-wheel-56193.webp"
-  },
-  {
-    "giftId": "1546668",
-    "name": "Nusantara Wonder",
-    "points": 7000,
-    "image": "nusantara-wonder-1546668.webp"
   },
   {
     "giftId": "1232788",
