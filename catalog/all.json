@@ -432,6 +432,12 @@
     "image": "rose-5655.webp"
   },
   {
+    "giftId": "1220430",
+    "name": "RoZ",
+    "points": 1,
+    "image": "roz-1220430.webp"
+  },
+  {
     "giftId": "51371",
     "name": "SAV فاميليا",
     "points": 1,
@@ -838,6 +844,12 @@
     "name": "قبعة الهيبة",
     "points": 1,
     "image": "gift-671758.webp"
+  },
+  {
+    "giftId": "56931",
+    "name": "قبعة دشتي",
+    "points": 1,
+    "image": "gift-56931.webp"
   },
   {
     "giftId": "54482",
@@ -6204,6 +6216,12 @@
     "image": "ajax-007-151248.webp"
   },
   {
+    "giftId": "1093116",
+    "name": "Alaaddin Reis",
+    "points": 1,
+    "image": "alaaddin-reis-1093116.webp"
+  },
+  {
     "giftId": "25402",
     "name": "Alas Infinitas",
     "points": 1,
@@ -6846,6 +6864,12 @@
     "image": "basketball-6926.webp"
   },
   {
+    "giftId": "47056",
+    "name": "Bảy Năng Lượng",
+    "points": 1,
+    "image": "bay-nang-luong-47056.webp"
+  },
+  {
     "giftId": "700548",
     "name": "Baza",
     "points": 1,
@@ -7458,6 +7482,12 @@
     "image": "chanclazo-yiyos-28151.webp"
   },
   {
+    "giftId": "97266",
+    "name": "Chapoo Reveal",
+    "points": 1,
+    "image": "chapoo-reveal-97266.webp"
+  },
+  {
     "giftId": "118781",
     "name": "Chateau lovers",
     "points": 1,
@@ -7738,6 +7768,12 @@
     "name": "Coconut Sophia",
     "points": 1,
     "image": "coconut-sophia-281780.webp"
+  },
+  {
+    "giftId": "1420319",
+    "name": "CœurDeLion",
+    "points": 1,
+    "image": "c-urdelion-1420319.webp"
   },
   {
     "giftId": "5333",
@@ -9198,6 +9234,12 @@
     "image": "greisha-point-1059256.webp"
   },
   {
+    "giftId": "41447",
+    "name": "Grey Dorada",
+    "points": 1,
+    "image": "grey-dorada-41447.webp"
+  },
+  {
     "giftId": "22491",
     "name": "Growan Broski",
     "points": 1,
@@ -9538,6 +9580,12 @@
     "name": "Hunni 블랙",
     "points": 1,
     "image": "hunni-34476.webp"
+  },
+  {
+    "giftId": "119601",
+    "name": "Huong Giang Xinh",
+    "points": 1,
+    "image": "huong-giang-xinh-119601.webp"
   },
   {
     "giftId": "1314797",
@@ -12006,10 +12054,22 @@
     "image": "palaria-deeas-63243.webp"
   },
   {
+    "giftId": "1277801",
+    "name": "Palautog ako",
+    "points": 1,
+    "image": "palautog-ako-1277801.webp"
+  },
+  {
     "giftId": "771294",
     "name": "Pan Kropka",
     "points": 1,
     "image": "pan-kropka-771294.webp"
+  },
+  {
+    "giftId": "97364",
+    "name": "Pan mee",
+    "points": 1,
+    "image": "pan-mee-97364.webp"
   },
   {
     "giftId": "1273354",
@@ -12988,6 +13048,12 @@
     "name": "Roxana",
     "points": 1,
     "image": "roxana-98456.webp"
+  },
+  {
+    "giftId": "22747",
+    "name": "Rudy Rayitos",
+    "points": 1,
+    "image": "rudy-rayitos-22747.webp"
   },
   {
     "giftId": "81573",
@@ -14250,6 +14316,12 @@
     "image": "thaddl-mutze-171396.webp"
   },
   {
+    "giftId": "775508",
+    "name": "The best tita",
+    "points": 1,
+    "image": "the-best-tita-775508.webp"
+  },
+  {
     "giftId": "31764",
     "name": "The Jeffs",
     "points": 1,
@@ -14826,6 +14898,12 @@
     "image": "w2m-en-force-71682.webp"
   },
   {
+    "giftId": "1572395",
+    "name": "Waffle Syrup",
+    "points": 1,
+    "image": "waffle-syrup-1572395.webp"
+  },
+  {
     "giftId": "121200",
     "name": "Walter Dorado",
     "points": 1,
@@ -15300,6 +15378,12 @@
     "image": "gift-46184.webp"
   },
   {
+    "giftId": "38816",
+    "name": "Боня",
+    "points": 1,
+    "image": "gift-38816.webp"
+  },
+  {
     "giftId": "21876",
     "name": "Булочка Синабон",
     "points": 1,
@@ -15562,6 +15646,12 @@
     "name": "Прайд Зовёт",
     "points": 1,
     "image": "gift-484015.webp"
+  },
+  {
+    "giftId": "194170",
+    "name": "Привіт від Iris",
+    "points": 1,
+    "image": "iris-194170.webp"
   },
   {
     "giftId": "1241934",
@@ -16206,6 +16296,12 @@
     "image": "gift-700360.webp"
   },
   {
+    "giftId": "193928",
+    "name": "모지리들",
+    "points": 1,
+    "image": "gift-193928.webp"
+  },
+  {
     "giftId": "1321958",
     "name": "모찌야안녕",
     "points": 1,
@@ -16396,6 +16492,12 @@
     "name": "시리즈",
     "points": 1,
     "image": "gift-1055986.webp"
+  },
+  {
+    "giftId": "1221808",
+    "name": "시아 콩콩",
+    "points": 1,
+    "image": "gift-1221808.webp"
   },
   {
     "giftId": "98259",
@@ -17278,6 +17380,12 @@
     "name": "安室日记",
     "points": 1,
     "image": "gift-31408.webp"
+  },
+  {
+    "giftId": "246535",
+    "name": "宝贝儿",
+    "points": 1,
+    "image": "gift-246535.webp"
   },
   {
     "giftId": "28760",
