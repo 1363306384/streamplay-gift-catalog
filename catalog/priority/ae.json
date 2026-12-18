@@ -6,12 +6,12 @@
   ],
   "scope": "regional-catalog-membership-not-exclusive",
   "source": "https://api.tik.tools/webcast/gifts_by_country?country=AE",
-  "checkedAt": "2026-12-18T13:01:36.757Z",
+  "checkedAt": "2026-12-18T22:11:49.526Z",
   "samples": [
     {
       "region": "AE",
-      "count": 1013,
-      "matchedCount": 1013
+      "count": 1015,
+      "matchedCount": 1015
     }
   ],
   "giftIds": [
@@ -480,10 +480,12 @@
     "38009",
     "38917",
     "39220",
+    "39441",
     "39853",
     "40663",
     "42928",
     "43448",
+    "45794",
     "46097",
     "47176",
     "47849",
