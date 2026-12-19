@@ -624,6 +624,12 @@
     "image": "c-1298723.webp"
   },
   {
+    "giftId": "191112",
+    "name": "الجوله لنا",
+    "points": 1,
+    "image": "gift-191112.webp"
+  },
+  {
     "giftId": "39441",
     "name": "الذئب الأبيض",
     "points": 1,
@@ -880,6 +886,12 @@
     "name": "كتكوتة",
     "points": 1,
     "image": "gift-99665.webp"
+  },
+  {
+    "giftId": "43881",
+    "name": "گلابی ریشمہ",
+    "points": 1,
+    "image": "gift-43881.webp"
   },
   {
     "giftId": "333909",
@@ -6522,6 +6534,12 @@
     "image": "angel-marie-54361.webp"
   },
   {
+    "giftId": "19834",
+    "name": "Angel Mina",
+    "points": 1,
+    "image": "angel-mina-19834.webp"
+  },
+  {
     "giftId": "32335",
     "name": "Ángel Travieso",
     "points": 1,
@@ -7716,6 +7734,12 @@
     "image": "chubby-al-mando-95640.webp"
   },
   {
+    "giftId": "129686",
+    "name": "CIBI",
+    "points": 1,
+    "image": "cibi-129686.webp"
+  },
+  {
     "giftId": "35921",
     "name": "Cikgu Aien",
     "points": 1,
@@ -7846,6 +7870,12 @@
     "name": "Coco Baalal",
     "points": 1,
     "image": "coco-baalal-316195.webp"
+  },
+  {
+    "giftId": "119030",
+    "name": "Coco Charge",
+    "points": 1,
+    "image": "coco-charge-119030.webp"
   },
   {
     "giftId": "58265",
@@ -8092,6 +8122,12 @@
     "name": "Cute Riley",
     "points": 1,
     "image": "cute-riley-1314222.webp"
+  },
+  {
+    "giftId": "1522500",
+    "name": "Cyan Commander",
+    "points": 1,
+    "image": "cyan-commander-1522500.webp"
   },
   {
     "giftId": "39221",
@@ -9490,6 +9526,12 @@
     "name": "Hankazbananka",
     "points": 1,
     "image": "hankazbananka-117030.webp"
+  },
+  {
+    "giftId": "1592202",
+    "name": "Hanna",
+    "points": 1,
+    "image": "hanna-1592202.webp"
   },
   {
     "giftId": "37010",
@@ -11580,6 +11622,12 @@
     "image": "mia-bucuria-39099.webp"
   },
   {
+    "giftId": "627722",
+    "name": "Mia Sassberry",
+    "points": 1,
+    "image": "mia-sassberry-627722.webp"
+  },
+  {
     "giftId": "1459707",
     "name": "Michelle Bolt",
     "points": 1,
@@ -11950,6 +11998,12 @@
     "name": "Nebunii Aurii",
     "points": 1,
     "image": "nebunii-aurii-48325.webp"
+  },
+  {
+    "giftId": "93067",
+    "name": "Nefer Diva",
+    "points": 1,
+    "image": "nefer-diva-93067.webp"
   },
   {
     "giftId": "398025",
@@ -13438,6 +13492,12 @@
     "name": "SammyBabyyy",
     "points": 1,
     "image": "sammybabyyy-49029.webp"
+  },
+  {
+    "giftId": "36724",
+    "name": "Şampiyon Cimbom",
+    "points": 1,
+    "image": "sampiyon-cimbom-36724.webp"
   },
   {
     "giftId": "412189",
@@ -15258,6 +15318,12 @@
     "image": "white-dove-15724.webp"
   },
   {
+    "giftId": "1332668",
+    "name": "white Rose",
+    "points": 1,
+    "image": "white-rose-1332668.webp"
+  },
+  {
     "giftId": "8239",
     "name": "White Rose",
     "points": 1,
@@ -15436,6 +15502,12 @@
     "name": "Yashil Hadeje",
     "points": 1,
     "image": "yashil-hadeje-209192.webp"
+  },
+  {
+    "giftId": "38809",
+    "name": "Yere Violeta",
+    "points": 1,
+    "image": "yere-violeta-38809.webp"
   },
   {
     "giftId": "260065",
@@ -15874,6 +15946,12 @@
     "name": "Кучерява",
     "points": 1,
     "image": "gift-33030.webp"
+  },
+  {
+    "giftId": "410735",
+    "name": "Лагідна",
+    "points": 1,
+    "image": "gift-410735.webp"
   },
   {
     "giftId": "27353",
@@ -16398,6 +16476,12 @@
     "image": "gift-31751.webp"
   },
   {
+    "giftId": "21574",
+    "name": "น้องหมีน้ำตาล",
+    "points": 1,
+    "image": "gift-21574.webp"
+  },
+  {
     "giftId": "24496",
     "name": "นารี",
     "points": 1,
@@ -16420,6 +16504,12 @@
     "name": "แม่มินิฮาร์ต",
     "points": 1,
     "image": "gift-205307.webp"
+  },
+  {
+    "giftId": "43222",
+    "name": "สัมผัสไอเย็น",
+    "points": 1,
+    "image": "gift-43222.webp"
   },
   {
     "giftId": "47720",
@@ -16974,6 +17064,12 @@
     "image": "gift-263882.webp"
   },
   {
+    "giftId": "156175",
+    "name": "이수선화읍",
+    "points": 1,
+    "image": "gift-156175.webp"
+  },
+  {
     "giftId": "267169",
     "name": "이채이사랑해",
     "points": 1,
@@ -17520,6 +17616,12 @@
     "image": "gift-65389.webp"
   },
   {
+    "giftId": "27962",
+    "name": "ふんわり相棒",
+    "points": 1,
+    "image": "gift-27962.webp"
+  },
+  {
     "giftId": "29564",
     "name": "べにじゃタコ",
     "points": 1,
@@ -17838,6 +17940,12 @@
     "image": "gift-224037.webp"
   },
   {
+    "giftId": "147889",
+    "name": "志光鎖定",
+    "points": 1,
+    "image": "gift-147889.webp"
+  },
+  {
     "giftId": "24713",
     "name": "愛霓",
     "points": 1,
@@ -17848,6 +17956,12 @@
     "name": "我鳥很大",
     "points": 1,
     "image": "gift-151403.webp"
+  },
+  {
+    "giftId": "146487",
+    "name": "护琳",
+    "points": 1,
+    "image": "gift-146487.webp"
   },
   {
     "giftId": "45610",
@@ -17950,6 +18064,12 @@
     "name": "甘你吶",
     "points": 1,
     "image": "gift-220658.webp"
+  },
+  {
+    "giftId": "34442",
+    "name": "白不黑忍者",
+    "points": 1,
+    "image": "gift-34442.webp"
   },
   {
     "giftId": "20474",
@@ -21886,6 +22006,12 @@
     "name": "Ліксіки",
     "points": 199,
     "image": "gift-1323038.webp"
+  },
+  {
+    "giftId": "1327902",
+    "name": "ด้อมน้ำตาล",
+    "points": 199,
+    "image": "gift-1327902.webp"
   },
   {
     "giftId": "1335002",
