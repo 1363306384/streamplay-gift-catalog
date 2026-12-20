@@ -2689,6 +2689,7 @@
       "16079",
       "16302",
       "16309",
+      "16336",
       "16348"
     ],
     "name": "Bowtiful Crown",
@@ -2985,6 +2986,7 @@
       "17661",
       "17667",
       "17290",
+      "17598",
       "17746",
       "17747",
       "18017",
@@ -3150,6 +3152,7 @@
       "18739",
       "18741",
       "18742",
+      "18743",
       "19202",
       "46606",
       "47040"
@@ -3640,6 +3643,7 @@
       "17476",
       "17482",
       "17483",
+      "17485",
       "17549",
       "17565"
     ],
@@ -3750,7 +3754,8 @@
       "13709",
       "13901",
       "13912",
-      "14042"
+      "14042",
+      "15406"
     ],
     "name": "Starlight Compass",
     "points": 299,
@@ -3775,7 +3780,8 @@
       "17545",
       "17548",
       "17597",
-      "18019"
+      "18019",
+      "18041"
     ],
     "name": "TikTok Crown",
     "points": 299,
@@ -4115,7 +4121,8 @@
   {
     "giftIds": [
       "17911",
-      "17893"
+      "17893",
+      "17915"
     ],
     "name": "Astronaut Koala",
     "points": 399,
@@ -7257,6 +7264,7 @@
       "11403",
       "11440",
       "11513",
+      "11517",
       "11669"
     ],
     "name": "Desert Wolf",
@@ -9103,6 +9111,14 @@
   },
   {
     "giftIds": [
+      "150713"
+    ],
+    "name": "Appppir Ren",
+    "points": 1,
+    "image": "appppir-ren-150713.webp"
+  },
+  {
+    "giftIds": [
       "39496"
     ],
     "name": "Aquila albanese",
@@ -9806,6 +9822,14 @@
     "name": "Blue Heart",
     "points": 1,
     "image": "blue-heart-11365.webp"
+  },
+  {
+    "giftIds": [
+      "47004"
+    ],
+    "name": "Blue Vortex",
+    "points": 1,
+    "image": "blue-vortex-47004.webp"
   },
   {
     "giftIds": [
@@ -11021,6 +11045,14 @@
   },
   {
     "giftIds": [
+      "1188669"
+    ],
+    "name": "Cristian 17",
+    "points": 1,
+    "image": "cristian-17-1188669.webp"
+  },
+  {
+    "giftIds": [
       "149165"
     ],
     "name": "Cristina Neon",
@@ -11058,6 +11090,14 @@
     "name": "Cupid kiss",
     "points": 1,
     "image": "cupid-kiss-1528556.webp"
+  },
+  {
+    "giftIds": [
+      "1349393"
+    ],
+    "name": "Curly Heart",
+    "points": 1,
+    "image": "curly-heart-1349393.webp"
   },
   {
     "giftIds": [
@@ -11186,6 +11226,14 @@
     "name": "Daniele GANG",
     "points": 1,
     "image": "daniele-gang-47463.webp"
+  },
+  {
+    "giftIds": [
+      "182230"
+    ],
+    "name": "Danisel",
+    "points": 1,
+    "image": "danisel-182230.webp"
   },
   {
     "giftIds": [
@@ -11429,6 +11477,14 @@
   },
   {
     "giftIds": [
+      "1378290"
+    ],
+    "name": "DIGGI",
+    "points": 1,
+    "image": "diggi-1378290.webp"
+  },
+  {
+    "giftIds": [
       "95505"
     ],
     "name": "Dil Delfini",
@@ -11546,6 +11602,14 @@
     "name": "DONA ONÇA",
     "points": 1,
     "image": "dona-onca-1404968.webp"
+  },
+  {
+    "giftIds": [
+      "721722"
+    ],
+    "name": "DONER HZ",
+    "points": 1,
+    "image": "doner-hz-721722.webp"
   },
   {
     "giftIds": [
@@ -11853,6 +11917,14 @@
   },
   {
     "giftIds": [
+      "1369547"
+    ],
+    "name": "ENERGY COACH",
+    "points": 1,
+    "image": "energy-coach-1369547.webp"
+  },
+  {
+    "giftIds": [
       "25923"
     ],
     "name": "Enokii 기타",
@@ -12083,6 +12155,14 @@
     "name": "Fatreina",
     "points": 1,
     "image": "fatreina-1001280.webp"
+  },
+  {
+    "giftIds": [
+      "335418"
+    ],
+    "name": "Faz Gading",
+    "points": 1,
+    "image": "faz-gading-335418.webp"
   },
   {
     "giftIds": [
@@ -13173,6 +13253,14 @@
   },
   {
     "giftIds": [
+      "62954"
+    ],
+    "name": "Honor Ranchero",
+    "points": 1,
+    "image": "honor-ranchero-62954.webp"
+  },
+  {
+    "giftIds": [
       "63335"
     ],
     "name": "HoodieJ",
@@ -13251,6 +13339,22 @@
     "name": "Hylaaa Gems",
     "points": 1,
     "image": "hylaaa-gems-259451.webp"
+  },
+  {
+    "giftIds": [
+      "1048040"
+    ],
+    "name": "HZR",
+    "points": 1,
+    "image": "hzr-1048040.webp"
+  },
+  {
+    "giftIds": [
+      "1062492"
+    ],
+    "name": "I Giorgi",
+    "points": 1,
+    "image": "i-giorgi-1062492.webp"
   },
   {
     "giftIds": [
@@ -14012,6 +14116,14 @@
     "name": "Karina 珊珊",
     "points": 1,
     "image": "karina-547976.webp"
+  },
+  {
+    "giftIds": [
+      "105833"
+    ],
+    "name": "Karine Clover",
+    "points": 1,
+    "image": "karine-clover-105833.webp"
   },
   {
     "giftIds": [
@@ -14925,6 +15037,14 @@
     "name": "Lord Donut",
     "points": 1,
     "image": "lord-donut-48541.webp"
+  },
+  {
+    "giftIds": [
+      "56147"
+    ],
+    "name": "Loro Audaz",
+    "points": 1,
+    "image": "loro-audaz-56147.webp"
   },
   {
     "giftIds": [
@@ -17307,6 +17427,14 @@
   },
   {
     "giftIds": [
+      "569050"
+    ],
+    "name": "PUKHTOON",
+    "points": 1,
+    "image": "pukhtoon-569050.webp"
+  },
+  {
+    "giftIds": [
       "40542"
     ],
     "name": "Pulgarcita Pili",
@@ -17690,6 +17818,14 @@
     "name": "Regard Félin",
     "points": 1,
     "image": "regard-felin-38474.webp"
+  },
+  {
+    "giftIds": [
+      "112014"
+    ],
+    "name": "Regina kaif",
+    "points": 1,
+    "image": "regina-kaif-112014.webp"
   },
   {
     "giftIds": [
@@ -20295,6 +20431,14 @@
   },
   {
     "giftIds": [
+      "411162"
+    ],
+    "name": "ValerianaGuapita",
+    "points": 1,
+    "image": "valerianaguapita-411162.webp"
+  },
+  {
+    "giftIds": [
       "46837"
     ],
     "name": "Valery Hero",
@@ -20484,6 +20628,14 @@
     "name": "Waffle Syrup",
     "points": 1,
     "image": "waffle-syrup-1572395.webp"
+  },
+  {
+    "giftIds": [
+      "40808"
+    ],
+    "name": "WAKE นีออน",
+    "points": 1,
+    "image": "wake-40808.webp"
   },
   {
     "giftIds": [
@@ -22881,6 +23033,14 @@
   },
   {
     "giftIds": [
+      "21959"
+    ],
+    "name": "응사랑해",
+    "points": 1,
+    "image": "gift-21959.webp"
+  },
+  {
+    "giftIds": [
       "263882"
     ],
     "name": "이규영 미소",
@@ -24230,6 +24390,14 @@
     "name": "猫耳みれさま",
     "points": 1,
     "image": "gift-33058.webp"
+  },
+  {
+    "giftIds": [
+      "30708"
+    ],
+    "name": "獨寵墨凡",
+    "points": 1,
+    "image": "gift-30708.webp"
   },
   {
     "giftIds": [
@@ -27247,6 +27415,14 @@
   },
   {
     "giftIds": [
+      "1328175"
+    ],
+    "name": "Karine Family",
+    "points": 199,
+    "image": "karine-family-1328175.webp"
+  },
+  {
+    "giftIds": [
       "1313952"
     ],
     "name": "KJETÉNÍ",
@@ -27599,7 +27775,8 @@
       "16829",
       "16830",
       "16832",
-      "16833"
+      "16833",
+      "16837"
     ],
     "name": "Star Glasses",
     "points": 199,
@@ -28478,7 +28655,8 @@
   {
     "giftIds": [
       "15648",
-      "15898"
+      "15898",
+      "15905"
     ],
     "name": "Journal",
     "points": 299,
@@ -28508,6 +28686,7 @@
   },
   {
     "giftIds": [
+      "14902",
       "15145",
       "15147",
       "15149",
@@ -28516,7 +28695,7 @@
     ],
     "name": "Legend Crown",
     "points": 299,
-    "image": "legend-crown-15145.webp"
+    "image": "legend-crown-14902.webp"
   },
   {
     "giftIds": [
@@ -28936,6 +29115,14 @@
   },
   {
     "giftIds": [
+      "10034"
+    ],
+    "name": "Sending luck",
+    "points": 399,
+    "image": "sending-luck-10034.webp"
+  },
+  {
+    "giftIds": [
       "7931"
     ],
     "name": "Singing Mic",
@@ -29255,6 +29442,7 @@
       "14888",
       "14894",
       "14895",
+      "14901",
       "15150",
       "15156",
       "15374"
@@ -29428,7 +29616,8 @@
       "17742",
       "17743",
       "17745",
-      "17748"
+      "17748",
+      "17750"
     ],
     "name": "Halloween Ghost",
     "points": 500,
@@ -29594,6 +29783,7 @@
     "giftIds": [
       "17475",
       "17478",
+      "17486",
       "17491",
       "17702",
       "17890",
@@ -29636,6 +29826,7 @@
       "13174",
       "13178",
       "13180",
+      "13186",
       "13217",
       "13444",
       "13454",
@@ -30671,6 +30862,14 @@
   },
   {
     "giftIds": [
+      "136417"
+    ],
+    "name": "Let them Cook!",
+    "points": 1400,
+    "image": "let-them-cook-136417.webp"
+  },
+  {
+    "giftIds": [
       "9588"
     ],
     "name": "Moonlight flower",
@@ -31165,6 +31364,7 @@
       "13165",
       "13176",
       "13184",
+      "13185",
       "13204",
       "13445",
       "13447",
@@ -33544,6 +33744,14 @@
     "name": "Gaming Console",
     "points": 15000,
     "image": "gaming-console-11091.webp"
+  },
+  {
+    "giftIds": [
+      "16204"
+    ],
+    "name": "Go Big Sky Rush",
+    "points": 15000,
+    "image": "go-big-sky-rush-16204.webp"
   },
   {
     "giftIds": [
