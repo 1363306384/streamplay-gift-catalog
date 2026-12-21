@@ -1850,7 +1850,8 @@
       "1579919",
       "1585334",
       "1585365",
-      "1585428"
+      "1585428",
+      "1588183"
     ],
     "name": "Snowy Heart",
     "points": 1,
@@ -4730,7 +4731,8 @@
       "1579918",
       "1585336",
       "1585364",
-      "1585427"
+      "1585427",
+      "1588202"
     ],
     "name": "Snowy Penguin",
     "points": 249,
@@ -6908,7 +6910,8 @@
       "1579916",
       "1585337",
       "1585363",
-      "1585426"
+      "1585426",
+      "1588277"
     ],
     "name": "Snowy Seal",
     "points": 500,
@@ -8367,7 +8370,8 @@
       "1579577",
       "1585338",
       "1585361",
-      "1585425"
+      "1585425",
+      "1589163"
     ],
     "name": "Snowy Lynx",
     "points": 2999,
@@ -9155,7 +9159,8 @@
       "1579459",
       "1585339",
       "1585360",
-      "1585424"
+      "1585424",
+      "1589156"
     ],
     "name": "Snowy Bear",
     "points": 6999,
@@ -9775,7 +9780,8 @@
       "1579332",
       "1585340",
       "1585358",
-      "1585423"
+      "1585423",
+      "1589159"
     ],
     "name": "Snowy Reindeer",
     "points": 18000,
@@ -10843,6 +10849,14 @@
   },
   {
     "giftIds": [
+      "45092"
+    ],
+    "name": "arisaフルート",
+    "points": 1,
+    "image": "arisa-45092.webp"
+  },
+  {
+    "giftIds": [
       "1206376"
     ],
     "name": "Aristides LB",
@@ -10977,6 +10991,14 @@
     "name": "Avioni Honna",
     "points": 1,
     "image": "avioni-honna-53083.webp"
+  },
+  {
+    "giftIds": [
+      "83383"
+    ],
+    "name": "Axror huja",
+    "points": 1,
+    "image": "axror-huja-83383.webp"
   },
   {
     "giftIds": [
@@ -13025,6 +13047,14 @@
   },
   {
     "giftIds": [
+      "583495"
+    ],
+    "name": "Dora In Musica",
+    "points": 1,
+    "image": "dora-in-musica-583495.webp"
+  },
+  {
+    "giftIds": [
       "30098"
     ],
     "name": "Dori Doritos",
@@ -13038,6 +13068,14 @@
     "name": "Dorkesz",
     "points": 1,
     "image": "dorkesz-1320728.webp"
+  },
+  {
+    "giftIds": [
+      "48178"
+    ],
+    "name": "Drama de Novela",
+    "points": 1,
+    "image": "drama-de-novela-48178.webp"
   },
   {
     "giftIds": [
@@ -14100,6 +14138,14 @@
   },
   {
     "giftIds": [
+      "1500464"
+    ],
+    "name": "Guardia d fuego",
+    "points": 1,
+    "image": "guardia-d-fuego-1500464.webp"
+  },
+  {
+    "giftIds": [
       "15104",
       "15578"
     ],
@@ -14627,6 +14673,14 @@
     "name": "Iris Live",
     "points": 1,
     "image": "iris-live-1526410.webp"
+  },
+  {
+    "giftIds": [
+      "93428"
+    ],
+    "name": "Isabel Coqueta",
+    "points": 1,
+    "image": "isabel-coqueta-93428.webp"
   },
   {
     "giftIds": [
@@ -15187,6 +15241,14 @@
     "name": "KarcsiTEAM",
     "points": 1,
     "image": "karcsiteam-1285368.webp"
+  },
+  {
+    "giftIds": [
+      "47975"
+    ],
+    "name": "Karelys Violeta",
+    "points": 1,
+    "image": "karelys-violeta-47975.webp"
   },
   {
     "giftIds": [
@@ -15924,6 +15986,14 @@
     "name": "Lion Pride",
     "points": 1,
     "image": "lion-pride-185562.webp"
+  },
+  {
+    "giftIds": [
+      "171715"
+    ],
+    "name": "Lion Queen",
+    "points": 1,
+    "image": "lion-queen-171715.webp"
   },
   {
     "giftIds": [
@@ -16862,6 +16932,14 @@
     "name": "MNGA Accueil",
     "points": 1,
     "image": "mnga-accueil-1345485.webp"
+  },
+  {
+    "giftIds": [
+      "1504505"
+    ],
+    "name": "Mocioiu Boost",
+    "points": 1,
+    "image": "mocioiu-boost-1504505.webp"
   },
   {
     "giftIds": [
@@ -18057,6 +18135,14 @@
     "name": "Pretinho doce",
     "points": 1,
     "image": "pretinho-doce-139574.webp"
+  },
+  {
+    "giftIds": [
+      "41586"
+    ],
+    "name": "Princesa Candy",
+    "points": 1,
+    "image": "princesa-candy-41586.webp"
   },
   {
     "giftIds": [
@@ -19718,6 +19804,14 @@
   },
   {
     "giftIds": [
+      "60891"
+    ],
+    "name": "Suat Batur",
+    "points": 1,
+    "image": "suat-batur-60891.webp"
+  },
+  {
+    "giftIds": [
       "15539"
     ],
     "name": "Summer Pass S",
@@ -20259,6 +20353,14 @@
     "name": "The best tita",
     "points": 1,
     "image": "the-best-tita-775508.webp"
+  },
+  {
+    "giftIds": [
+      "1588716"
+    ],
+    "name": "The Omz",
+    "points": 1,
+    "image": "the-omz-1588716.webp"
   },
   {
     "giftIds": [
@@ -22343,6 +22445,14 @@
   },
   {
     "giftIds": [
+      "1098572"
+    ],
+    "name": "العربي",
+    "points": 1,
+    "image": "gift-1098572.webp"
+  },
+  {
+    "giftIds": [
       "215586"
     ],
     "name": "الفراسة المقنع",
@@ -22399,6 +22509,14 @@
   },
   {
     "giftIds": [
+      "1430651"
+    ],
+    "name": "بحبك",
+    "points": 1,
+    "image": "gift-1430651.webp"
+  },
+  {
+    "giftIds": [
       "1326009"
     ],
     "name": "بريك الشلوي",
@@ -22431,11 +22549,27 @@
   },
   {
     "giftIds": [
+      "50328"
+    ],
+    "name": "بیباک دوست",
+    "points": 1,
+    "image": "gift-50328.webp"
+  },
+  {
+    "giftIds": [
       "50150"
     ],
     "name": "پھولوں کی نزاکت",
     "points": 1,
     "image": "gift-50150.webp"
+  },
+  {
+    "giftIds": [
+      "49119"
+    ],
+    "name": "تاج السلطانة",
+    "points": 1,
+    "image": "gift-49119.webp"
   },
   {
     "giftIds": [
@@ -22596,6 +22730,14 @@
     "name": "ريفو الهيبة",
     "points": 1,
     "image": "gift-29491.webp"
+  },
+  {
+    "giftIds": [
+      "48439"
+    ],
+    "name": "زئير برطم",
+    "points": 1,
+    "image": "gift-48439.webp"
   },
   {
     "giftIds": [
@@ -23180,6 +23322,14 @@
     "name": "အဝင်းလေး",
     "points": 1,
     "image": "gift-255166.webp"
+  },
+  {
+    "giftIds": [
+      "38005"
+    ],
+    "name": "가민 공주",
+    "points": 1,
+    "image": "gift-38005.webp"
   },
   {
     "giftIds": [
@@ -25255,6 +25405,14 @@
   },
   {
     "giftIds": [
+      "27185"
+    ],
+    "name": "猫組にゃんこ",
+    "points": 1,
+    "image": "gift-27185.webp"
+  },
+  {
+    "giftIds": [
       "31600"
     ],
     "name": "猫耳ハグ",
@@ -25484,6 +25642,14 @@
     "name": "阿彌陀佛",
     "points": 1,
     "image": "gift-152424.webp"
+  },
+  {
+    "giftIds": [
+      "39100"
+    ],
+    "name": "阿樂真玫",
+    "points": 1,
+    "image": "gift-39100.webp"
   },
   {
     "giftIds": [
@@ -28152,6 +28318,14 @@
     "name": "Lots of Bread",
     "points": 199,
     "image": "lots-of-bread-11213.webp"
+  },
+  {
+    "giftIds": [
+      "1334958"
+    ],
+    "name": "LOVE GAMIN",
+    "points": 199,
+    "image": "love-gamin-1334958.webp"
   },
   {
     "giftIds": [
