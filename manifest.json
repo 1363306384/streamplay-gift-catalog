@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "version": 111,
-  "updatedAt": "2026-12-22T00:49:30.879Z",
+  "version": 112,
+  "updatedAt": "2026-12-22T14:22:01.873Z",
   "scope": "worldwide-reference",
   "catalog": {
     "path": "catalog/all.json",
-    "count": 5136,
-    "sha256": "0aadafd824d8748427242fa3ea75fa2cd56002d7a6c37f74892524ed1618ecfe"
+    "count": 5174,
+    "sha256": "9910796cd8de832c471b75a1c818de2bcd2d0b00af86adec184be1fbf390856d"
   },
   "regions": {},
   "sources": {
     "tiktools": {
       "endpoint": "https://api.tik.tools/webcast/gift_info",
-      "count": 4837
+      "count": 4874
     },
     "legacy": {
       "retainedOnly": 1,
@@ -23,30 +23,30 @@
     "hosting": "github",
     "baseUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/",
     "directory": "images/",
-    "count": 4214,
-    "totalBytes": 238889148,
+    "count": 4244,
+    "totalBytes": 241240744,
     "index": {
       "path": "catalog/image-index.json",
-      "sha256": "5eb16d86a7005dc2d8e68ea4a936192132b254ad413b9dfc21ed333075366544"
+      "sha256": "cb9997f79894fb66dd9237258842b7feae45fadad6e7512b5347989d1e53069c"
     },
     "publicBaseUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/",
-    "publicFileCount": 5136
+    "publicFileCount": 5174
   },
   "ordering": {
     "path": "catalog/priority/ae.json",
-    "sha256": "20375b6301198664f1e0c119b2eca6ecbb93f9e9957994971ad55a2f829f68ad",
+    "sha256": "e8a2b493f256727966f1038e651b4c1995095b6c3f744f3229d274651fdba845",
     "regions": [
       "AE"
     ],
-    "priorityCount": 1030,
+    "priorityCount": 1033,
     "withinGroup": "price-then-name"
   },
   "details": {
     "path": "catalog/details.json",
-    "sha256": "00a512d5f2a8602f411198e5db5a63791654d35da2f9e185e7238a0b55897827"
+    "sha256": "5a2077d360a6362ae179d8753a0fc3ac517a81103628394b74087c08570c4ecf"
   },
   "studioCatalog": {
     "path": "catalog/studio.json",
-    "sha256": "017976c10d58900d36ec38728ea0eb6a98c702ed6716cdba20a37a9e533e098c"
+    "sha256": "c1836fa3bb09fcfbf13cb7afbd1c3ca59cfc50536e04c16eb9e8d0203e8f7a2d"
   }
 }

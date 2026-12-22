@@ -4006,7 +4006,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/15f111b40be7cfbbfcd2f25b5af465f8119a7dcd03b7756787660c3219fc07da.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/15f111b40be7cfbbfcd2f25b5af465f8119a7dcd03b7756787660c3219fc07da.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -7764,8 +7764,8 @@
     "name": "Wooly Hat",
     "points": 199,
     "priceKnown": true,
-    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/6b20edba1ba411269bff94c83b45bba1b9330b45d738958c02e8a981e2970f56.webp",
-    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/6b20edba1ba411269bff94c83b45bba1b9330b45d738958c02e8a981e2970f56.webp",
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/cb4e3c5ec2399b63754bbed27662e5b7c07d7f64bbb0567e833707f5f6d6fb68.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/cb4e3c5ec2399b63754bbed27662e5b7c07d7f64bbb0567e833707f5f6d6fb68.webp",
     "active": true,
     "source": "tiktools"
   },
@@ -8126,7 +8126,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/e279d8deb82b3b41103dafc4b7f396e7fe02bf4aa7ab07566894237ec05b4e67.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/e279d8deb82b3b41103dafc4b7f396e7fe02bf4aa7ab07566894237ec05b4e67.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -8324,8 +8324,8 @@
     "name": "Wooly Hat",
     "points": 199,
     "priceKnown": true,
-    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/f0e0fe524f50aebfc0e8627df08df497bbfe4832b7c112dd1de17174fa70006c.webp",
-    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/f0e0fe524f50aebfc0e8627df08df497bbfe4832b7c112dd1de17174fa70006c.webp",
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/cb4e3c5ec2399b63754bbed27662e5b7c07d7f64bbb0567e833707f5f6d6fb68.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/cb4e3c5ec2399b63754bbed27662e5b7c07d7f64bbb0567e833707f5f6d6fb68.webp",
     "active": true,
     "source": "tiktools"
   },
@@ -8440,6 +8440,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "13482",
+    "name": "Cookie Clique",
+    "points": 10999,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/2019ecbd16945e789b6a637727923e2fcbc4ef7ff0651dfb21e135288a612e18.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/2019ecbd16945e789b6a637727923e2fcbc4ef7ff0651dfb21e135288a612e18.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
     "giftId": "13483",
     "name": "Winter Magic",
     "points": 20000,
@@ -8546,7 +8556,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b936a4f5fed4909690bafdf09cbadcbe2cc8d365721d834fe518d77183da2208.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b936a4f5fed4909690bafdf09cbadcbe2cc8d365721d834fe518d77183da2208.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -8614,8 +8624,8 @@
     "name": "Wooly Hat",
     "points": 199,
     "priceKnown": true,
-    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/6b20edba1ba411269bff94c83b45bba1b9330b45d738958c02e8a981e2970f56.webp",
-    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/6b20edba1ba411269bff94c83b45bba1b9330b45d738958c02e8a981e2970f56.webp",
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/cb4e3c5ec2399b63754bbed27662e5b7c07d7f64bbb0567e833707f5f6d6fb68.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/cb4e3c5ec2399b63754bbed27662e5b7c07d7f64bbb0567e833707f5f6d6fb68.webp",
     "active": true,
     "source": "tiktools"
   },
@@ -9586,6 +9596,16 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/0c60c0c83a4cd35190e86cf0b4cbc755e9307b2f25210b17a131d61301bdb47d.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/0c60c0c83a4cd35190e86cf0b4cbc755e9307b2f25210b17a131d61301bdb47d.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "14390",
+    "name": "Carriage",
+    "points": 12000,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b8a8c83fd1ae236a37ea50e532a240a4ffb45bad8e9ff41c65960db67fa62908.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b8a8c83fd1ae236a37ea50e532a240a4ffb45bad8e9ff41c65960db67fa62908.webp",
     "active": true,
     "source": "tiktools"
   },
@@ -17000,6 +17020,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "18242",
+    "name": "Xmas Mishka Bear",
+    "points": 199,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/7902d5261d1801a49de33449eece40b9108a88c61a5f91321658025aa9269893.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/7902d5261d1801a49de33449eece40b9108a88c61a5f91321658025aa9269893.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
     "giftId": "18251",
     "name": "Santa’s Mailbox",
     "points": 199,
@@ -18440,6 +18470,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "20570",
+    "name": "妍姐华服",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c69f4db78b2f2937ae0eef8d3538f6835a7b33f63b4a00bf6d80b29ab2564c81.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c69f4db78b2f2937ae0eef8d3538f6835a7b33f63b4a00bf6d80b29ab2564c81.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
     "giftId": "20593",
     "name": "Barbgang Unicorn",
     "points": 1,
@@ -19056,7 +19096,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/95cf074bd01c7ff48152e0574c4ff9471051888d5be261f0152a98efa91de3b6.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/95cf074bd01c7ff48152e0574c4ff9471051888d5be261f0152a98efa91de3b6.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -19116,7 +19156,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/8506434d75803d1c1fe2dbd6db20b7330381b05e13182a1f7678d75dbe8d5649.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/8506434d75803d1c1fe2dbd6db20b7330381b05e13182a1f7678d75dbe8d5649.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -19176,7 +19216,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/15a84c19ab4c3acc0e82b64471266645cad52237f2cda6c73bc7d09cb390386a.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/15a84c19ab4c3acc0e82b64471266645cad52237f2cda6c73bc7d09cb390386a.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -19430,6 +19470,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "23448",
+    "name": "Osa Fez",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/78700deb3dfdd976b72aedc57ce0016ea578bb37aa263afc1a0ed1c171ac418e.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/78700deb3dfdd976b72aedc57ce0016ea578bb37aa263afc1a0ed1c171ac418e.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
     "giftId": "23469",
     "name": "Niño Ting",
     "points": 1,
@@ -19506,7 +19556,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/855d44399ecd3494433bbebb588e192b9cae22ad14c3684a00d553c6645968fd.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/855d44399ecd3494433bbebb588e192b9cae22ad14c3684a00d553c6645968fd.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -19726,6 +19776,16 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/3b6331d3ec5935c8e679dd85b9f5e8abd683ad61f7c47eb548919f7b28437727.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/3b6331d3ec5935c8e679dd85b9f5e8abd683ad61f7c47eb548919f7b28437727.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "24441",
+    "name": "BEARMAN",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/caec559053cf18155772883e766e38a84a2475d4fd3886009cd9ab404aac3b08.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/caec559053cf18155772883e766e38a84a2475d4fd3886009cd9ab404aac3b08.webp",
     "active": false,
     "source": "tiktools"
   },
@@ -19986,7 +20046,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/99e927fc5187df6c3c2ed7d28a4f416c6b726c798ecfa87efd6a2e46ceffd833.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/99e927fc5187df6c3c2ed7d28a4f416c6b726c798ecfa87efd6a2e46ceffd833.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -20046,6 +20106,16 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/1a761a6139359006d3b00708f2f491355f6e9df32ee292ec558da3236aaf6324.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/1a761a6139359006d3b00708f2f491355f6e9df32ee292ec558da3236aaf6324.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "25690",
+    "name": "Estrellita Tierna",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/99b74dafd15358637642a120d77f4e246fca915d4d41dc5c114ce3d1cf9e4415.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/99b74dafd15358637642a120d77f4e246fca915d4d41dc5c114ce3d1cf9e4415.webp",
     "active": false,
     "source": "tiktools"
   },
@@ -20656,7 +20726,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/1b3d01179e926c2f25d0b9e07574b5e95576ffb3a03f27e6bb0eb99c4e7a5e9e.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/1b3d01179e926c2f25d0b9e07574b5e95576ffb3a03f27e6bb0eb99c4e7a5e9e.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -21066,6 +21136,16 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/5c8646164d8c99afa856bf8aa85f7b58c524e9ce75d8382263bc6382fca829e6.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/5c8646164d8c99afa856bf8aa85f7b58c524e9ce75d8382263bc6382fca829e6.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "30122",
+    "name": "Ayaneメロディ",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/d07ad82f25660577479bdb63252032784c5b92d3e1012750c085bdf04e84082f.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/d07ad82f25660577479bdb63252032784c5b92d3e1012750c085bdf04e84082f.webp",
     "active": false,
     "source": "tiktools"
   },
@@ -22276,7 +22356,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/0e1b58e281cac186bf862887956a090cc3a1d145f25beb8cb315c12619099399.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/0e1b58e281cac186bf862887956a090cc3a1d145f25beb8cb315c12619099399.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -22596,7 +22676,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/3ffa4824e3b642d1362cc370ba7f5208b0e3c1e6218c9c5b431ab11939c13c1f.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/3ffa4824e3b642d1362cc370ba7f5208b0e3c1e6218c9c5b431ab11939c13c1f.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -22926,7 +23006,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/517c7fa970808e93d855190c83f5d96ff49a016582593d69e75c7638a15e28ab.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/517c7fa970808e93d855190c83f5d96ff49a016582593d69e75c7638a15e28ab.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -23086,6 +23166,16 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/99d93d1388e6a5c9789f74f4752a57722d02706cb8ee95d82cd2a40d9c1cfa85.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/99d93d1388e6a5c9789f74f4752a57722d02706cb8ee95d82cd2a40d9c1cfa85.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "38471",
+    "name": "Alexitos Rosa",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/7942964916cc851af9edbe5a5bcc6b321d44fb8386a27cc20c3c5ee234a8b9e7.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/7942964916cc851af9edbe5a5bcc6b321d44fb8386a27cc20c3c5ee234a8b9e7.webp",
     "active": false,
     "source": "tiktools"
   },
@@ -23676,7 +23766,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/2566b4d105f7deed0e849105ac1f05e827ddc508b556cc4eb17c64bbf2ce4dca.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/2566b4d105f7deed0e849105ac1f05e827ddc508b556cc4eb17c64bbf2ce4dca.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -23696,7 +23786,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/ab970e015e0c390ae8366b3ed332e4b64152ed068370a3a1fef47c6ebd55c095.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/ab970e015e0c390ae8366b3ed332e4b64152ed068370a3a1fef47c6ebd55c095.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -23916,6 +24006,16 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/757d62c1d3a1af24c420d209a2639f95afdfd40ccc54cab2874c239bbc7f6049.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/757d62c1d3a1af24c420d209a2639f95afdfd40ccc54cab2874c239bbc7f6049.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "41718",
+    "name": "ASHLEY",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/9c35a2236d98663fcac35a7a5fc41ab1eff74d04a25b1e26a2cb9334a5a40bcd.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/9c35a2236d98663fcac35a7a5fc41ab1eff74d04a25b1e26a2cb9334a5a40bcd.webp",
     "active": false,
     "source": "tiktools"
   },
@@ -24736,7 +24836,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/4276ad51dcb21b31aa55a7dbaf24480648e0e90a4c4a130a59e9cf1e3867b0b4.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/4276ad51dcb21b31aa55a7dbaf24480648e0e90a4c4a130a59e9cf1e3867b0b4.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -25480,6 +25580,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "49011",
+    "name": "الشيخة",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c8afab96f5c1b31fdd7be99c99d5752fb56d91bf3f15d798c9db164f2edc2fd1.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c8afab96f5c1b31fdd7be99c99d5752fb56d91bf3f15d798c9db164f2edc2fd1.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
     "giftId": "49029",
     "name": "SammyBabyyy",
     "points": 1,
@@ -25776,7 +25886,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b292621cb0c30110ad3ba37ffe9ea8d7e9df5ff125bfba3aa3b3696181f76e1e.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b292621cb0c30110ad3ba37ffe9ea8d7e9df5ff125bfba3aa3b3696181f76e1e.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -26276,7 +26386,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/5ca91481fbed43944b21cb55066b682638dfe236822a4394ae2dc2d4416d37bf.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/5ca91481fbed43944b21cb55066b682638dfe236822a4394ae2dc2d4416d37bf.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -26500,6 +26610,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "54426",
+    "name": "Cruz Brille",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/203dd543929991e5eb31cd0ec9dcf8e8e4e2e26c27e99065d7fb7e1e6d1f10ae.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/203dd543929991e5eb31cd0ec9dcf8e8e4e2e26c27e99065d7fb7e1e6d1f10ae.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
     "giftId": "54464",
     "name": "Sassy Secrets",
     "points": 1,
@@ -26526,7 +26646,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/569aa0a4b60b161e3c38824176ab10ec24679127230bf9824be389a07e0686fd.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/569aa0a4b60b161e3c38824176ab10ec24679127230bf9824be389a07e0686fd.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -26626,7 +26746,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b18932c26c57bc4a873992ee24129a59fc1d40a3ed08021e0e99f72f8810fccd.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b18932c26c57bc4a873992ee24129a59fc1d40a3ed08021e0e99f72f8810fccd.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -27800,6 +27920,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "58789",
+    "name": "Sardor Chempion",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/f421e3fb1cb15e7be93c3078dbfd6ca51bb36c22ac72a50a90adf41b238b7a81.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/f421e3fb1cb15e7be93c3078dbfd6ca51bb36c22ac72a50a90adf41b238b7a81.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
     "giftId": "58791",
     "name": "카리스마 선장",
     "points": 1,
@@ -28830,6 +28960,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "68100",
+    "name": "Harana ni PB",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c00cfc086ba67f6fe29f9bcead317bcb0f91771b5349997b90bc9f80e2d8a1ca.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c00cfc086ba67f6fe29f9bcead317bcb0f91771b5349997b90bc9f80e2d8a1ca.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
     "giftId": "68221",
     "name": "Miyo Felina",
     "points": 1,
@@ -29006,7 +29146,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c02fcccaba23647c2411d4137206681085e00e8d3e29087dcfdb8615b22acaaf.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c02fcccaba23647c2411d4137206681085e00e8d3e29087dcfdb8615b22acaaf.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -29326,7 +29466,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/9a25ee6d4d811b2e8adf88546dac76d30e89cc7e0bb6f9df61fbdcbb37054832.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/9a25ee6d4d811b2e8adf88546dac76d30e89cc7e0bb6f9df61fbdcbb37054832.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -30110,6 +30250,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "99785",
+    "name": "Lawon",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/59e20f9e07baa92f7362f4c0fd49dc0da94dd3f67c5855200d88bc23d2ca3dce.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/59e20f9e07baa92f7362f4c0fd49dc0da94dd3f67c5855200d88bc23d2ca3dce.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
     "giftId": "99830",
     "name": "Angelito Jhon",
     "points": 1,
@@ -30140,6 +30290,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "101232",
+    "name": "Şeyma Işıltısı",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b2a84200769450672d610f6db87aa72ce1433eec7769b5518a836722ded5c7db.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b2a84200769450672d610f6db87aa72ce1433eec7769b5518a836722ded5c7db.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
     "giftId": "101384",
     "name": "Fan Cat",
     "points": 199,
@@ -30157,6 +30317,16 @@
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/3dedb7f55b31197faa2565c90b160c5bf3e978cf10ce691bd1654a2a23cf46c5.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/3dedb7f55b31197faa2565c90b160c5bf3e978cf10ce691bd1654a2a23cf46c5.webp",
     "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "101488",
+    "name": "Kvansy",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c3881009cb7586d9d10f69b04fa0ed8f4a10566e960ff3998a88307665ebed01.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c3881009cb7586d9d10f69b04fa0ed8f4a10566e960ff3998a88307665ebed01.webp",
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -30966,7 +31136,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/fca666aee0c96221921cf18ac5af9edaf908417632259121877b826344b3d0f3.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/fca666aee0c96221921cf18ac5af9edaf908417632259121877b826344b3d0f3.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -31596,7 +31766,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/ffb9e564b3a0b32aefb314fb0cb627bbdca61822040e15234f986abe538b0246.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/ffb9e564b3a0b32aefb314fb0cb627bbdca61822040e15234f986abe538b0246.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -31694,8 +31864,8 @@
     "name": "Match Master",
     "points": 500,
     "priceKnown": true,
-    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/9739691d76ef937d97240b5398e4e5d0168a73ee1d10e5f902c77ec883d83742.webp",
-    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/9739691d76ef937d97240b5398e4e5d0168a73ee1d10e5f902c77ec883d83742.webp",
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b31b97d4809c08396026fb5c4ca423c799b3db6b1410eb7fb91b568c51508f00.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b31b97d4809c08396026fb5c4ca423c799b3db6b1410eb7fb91b568c51508f00.webp",
     "active": true,
     "source": "tiktools"
   },
@@ -31714,8 +31884,8 @@
     "name": "Match Maniac",
     "points": 2999,
     "priceKnown": true,
-    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/ed19c831d511b4d437aab5132d897e91c6089d0f9ad9380cffed5a5b5fe0f780.webp",
-    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/ed19c831d511b4d437aab5132d897e91c6089d0f9ad9380cffed5a5b5fe0f780.webp",
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/66d32deee201a0bb0c3a3b4d611d710b79f5b4e3fe082f6e5c05a29fa6713b99.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/66d32deee201a0bb0c3a3b4d611d710b79f5b4e3fe082f6e5c05a29fa6713b99.webp",
     "active": true,
     "source": "tiktools"
   },
@@ -31856,7 +32026,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/d63b3fb7323b003ca6b7a4efd12bb2bd5b1e8365e93978682cf98e3e91b37a82.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/d63b3fb7323b003ca6b7a4efd12bb2bd5b1e8365e93978682cf98e3e91b37a82.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -32837,6 +33007,16 @@
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/7fc162f7172a9d18e4a1c9d08dba0d1bc303aed2163b8400889746b05526bdc4.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/7fc162f7172a9d18e4a1c9d08dba0d1bc303aed2163b8400889746b05526bdc4.webp",
     "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "163152",
+    "name": "بسماہ",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/d1d8767c0ba603eb4f69f0bd57b339b8716121738ee2665dbc56361f45d72864.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/d1d8767c0ba603eb4f69f0bd57b339b8716121738ee2665dbc56361f45d72864.webp",
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -34306,7 +34486,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/8f62383f5160976e503f197e8b266495f6c2d9b9d0860f37e29c9f87e176c9dd.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/8f62383f5160976e503f197e8b266495f6c2d9b9d0860f37e29c9f87e176c9dd.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -34336,7 +34516,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/3a6d9d69bd513955e542fa0cf100796fd894b933aba93ef7fdbb3a4388807534.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/3a6d9d69bd513955e542fa0cf100796fd894b933aba93ef7fdbb3a4388807534.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -34416,6 +34596,16 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/9aade835035a0bcd871bc60e091e9496b6c2958c89181ea6db8229aec07b43ad.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/9aade835035a0bcd871bc60e091e9496b6c2958c89181ea6db8229aec07b43ad.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "213564",
+    "name": "MELANI",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/bea3d9a680051f8a34c458471fcec26e8406e93e71edce9e01559004d1359881.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/bea3d9a680051f8a34c458471fcec26e8406e93e71edce9e01559004d1359881.webp",
     "active": false,
     "source": "tiktools"
   },
@@ -34880,6 +35070,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "230251",
+    "name": "Pepita Bunny",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b23e65c1aab8f8333bdaaae8c977a1cd8a9fff9bbe4c64c51bef1761a7182a61.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/b23e65c1aab8f8333bdaaae8c977a1cd8a9fff9bbe4c64c51bef1761a7182a61.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
     "giftId": "230482",
     "name": "Gino Pupo",
     "points": 1,
@@ -35106,6 +35306,16 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/3fa6d925012b2da22417644ff13efe3947120df7bd40383cc26eb7b53a6719ad.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/3fa6d925012b2da22417644ff13efe3947120df7bd40383cc26eb7b53a6719ad.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "236559",
+    "name": "Scarlet CROWN",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/7cc9956e452d15fd2dc5a41e5f5316c6fe3fcb86ca11590061d2b0fe5b24141a.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/7cc9956e452d15fd2dc5a41e5f5316c6fe3fcb86ca11590061d2b0fe5b24141a.webp",
     "active": false,
     "source": "tiktools"
   },
@@ -35396,7 +35606,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/44538447078491fa5c678cbbc005c18a5adaf948aa8cb0e29c736649f928d7ef.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/44538447078491fa5c678cbbc005c18a5adaf948aa8cb0e29c736649f928d7ef.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -35517,6 +35727,16 @@
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/0f23b1d3bd58daf732490734a30dfa50669e53f44bfb5c328124995dc3712911.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/0f23b1d3bd58daf732490734a30dfa50669e53f44bfb5c328124995dc3712911.webp",
     "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "277795",
+    "name": "Angel Montes",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/a2d43bf0a75b9679bc078f3e46ef9b86daa3894d8db8e8d0fa29214a94190da9.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/a2d43bf0a75b9679bc078f3e46ef9b86daa3894d8db8e8d0fa29214a94190da9.webp",
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -36056,7 +36276,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/5d948201b29b4a7c2299c94cb0770223834cc27e58bdd5a210e00d1a3d487ad1.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/5d948201b29b4a7c2299c94cb0770223834cc27e58bdd5a210e00d1a3d487ad1.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -36096,6 +36316,16 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/21354ecee4f5a0e9412c7b294fc60fcf1da54c076b28daf26f666fbe4a9df386.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/21354ecee4f5a0e9412c7b294fc60fcf1da54c076b28daf26f666fbe4a9df386.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "358800",
+    "name": "صلاح برق",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/cbd23309509d3e9baba4dddfa8320f8b4efcaf592ebb0231760be51d34534a86.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/cbd23309509d3e9baba4dddfa8320f8b4efcaf592ebb0231760be51d34534a86.webp",
     "active": false,
     "source": "tiktools"
   },
@@ -36276,7 +36506,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/1b1111894e3b43e5d66e77a41cad4c9dc32e8731364ff004f02fec56e5906758.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/1b1111894e3b43e5d66e77a41cad4c9dc32e8731364ff004f02fec56e5906758.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -36966,7 +37196,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/4a8519499cd3b6bad91d787cd26058987b9928947a03eaa588577879c0ce40e3.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/4a8519499cd3b6bad91d787cd26058987b9928947a03eaa588577879c0ce40e3.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -38160,6 +38390,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "771436",
+    "name": "Laboriel",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/4fd2845b95d7c0cbffdb5d8ef33bdc508d70632fc9cbe9f572490a5c1d956c08.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/4fd2845b95d7c0cbffdb5d8ef33bdc508d70632fc9cbe9f572490a5c1d956c08.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
     "giftId": "775508",
     "name": "The best tita",
     "points": 1,
@@ -38526,7 +38766,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/5772976ad9cecb4abdc75f95d9a6ba88f5b99ab2cd3a52845a41e590f02ec66f.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/5772976ad9cecb4abdc75f95d9a6ba88f5b99ab2cd3a52845a41e590f02ec66f.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -39276,7 +39516,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/e7b740f29903ec3c7d1b85f68160f34afc3efa9d4b21592ea4dfb30b843578d1.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/e7b740f29903ec3c7d1b85f68160f34afc3efa9d4b21592ea4dfb30b843578d1.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -41130,6 +41370,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "1193247",
+    "name": "Backflip Boost",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/5f2fc3b11f60a324174cd7b2b1aab685354626bb2ce3eb23817e85f6303003fe.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/5f2fc3b11f60a324174cd7b2b1aab685354626bb2ce3eb23817e85f6303003fe.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
     "giftId": "1194284",
     "name": "아선인어",
     "points": 1,
@@ -41526,6 +41776,16 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/f4433a67fc6d434b799103dcba9f9a1f1b2f9a62596d6da6d0767b4969b0d4e4.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/f4433a67fc6d434b799103dcba9f9a1f1b2f9a62596d6da6d0767b4969b0d4e4.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "1223807",
+    "name": "Redhead",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/7a60e67726e3f18899202a2be93b7eec454e9187eaba7efd81ba9a0ae8d9df15.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/7a60e67726e3f18899202a2be93b7eec454e9187eaba7efd81ba9a0ae8d9df15.webp",
     "active": false,
     "source": "tiktools"
   },
@@ -42876,7 +43136,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/2bfa53e588e18c9b893a1dadd17f5c89d1948966dda52774ab5b436a4e692f2e.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/2bfa53e588e18c9b893a1dadd17f5c89d1948966dda52774ab5b436a4e692f2e.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -43716,7 +43976,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/e8d35675fcb78aaad88aed41654edcbda59cd2608fe91e7973cfba48b7a9769f.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/e8d35675fcb78aaad88aed41654edcbda59cd2608fe91e7973cfba48b7a9769f.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -44820,6 +45080,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "1357919",
+    "name": "Yizethdani",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/d4ca2f138a0d157c5c1ff253f8f6cb3e9b6c3f9d0a5ab0c22aae9fdf8b902956.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/d4ca2f138a0d157c5c1ff253f8f6cb3e9b6c3f9d0a5ab0c22aae9fdf8b902956.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
     "giftId": "1358433",
     "name": "League Baseball",
     "points": 10,
@@ -44956,7 +45226,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/22b77c3d5265ca393969ef9d4a252981d3814d8c711399a4a26fa94a82fbe12e.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/22b77c3d5265ca393969ef9d4a252981d3814d8c711399a4a26fa94a82fbe12e.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -47766,7 +48036,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/71d177b96732ef609bbd2efae8af203eddb538455bc826c2e6fcd36297ec32e9.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/71d177b96732ef609bbd2efae8af203eddb538455bc826c2e6fcd36297ec32e9.webp",
-    "active": false,
+    "active": true,
     "source": "tiktools"
   },
   {
@@ -48840,6 +49110,16 @@
     "source": "tiktools"
   },
   {
+    "giftId": "1525347",
+    "name": "Hey Seyma",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/62e03c57a994d09d359c60465607ec4a29b93d31047bad27a56623fd69567c56.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/62e03c57a994d09d359c60465607ec4a29b93d31047bad27a56623fd69567c56.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
     "giftId": "1525410",
     "name": "Luis Selfie",
     "points": 1,
@@ -49376,7 +49656,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c052eb61409eab0bbee2db69d61d1d620c5f204c1f6d5bb7dd693f16f7c12641.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c052eb61409eab0bbee2db69d61d1d620c5f204c1f6d5bb7dd693f16f7c12641.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -49576,7 +49856,7 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/8f7659f5311bc38d834f9d39640644a9401ac1bc54941c95ecc045e428a16f0f.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/8f7659f5311bc38d834f9d39640644a9401ac1bc54941c95ecc045e428a16f0f.webp",
-    "active": true,
+    "active": false,
     "source": "tiktools"
   },
   {
@@ -50204,8 +50484,8 @@
     "name": "Misty Maniac",
     "points": 2999,
     "priceKnown": true,
-    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/09ee9bfd027f629a36a91c8d9810c78fd048f587daa5a86ef88c8234156ae8b1.webp",
-    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/09ee9bfd027f629a36a91c8d9810c78fd048f587daa5a86ef88c8234156ae8b1.webp",
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/1656b601c7d2f56b948e5b57f8b7c77a34178cb91980655e1145ee7d4c54a421.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/1656b601c7d2f56b948e5b57f8b7c77a34178cb91980655e1145ee7d4c54a421.webp",
     "active": true,
     "source": "tiktools"
   },
@@ -50326,6 +50606,16 @@
     "priceKnown": true,
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/f65cf2c9201fbce07765cd52b64e60b9376a6743713a8d907d363fd30285b75c.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/f65cf2c9201fbce07765cd52b64e60b9376a6743713a8d907d363fd30285b75c.webp",
+    "active": false,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "1569147",
+    "name": "遇見宥晞",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/af5a16ca8ecb5f0b4ecea13f6147d6d18516c7b1d239b833fe61ed668c57a008.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/af5a16ca8ecb5f0b4ecea13f6147d6d18516c7b1d239b833fe61ed668c57a008.webp",
     "active": false,
     "source": "tiktools"
   },
@@ -51330,6 +51620,26 @@
     "source": "tiktools"
   },
   {
+    "giftId": "1593209",
+    "name": "Gingerbread man",
+    "points": 5,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/0909a016d81fb4acd78770c01ca9f3511483f8e7d6a99862a077c895c7d377ca.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/0909a016d81fb4acd78770c01ca9f3511483f8e7d6a99862a077c895c7d377ca.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "1593226",
+    "name": "Snowman",
+    "points": 5000,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/4dbb59cd34de33551e5c8a0ef1ca6d5476ab518ada3c5b0e916302008f609710.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/4dbb59cd34de33551e5c8a0ef1ca6d5476ab518ada3c5b0e916302008f609710.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
     "giftId": "1593504",
     "name": "Merry Crust-mas",
     "points": 6999,
@@ -51350,6 +51660,66 @@
     "source": "tiktools"
   },
   {
+    "giftId": "1594576",
+    "name": "Teddy Random Box",
+    "points": 799,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/326254f7813d26da3cbf9dd178e26e2c3ea67c626427e77cb02b733bd2ccdd3e.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/326254f7813d26da3cbf9dd178e26e2c3ea67c626427e77cb02b733bd2ccdd3e.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "1594683",
+    "name": "Santa Heart",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/2c6dc035df62c563df93200899b933e260f5473ffade60f21c34e150e1aa1fe7.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/2c6dc035df62c563df93200899b933e260f5473ffade60f21c34e150e1aa1fe7.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "1594685",
+    "name": "Moment",
+    "points": 399,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c0612b0c3f46a5c7dadb33f495ec4447e49b6d55fd9d7a4772abc5ba01c2b2e5.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/c0612b0c3f46a5c7dadb33f495ec4447e49b6d55fd9d7a4772abc5ba01c2b2e5.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "1594687",
+    "name": "Santa Town",
+    "points": 9999,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/127f949269fa9eac2b33a590aecf83cd317bff27c59465283bc923ca08759969.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/127f949269fa9eac2b33a590aecf83cd317bff27c59465283bc923ca08759969.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "1594688",
+    "name": "Merry Christmas",
+    "points": 3999,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/a3746e3822129ab32d4f6e5d25c58cf609070dcdaf5c06f553f4bd80b8f707d5.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/a3746e3822129ab32d4f6e5d25c58cf609070dcdaf5c06f553f4bd80b8f707d5.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "1594690",
+    "name": "Snowman",
+    "points": 99,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/2347377ce2d6aca02b0406af2836a05f641d29fffee6b1a1957505e32b36fe87.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/2347377ce2d6aca02b0406af2836a05f641d29fffee6b1a1957505e32b36fe87.webp",
+    "active": true,
+    "source": "tiktools"
+  },
+  {
     "giftId": "1594909",
     "name": "Cry onion",
     "points": 5,
@@ -51357,6 +51727,16 @@
     "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/d5870e22c3c5d997c476532a31663b7f755569ae4f5c5c9d1348664d9eb3dff8.webp",
     "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/d5870e22c3c5d997c476532a31663b7f755569ae4f5c5c9d1348664d9eb3dff8.webp",
     "active": true,
+    "source": "tiktools"
+  },
+  {
+    "giftId": "1595703",
+    "name": "Bella Wink",
+    "points": 1,
+    "priceKnown": true,
+    "image": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/2d589b60c97fcac853af7e757b82c074f48295559e69696388d2c7e3a0acfde3.webp",
+    "giftImageUrl": "https://raw.githubusercontent.com/1363306384/streamplay-gift-catalog/main/images/2d589b60c97fcac853af7e757b82c074f48295559e69696388d2c7e3a0acfde3.webp",
+    "active": false,
     "source": "tiktools"
   }
 ]
