@@ -279,6 +279,11 @@
     "sha256": "6ce66b548168a31d2e43471143595f375186e41ee8f264c94daf6c5fed7b7daa",
     "bytes": 9098
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/07e22e3463513a6386b0f807d4fe27ce.png~tplv-obj.webp": {
+    "path": "images/cd9e7884e1c26744cfe0a9929676f6f6d65f70c94d9e44a4bb6797480837b2a4.webp",
+    "sha256": "cd9e7884e1c26744cfe0a9929676f6f6d65f70c94d9e44a4bb6797480837b2a4",
+    "bytes": 8932
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/07f2f1c77323dc05300d25723fc6453a.png~tplv-obj.webp": {
     "path": "images/f0a7cf0e8b9581449d456d923e5e465693ee6d782cbd1041c935b311dde1e2f3.webp",
     "sha256": "f0a7cf0e8b9581449d456d923e5e465693ee6d782cbd1041c935b311dde1e2f3",
@@ -6959,6 +6964,11 @@
     "sha256": "1a9cb69d864c77e08129af6bac6acd36790bb6f4b1659012e6dc52f056f0321e",
     "bytes": 100748
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/community_gift_matting.2dc63c94a9b3ac8d76709ef3507ce621.png~tplv-obj.webp": {
+    "path": "images/67f47206994131cccbe61522d4009bca45d68ac7c337a5592f04977ee56920a3.webp",
+    "sha256": "67f47206994131cccbe61522d4009bca45d68ac7c337a5592f04977ee56920a3",
+    "bytes": 55048
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/community_gift_matting.2fe488dcc8618d5de1fd6d7e293a3daa.png~tplv-obj.webp": {
     "path": "images/a5ebab0c659c9c4705b5fc46eaf749d2a260fbb301876ef322900b5c481a6d65.webp",
     "sha256": "a5ebab0c659c9c4705b5fc46eaf749d2a260fbb301876ef322900b5c481a6d65",
@@ -7193,6 +7203,11 @@
     "path": "images/dbfedfe32ce64e1bea724a6e99a387ea16cd6da30c25369bde3190051fb902e1.webp",
     "sha256": "dbfedfe32ce64e1bea724a6e99a387ea16cd6da30c25369bde3190051fb902e1",
     "bytes": 74148
+  },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/community_gift_matting.86383a1de2f0680646de97da96e6b3d5.png~tplv-obj.webp": {
+    "path": "images/96b466763e70b05793139baa2a3a068be45bb25891f0e7cc77c578fedfe3eb31.webp",
+    "sha256": "96b466763e70b05793139baa2a3a068be45bb25891f0e7cc77c578fedfe3eb31",
+    "bytes": 25936
   },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/community_gift_matting.885f7853edca87977de30b6264716d5c.png~tplv-obj.webp": {
     "path": "images/0aa24cc2feb9f67fb37866825c50be5d10bf833babf13f9ad65f5b5778ece271.webp",
@@ -9219,6 +9234,11 @@
     "sha256": "7b43b4cf0a5f6a21a6d52fc39967178ecf52c057d7f5017f99cc6dd1fb2994d0",
     "bytes": 76344
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1767173796667_0.80ffce37ab41ab824e4481cdfeb11b0b.png~tplv-obj.webp": {
+    "path": "images/4a40326e265a4c7ea2e37b4e3dabb2c7c14ecda5bc6c7b3603c84ec0ad930ec0.webp",
+    "sha256": "4a40326e265a4c7ea2e37b4e3dabb2c7c14ecda5bc6c7b3603c84ec0ad930ec0",
+    "bytes": 223544
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1767176405396_0.1db48179e2253169f6f1a8b6f846a4e9.png~tplv-obj.webp": {
     "path": "images/bcd98037008d3602803625f8a51a86e522c5df92a48d88569f7dba259c17095d.webp",
     "sha256": "bcd98037008d3602803625f8a51a86e522c5df92a48d88569f7dba259c17095d",
@@ -10713,6 +10733,11 @@
     "path": "images/23a5f27a2094cdad80dbb21de1e8007bb0a9c82804bac1e6114bd232d1c34f18.webp",
     "sha256": "23a5f27a2094cdad80dbb21de1e8007bb0a9c82804bac1e6114bd232d1c34f18",
     "bytes": 102364
+  },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1768216763018_0.13396c7bfb4a7aa1fc9ae5946708a045.png~tplv-obj.webp": {
+    "path": "images/d04b8c6b25d454c59c0b85657a9255ee44d4e658fb680734bab78f618fa5d03d.webp",
+    "sha256": "d04b8c6b25d454c59c0b85657a9255ee44d4e658fb680734bab78f618fa5d03d",
+    "bytes": 127816
   },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1768217641180_0.e4518600fb615062867ef4cbb22e8493.png~tplv-obj.webp": {
     "path": "images/76bec769e62f9eece40ba7eb655605b4f5f62b4c3b67b0409b369bd10d28a65b.webp",
@@ -12929,6 +12954,11 @@
     "sha256": "68e34daed6d5703a860ba9fa7d2b604f50b7ecfca012e84af4d176828a91cb07",
     "bytes": 96088
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1768441286596_0.fe72086e1fd5d7439e677082bf1dc3f1.png~tplv-obj.webp": {
+    "path": "images/0b4e7aaa87ba7b8d7a6ef20877313a2c709fd4a33169e0b826d09ed12b5fbf07.webp",
+    "sha256": "0b4e7aaa87ba7b8d7a6ef20877313a2c709fd4a33169e0b826d09ed12b5fbf07",
+    "bytes": 88288
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1768441320865_0.4acc39f941ff9e8578473b7ce82a358f.png~tplv-obj.webp": {
     "path": "images/fb329a4ec0ac5570540fece0e97974fc38eeb180cf079f4e5d1f44f5527dc841.webp",
     "sha256": "fb329a4ec0ac5570540fece0e97974fc38eeb180cf079f4e5d1f44f5527dc841",
@@ -13294,6 +13324,11 @@
     "sha256": "37b600f7420a155c26e46de6029386de8b074ef456d567e9ab9aaebf9dd476c6",
     "bytes": 69060
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1768579571932_0.0e2009598312e377cb7a21e6d795651a.png~tplv-obj.webp": {
+    "path": "images/3dfe4424810e8a6f45962608382bcf3ad25af1819c27c2b75aee3e4b964cc342.webp",
+    "sha256": "3dfe4424810e8a6f45962608382bcf3ad25af1819c27c2b75aee3e4b964cc342",
+    "bytes": 127082
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1768636160700_0.909dbd22d441bfb5f1c53f63f6314dca.png~tplv-obj.webp": {
     "path": "images/f6a0aa6df6dda56f57cbcc1280e13950235285093ce6f6c05eb5f0e43e226e3f.webp",
     "sha256": "f6a0aa6df6dda56f57cbcc1280e13950235285093ce6f6c05eb5f0e43e226e3f",
@@ -13559,6 +13594,11 @@
     "sha256": "55aa6fa5976d65e63e54cb359207f62c907867a538011190c0f763a5db7ae541",
     "bytes": 92184
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1769397588186_0.fef24327fabb4a49834e1f8d46040478.png~tplv-obj.webp": {
+    "path": "images/850b5d47e53d7b6eada621f23eb5b866dfb76d8d5e008be9510262ddbb91af30.webp",
+    "sha256": "850b5d47e53d7b6eada621f23eb5b866dfb76d8d5e008be9510262ddbb91af30",
+    "bytes": 119078
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1769411559006_0.3844195826db2b671ace879fcae2c70d.png~tplv-obj.webp": {
     "path": "images/e8ae3156504efa2e6b872930a5926e19d11b5e4c578d7945b40c29ebb7876bce.webp",
     "sha256": "e8ae3156504efa2e6b872930a5926e19d11b5e4c578d7945b40c29ebb7876bce",
@@ -13673,6 +13713,11 @@
     "path": "images/d5962de0d638a80abfe8317bae61d01f9ca0ffe3ded3ecbc94372a46919dc83e.webp",
     "sha256": "d5962de0d638a80abfe8317bae61d01f9ca0ffe3ded3ecbc94372a46919dc83e",
     "bytes": 94984
+  },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1769506049942_0.8f57c45c6bd11226bcf814a53c87e528.png~tplv-obj.webp": {
+    "path": "images/944a5798a00cd3290757ebd55d467ee8a16d08aaac747aa9e09f7ae6332b5773.webp",
+    "sha256": "944a5798a00cd3290757ebd55d467ee8a16d08aaac747aa9e09f7ae6332b5773",
+    "bytes": 87838
   },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1769506379393_0.45af4be4ec7c93f1f58e1f02dec40034.png~tplv-obj.webp": {
     "path": "images/c61c3128a6b78677602cf1350deb894de6a01c91b99233c1034b04a75b8d7232.webp",
@@ -15139,6 +15184,11 @@
     "sha256": "d4a8737536fae17fdfe7c25ee7b125688f13067fc67a62c24b453c4a0bceb285",
     "bytes": 89610
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1775758631029_0.6760ec221f97421236faf302c93fbdb3.png~tplv-obj.webp": {
+    "path": "images/3ba49d11031fe67dc5a860bc9ca5b7e9cd015bdd0d92117a96054bbf353d64e1.webp",
+    "sha256": "3ba49d11031fe67dc5a860bc9ca5b7e9cd015bdd0d92117a96054bbf353d64e1",
+    "bytes": 103396
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1775758657663_1.def381f6a3b3eb1eb2b69caa88b845ec.png~tplv-obj.webp": {
     "path": "images/45cb099f0e1b02720251a6e9610c6a4c331a291c9eae80ddcec4deef38a99ea9.webp",
     "sha256": "45cb099f0e1b02720251a6e9610c6a4c331a291c9eae80ddcec4deef38a99ea9",
@@ -15519,6 +15569,11 @@
     "sha256": "06b49adf398ba5bd2184bfec58cb1faaca2618fb139beeccedb5a81b3c221886",
     "bytes": 94440
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1776079869087_0.c6c1992a4e5e7d94e67b6760ffcc4451.png~tplv-obj.webp": {
+    "path": "images/f57f1ce39acd154bf733c266693f53f7db56649b47432b109f8d448a7378e19e.webp",
+    "sha256": "f57f1ce39acd154bf733c266693f53f7db56649b47432b109f8d448a7378e19e",
+    "bytes": 64274
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1776080134549_0.0e87bba0fa9b25b228e143e4d4116435.png~tplv-obj.webp": {
     "path": "images/2f6921b025db55dabf67da009aa88fb7ef27b479a723042b8cab416473ccccef.webp",
     "sha256": "2f6921b025db55dabf67da009aa88fb7ef27b479a723042b8cab416473ccccef",
@@ -15838,6 +15893,11 @@
     "path": "images/e7cebfc5da9fd14de4f15cd699926ee86577046073fc98aadbcf3173ed1b59b1.webp",
     "sha256": "e7cebfc5da9fd14de4f15cd699926ee86577046073fc98aadbcf3173ed1b59b1",
     "bytes": 72816
+  },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1776155124016_0.17bd4d832dd2a507e798cbf52debffd3.png~tplv-obj.webp": {
+    "path": "images/1281c1cf6954ef3daaecbfa755e7276cdaed6994287253a327de5af94a5c2f98.webp",
+    "sha256": "1281c1cf6954ef3daaecbfa755e7276cdaed6994287253a327de5af94a5c2f98",
+    "bytes": 106036
   },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1776155374785_0.c9053dcb327eb4622799ee8f09d14dd6.png~tplv-obj.webp": {
     "path": "images/90a5388401e646d0059c4250edd0c3662ffd7d9fcd1481c66ffd20cf75108568.webp",
@@ -16384,6 +16444,11 @@
     "sha256": "0476fbf0d2aa6b896e3911efe5950eb7ebbd8e858d82e954befa41bb848526a5",
     "bytes": 91758
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1776673176345_1.05a67253d0f133939c4542213941c146.png~tplv-obj.webp": {
+    "path": "images/040968aea13e64d40b4f4b42392016969b7c3ee7730b04e873d717755ac64598.webp",
+    "sha256": "040968aea13e64d40b4f4b42392016969b7c3ee7730b04e873d717755ac64598",
+    "bytes": 81310
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1776681941702_0.a1a795e73f5547f2d537406612135b5f.png~tplv-obj.webp": {
     "path": "images/9bfc3ca6e0e2e8a7f8a9308b25c3269b80abe0ba247aa42b21b93c065a5fdb09.webp",
     "sha256": "9bfc3ca6e0e2e8a7f8a9308b25c3269b80abe0ba247aa42b21b93c065a5fdb09",
@@ -16694,6 +16759,11 @@
     "sha256": "1bb3ae545fe9a52e836e86d28cf96218e2f46403020e0dbf5411ea9f5630d107",
     "bytes": 123154
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1776901110628_0.238f4117f8a6608f9467da7de369e478.png~tplv-obj.webp": {
+    "path": "images/d8be1f3ac2016c28e7f7c7bbd4e7b18ab582878aade4bfc4a4c6613b24cccedd.webp",
+    "sha256": "d8be1f3ac2016c28e7f7c7bbd4e7b18ab582878aade4bfc4a4c6613b24cccedd",
+    "bytes": 81760
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1776901524210_0.677eb9bf29bc71cad65f4f0d68883bd8.png~tplv-obj.webp": {
     "path": "images/af1fe7a9abab96d31020bf696cfe0b5eca59b7f202468922ff1ae303f470d16e.webp",
     "sha256": "af1fe7a9abab96d31020bf696cfe0b5eca59b7f202468922ff1ae303f470d16e",
@@ -16723,6 +16793,11 @@
     "path": "images/79a491e568b9c800688505df294751e0259bfc8dace8728f65b4a28d99f8c4fa.webp",
     "sha256": "79a491e568b9c800688505df294751e0259bfc8dace8728f65b4a28d99f8c4fa",
     "bytes": 329004
+  },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1776923250669_0.7f851ceb98e953c82d592f9e53255539.png~tplv-obj.webp": {
+    "path": "images/e5d834261a14c97d07d509046d1f2ae67f2ac0142abbde6bdaa05dce041ce192.webp",
+    "sha256": "e5d834261a14c97d07d509046d1f2ae67f2ac0142abbde6bdaa05dce041ce192",
+    "bytes": 269698
   },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1776928875256_1.fd22fedfc15b74078d46110021cd2d7d.png~tplv-obj.webp": {
     "path": "images/aaa4098ac2cf6c27328d1c24084c314da1cc37c3f148839d2d1d7ab703bb8070.webp",
@@ -17214,6 +17289,11 @@
     "sha256": "15c9f7db989ea3b3baec1eb70e94012679c61f0ddd2c303b3b58d950af40c8ce",
     "bytes": 233940
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1777451919962_0.151e7ba731d39dbbe315e85e7ce5b829.png~tplv-obj.webp": {
+    "path": "images/a5619594c8c3e71f7a19674660cc0c83db8b33a2313862181bc765bb70589e16.webp",
+    "sha256": "a5619594c8c3e71f7a19674660cc0c83db8b33a2313862181bc765bb70589e16",
+    "bytes": 119378
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1777451990414_1.54b7d0d1340ddc852c92570dbe64ac8b.png~tplv-obj.webp": {
     "path": "images/4c5e249d510b14a107cd6cdb36c24d8626ae31729a048cf2342f41db4c134a4e.webp",
     "sha256": "4c5e249d510b14a107cd6cdb36c24d8626ae31729a048cf2342f41db4c134a4e",
@@ -17338,6 +17418,11 @@
     "path": "images/12a5ed93704f07f28521a9a7788f9592c7290bde6d30e17a479ae47a71fff030.webp",
     "sha256": "12a5ed93704f07f28521a9a7788f9592c7290bde6d30e17a479ae47a71fff030",
     "bytes": 83282
+  },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1778144354589_0.64dee4e48b2a4dd1ca8cc48500cf333e.png~tplv-obj.webp": {
+    "path": "images/9a6e3ac93e8da19ef69fcf01bbc0d7105540445a2e023671410807399f954ed9.webp",
+    "sha256": "9a6e3ac93e8da19ef69fcf01bbc0d7105540445a2e023671410807399f954ed9",
+    "bytes": 196490
   },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1778147003371_0.afde977614b0412a634b965e10d3d57d.png~tplv-obj.webp": {
     "path": "images/0db3f45776aec0fa096f662a871533177b5a9f9421c93f96e87b344344d2f7ed.webp",
@@ -18149,6 +18234,11 @@
     "sha256": "2b942ec4add96626695911cb86599411dda959839d0e8c043fc89960896e67c7",
     "bytes": 64958
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1779984742039_0.7aded680a274305188236e64d5714d67.png~tplv-obj.webp": {
+    "path": "images/e0816b7a7c4f056e927740603e754ae865c7231a8ae275f2af0d78d3aba383ca.webp",
+    "sha256": "e0816b7a7c4f056e927740603e754ae865c7231a8ae275f2af0d78d3aba383ca",
+    "bytes": 112996
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1780006212489_1.6f599f3a836f5cc0ca211592f76d316b.png~tplv-obj.webp": {
     "path": "images/fae8882afe0d14d1984698b8f9d8a7e857932599856de3b825996d20035a81b6.webp",
     "sha256": "fae8882afe0d14d1984698b8f9d8a7e857932599856de3b825996d20035a81b6",
@@ -18408,6 +18498,11 @@
     "path": "images/0250ca0fde0dd083bc1a5ec981b914091d2f1e64359cb6d73c4ee05e32a2de00.webp",
     "sha256": "0250ca0fde0dd083bc1a5ec981b914091d2f1e64359cb6d73c4ee05e32a2de00",
     "bytes": 108442
+  },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1781050169291_0.6201fb99ae4c4e0ed433bef1d0d4eb37.png~tplv-obj.webp": {
+    "path": "images/a3740af06235b9d7a3684355d7e68504868651f08897a3ef4ef3bfab48690ccb.webp",
+    "sha256": "a3740af06235b9d7a3684355d7e68504868651f08897a3ef4ef3bfab48690ccb",
+    "bytes": 75998
   },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1781065696512_1.01a315772c4d89dd49af493b60bd2130.png~tplv-obj.webp": {
     "path": "images/dacb9f447f7a6d56251ae2a0c70935172faa9c874c575c12af5574b403bb060f.webp",
@@ -18764,6 +18859,11 @@
     "sha256": "d94402506f39e09f9f610ec8ef5382b5232e2b520774075115e2dd3cf3709a2b",
     "bytes": 25700
   },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1787188145586_0.320bcb15c5f93920451d5f965dd81d33.png~tplv-obj.webp": {
+    "path": "images/53ee5ae31b4727acf18056206ddebf5720a903bdb7f71e111292cd67036efcc1.webp",
+    "sha256": "53ee5ae31b4727acf18056206ddebf5720a903bdb7f71e111292cd67036efcc1",
+    "bytes": 53178
+  },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1787189444423_0.6e45332966608a411876936bb5ba2b54.png~tplv-obj.webp": {
     "path": "images/ef94b8099e290e2e6548c47672b6ff12aaa38397ff777401a4613ae29c4563e1.webp",
     "sha256": "ef94b8099e290e2e6548c47672b6ff12aaa38397ff777401a4613ae29c4563e1",
@@ -18833,6 +18933,11 @@
     "path": "images/75ace630b681ad2c2d3ce6841d53205764a675e87f9cd2c2d78aad2056cafcfa.webp",
     "sha256": "75ace630b681ad2c2d3ce6841d53205764a675e87f9cd2c2d78aad2056cafcfa",
     "bytes": 67246
+  },
+  "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1787477183356_0.bba6c03642742a70619bb929f3895cbd.png~tplv-obj.webp": {
+    "path": "images/33be8839331bc526d2d17233626e16226a154408933a48cecb033260507264ce.webp",
+    "sha256": "33be8839331bc526d2d17233626e16226a154408933a48cecb033260507264ce",
+    "bytes": 59914
   },
   "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/saliency_seg_1787485487896_0.ee6b8bea5c8522fd4555888e341455e2.png~tplv-obj.webp": {
     "path": "images/5541f2e394261dc53cebd711e0a2af80c56786fe1187d0f747c579f5371a2acf.webp",
