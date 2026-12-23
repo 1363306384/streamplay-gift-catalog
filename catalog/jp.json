@@ -518,7 +518,8 @@
       "1579919",
       "1585334",
       "1585365",
-      "1585428"
+      "1585428",
+      "1600603"
     ],
     "name": "Snowy Heart",
     "points": 1,
@@ -1391,6 +1392,14 @@
   },
   {
     "giftIds": [
+      "1185655"
+    ],
+    "name": "踊ろうや",
+    "points": 1,
+    "image": "gift-1185655.webp"
+  },
+  {
+    "giftIds": [
       "21421"
     ],
     "name": "進撃の奇想天外",
@@ -1905,6 +1914,14 @@
     "name": "Kudos for My Star",
     "points": 15,
     "image": "kudos-for-my-star-626056.webp"
+  },
+  {
+    "giftIds": [
+      "17434"
+    ],
+    "name": "Lipstick",
+    "points": 15,
+    "image": "lipstick-17434.webp"
   },
   {
     "giftIds": [
@@ -3529,7 +3546,8 @@
       "1579918",
       "1585336",
       "1585364",
-      "1585427"
+      "1585427",
+      "1600624"
     ],
     "name": "Snowy Penguin",
     "points": 249,
@@ -4215,6 +4233,14 @@
     "name": "Vinyl Flip",
     "points": 349,
     "image": "vinyl-flip-1447277.webp"
+  },
+  {
+    "giftIds": [
+      "988232"
+    ],
+    "name": "Vivi Fash Mag",
+    "points": 349,
+    "image": "vivi-fash-mag-988232.webp"
   },
   {
     "giftIds": [
@@ -5657,7 +5683,9 @@
       "1579916",
       "1585337",
       "1585363",
-      "1585426"
+      "1585426",
+      "1593337",
+      "1600641"
     ],
     "name": "Snowy Seal",
     "points": 500,
@@ -7251,7 +7279,8 @@
       "1579577",
       "1585338",
       "1585361",
-      "1585425"
+      "1585425",
+      "1601141"
     ],
     "name": "Snowy Lynx",
     "points": 2999,
@@ -7472,6 +7501,14 @@
     "name": "Your Concert",
     "points": 4500,
     "image": "your-concert-11810.webp"
+  },
+  {
+    "giftIds": [
+      "17437"
+    ],
+    "name": "Dressing Table",
+    "points": 4888,
+    "image": "dressing-table-17437.webp"
   },
   {
     "giftIds": [
@@ -8031,7 +8068,8 @@
       "1579459",
       "1585339",
       "1585360",
-      "1585424"
+      "1585424",
+      "1601194"
     ],
     "name": "Snowy Bear",
     "points": 6999,
@@ -8117,6 +8155,14 @@
     "name": "Bird of Paradise",
     "points": 8000,
     "image": "bird-of-paradise-15048.webp"
+  },
+  {
+    "giftIds": [
+      "1605097"
+    ],
+    "name": "Cover Shoot",
+    "points": 8000,
+    "image": "cover-shoot-1605097.webp"
   },
   {
     "giftIds": [
@@ -8655,7 +8701,9 @@
       "1579332",
       "1585340",
       "1585358",
-      "1585423"
+      "1585423",
+      "1593351",
+      "1601222"
     ],
     "name": "Snowy Reindeer",
     "points": 18000,
@@ -8760,6 +8808,14 @@
     "name": "Premium Shuttle",
     "points": 20000,
     "image": "premium-shuttle-7125.webp"
+  },
+  {
+    "giftIds": [
+      "1605058"
+    ],
+    "name": "SELECTION Runway",
+    "points": 20000,
+    "image": "selection-runway-1605058.webp"
   },
   {
     "giftIds": [
@@ -9972,6 +10028,14 @@
   },
   {
     "giftIds": [
+      "1054670"
+    ],
+    "name": "AURA",
+    "points": 1,
+    "image": "aura-1054670.webp"
+  },
+  {
+    "giftIds": [
       "1508757"
     ],
     "name": "Aura Heart",
@@ -10990,6 +11054,14 @@
   },
   {
     "giftIds": [
+      "1215869"
+    ],
+    "name": "Carlos Verde",
+    "points": 1,
+    "image": "carlos-verde-1215869.webp"
+  },
+  {
+    "giftIds": [
       "139473"
     ],
     "name": "Carlos07 Urbano",
@@ -11244,6 +11316,14 @@
     "name": "Chilli Pepper",
     "points": 1,
     "image": "chilli-pepper-13429.webp"
+  },
+  {
+    "giftIds": [
+      "24317"
+    ],
+    "name": "Chinito Ranchero",
+    "points": 1,
+    "image": "chinito-ranchero-24317.webp"
   },
   {
     "giftIds": [
@@ -12084,6 +12164,14 @@
   },
   {
     "giftIds": [
+      "1479618"
+    ],
+    "name": "Darlyn Legacy",
+    "points": 1,
+    "image": "darlyn-legacy-1479618.webp"
+  },
+  {
+    "giftIds": [
       "1343927"
     ],
     "name": "Dasha",
@@ -12417,6 +12505,14 @@
     "name": "Donut Victory",
     "points": 1,
     "image": "donut-victory-45797.webp"
+  },
+  {
+    "giftIds": [
+      "1318366"
+    ],
+    "name": "Dopdora",
+    "points": 1,
+    "image": "dopdora-1318366.webp"
   },
   {
     "giftIds": [
@@ -14029,6 +14125,14 @@
     "name": "Hauver Mov",
     "points": 1,
     "image": "hauver-mov-44319.webp"
+  },
+  {
+    "giftIds": [
+      "33002"
+    ],
+    "name": "Hayat Stars",
+    "points": 1,
+    "image": "hayat-stars-33002.webp"
   },
   {
     "giftIds": [
@@ -16311,6 +16415,14 @@
   },
   {
     "giftIds": [
+      "38319"
+    ],
+    "name": "Lulla Violet",
+    "points": 1,
+    "image": "lulla-violet-38319.webp"
+  },
+  {
+    "giftIds": [
       "1319946"
     ],
     "name": "Luna Póz",
@@ -17024,6 +17136,14 @@
   },
   {
     "giftIds": [
+      "26095"
+    ],
+    "name": "Michi Turquesa",
+    "points": 1,
+    "image": "michi-turquesa-26095.webp"
+  },
+  {
+    "giftIds": [
       "160156"
     ],
     "name": "Miclomann",
@@ -17237,6 +17357,14 @@
     "name": "Moeda da Tropa",
     "points": 1,
     "image": "moeda-da-tropa-52609.webp"
+  },
+  {
+    "giftIds": [
+      "270926"
+    ],
+    "name": "Moess Masker",
+    "points": 1,
+    "image": "moess-masker-270926.webp"
   },
   {
     "giftIds": [
@@ -17480,6 +17608,14 @@
   },
   {
     "giftIds": [
+      "30946"
+    ],
+    "name": "Myszka Niki",
+    "points": 1,
+    "image": "myszka-niki-30946.webp"
+  },
+  {
+    "giftIds": [
       "33092"
     ],
     "name": "Myszki Viki",
@@ -17501,6 +17637,14 @@
     "name": "Nachia Senyum",
     "points": 1,
     "image": "nachia-senyum-382441.webp"
+  },
+  {
+    "giftIds": [
+      "1533891"
+    ],
+    "name": "NadyAmazing",
+    "points": 1,
+    "image": "nadyamazing-1533891.webp"
   },
   {
     "giftIds": [
@@ -17848,6 +17992,14 @@
   },
   {
     "giftIds": [
+      "49891"
+    ],
+    "name": "Nurse West",
+    "points": 1,
+    "image": "nurse-west-49891.webp"
+  },
+  {
+    "giftIds": [
       "46998"
     ],
     "name": "Nyugodt Apróság",
@@ -17989,6 +18141,14 @@
     "name": "OpahMama",
     "points": 1,
     "image": "opahmama-1298012.webp"
+  },
+  {
+    "giftIds": [
+      "110600"
+    ],
+    "name": "opg guba",
+    "points": 1,
+    "image": "opg-guba-110600.webp"
   },
   {
     "giftIds": [
@@ -18293,6 +18453,14 @@
     "name": "Pedro Wave",
     "points": 1,
     "image": "pedro-wave-1138515.webp"
+  },
+  {
+    "giftIds": [
+      "37795"
+    ],
+    "name": "Pegi Joker",
+    "points": 1,
+    "image": "pegi-joker-37795.webp"
   },
   {
     "giftIds": [
@@ -20262,6 +20430,14 @@
   },
   {
     "giftIds": [
+      "44483"
+    ],
+    "name": "Snowy",
+    "points": 1,
+    "image": "snowy-44483.webp"
+  },
+  {
+    "giftIds": [
       "77761"
     ],
     "name": "SNS On Top",
@@ -21564,6 +21740,14 @@
     "name": "Tom the Tomato",
     "points": 1,
     "image": "tom-the-tomato-16379.webp"
+  },
+  {
+    "giftIds": [
+      "297848"
+    ],
+    "name": "Tông chủ Lori",
+    "points": 1,
+    "image": "tong-chu-lori-297848.webp"
   },
   {
     "giftIds": [
@@ -23632,6 +23816,14 @@
   },
   {
     "giftIds": [
+      "1244268"
+    ],
+    "name": "ابتسامة نوار",
+    "points": 1,
+    "image": "gift-1244268.webp"
+  },
+  {
+    "giftIds": [
       "509957"
     ],
     "name": "ابتسامة هادئة",
@@ -24741,6 +24933,14 @@
     "name": "หมีไลช่า",
     "points": 1,
     "image": "gift-47720.webp"
+  },
+  {
+    "giftIds": [
+      "20791"
+    ],
+    "name": "แอปเปิ้ลชุดดำ",
+    "points": 1,
+    "image": "gift-20791.webp"
   },
   {
     "giftIds": [
@@ -31705,6 +31905,14 @@
   },
   {
     "giftIds": [
+      "57715"
+    ],
+    "name": "Lucky Moon Blocks",
+    "points": 599,
+    "image": "lucky-moon-blocks-57715.webp"
+  },
+  {
+    "giftIds": [
       "18701",
       "18740"
     ],
@@ -32621,6 +32829,14 @@
     "name": "EWC Trophy",
     "points": 1500,
     "image": "ewc-trophy-11058.webp"
+  },
+  {
+    "giftIds": [
+      "1546659"
+    ],
+    "name": "Gateway to Glory",
+    "points": 1500,
+    "image": "gateway-to-glory-1546659.webp"
   },
   {
     "giftIds": [
