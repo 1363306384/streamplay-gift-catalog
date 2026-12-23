@@ -600,6 +600,12 @@
     "image": "gift-36849.webp"
   },
   {
+    "giftId": "190950",
+    "name": "ابتسامة السلطي",
+    "points": 1,
+    "image": "gift-190950.webp"
+  },
+  {
     "giftId": "39853",
     "name": "ابتسامة مي",
     "points": 1,
@@ -748,6 +754,12 @@
     "name": "تحية جويد",
     "points": 1,
     "image": "gift-706062.webp"
+  },
+  {
+    "giftId": "1077144",
+    "name": "جنتل",
+    "points": 1,
+    "image": "gift-1077144.webp"
   },
   {
     "giftId": "1035752",
@@ -8406,6 +8418,12 @@
     "image": "cupid-kiss-1528556.webp"
   },
   {
+    "giftId": "1180277",
+    "name": "Curl Heart",
+    "points": 1,
+    "image": "curl-heart-1180277.webp"
+  },
+  {
     "giftId": "1349393",
     "name": "Curly Heart",
     "points": 1,
@@ -8896,6 +8914,12 @@
     "name": "Dunkaroos Pt2",
     "points": 1,
     "image": "dunkaroos-pt2-1261631.webp"
+  },
+  {
+    "giftId": "21358",
+    "name": "Dustin Squad",
+    "points": 1,
+    "image": "dustin-squad-21358.webp"
   },
   {
     "giftId": "363586",
@@ -9774,6 +9798,12 @@
     "image": "gorilla-fam-1261638.webp"
   },
   {
+    "giftId": "28459",
+    "name": "Gorro Morita",
+    "points": 1,
+    "image": "gorro-morita-28459.webp"
+  },
+  {
     "giftId": "289018",
     "name": "Goxa naimanka",
     "points": 1,
@@ -10494,6 +10524,12 @@
     "image": "jaguara-mcqueen-31824.webp"
   },
   {
+    "giftId": "712354",
+    "name": "Jaii Azul",
+    "points": 1,
+    "image": "jaii-azul-712354.webp"
+  },
+  {
     "giftId": "240747",
     "name": "Jaji Anděl",
     "points": 1,
@@ -10618,6 +10654,12 @@
     "name": "Jin Queen",
     "points": 1,
     "image": "jin-queen-247764.webp"
+  },
+  {
+    "giftId": "140243",
+    "name": "Jineteatetiti",
+    "points": 1,
+    "image": "jineteatetiti-140243.webp"
   },
   {
     "giftId": "93812",
@@ -11892,6 +11934,12 @@
     "image": "mameli-1269373.webp"
   },
   {
+    "giftId": "46738",
+    "name": "Mami Ungu",
+    "points": 1,
+    "image": "mami-ungu-46738.webp"
+  },
+  {
     "giftId": "16111",
     "name": "Mamma Mia",
     "points": 1,
@@ -12034,6 +12082,12 @@
     "name": "Maroon Beth",
     "points": 1,
     "image": "maroon-beth-46646.webp"
+  },
+  {
+    "giftId": "26622",
+    "name": "Marouane",
+    "points": 1,
+    "image": "marouane-26622.webp"
   },
   {
     "giftId": "978156",
@@ -12924,6 +12978,12 @@
     "image": "oh-yep-20212.webp"
   },
   {
+    "giftId": "171231",
+    "name": "OKTAYOX",
+    "points": 1,
+    "image": "oktayox-171231.webp"
+  },
+  {
     "giftId": "22640",
     "name": "Olhar Destemido",
     "points": 1,
@@ -13186,6 +13246,12 @@
     "name": "Pedro Wave",
     "points": 1,
     "image": "pedro-wave-1138515.webp"
+  },
+  {
+    "giftId": "44638",
+    "name": "Peluche Bufl",
+    "points": 1,
+    "image": "peluche-bufl-44638.webp"
   },
   {
     "giftId": "975884",
@@ -13462,6 +13528,12 @@
     "name": "Pretinho doce",
     "points": 1,
     "image": "pretinho-doce-139574.webp"
+  },
+  {
+    "giftId": "210942",
+    "name": "Prince",
+    "points": 1,
+    "image": "prince-210942.webp"
   },
   {
     "giftId": "41586",
@@ -13944,6 +14016,12 @@
     "image": "rey-murcielago-178240.webp"
   },
   {
+    "giftId": "1245281",
+    "name": "Rey Xolo",
+    "points": 1,
+    "image": "rey-xolo-1245281.webp"
+  },
+  {
     "giftId": "691870",
     "name": "Reyna Roja",
     "points": 1,
@@ -14068,6 +14146,12 @@
     "name": "Rose Portrait",
     "points": 1,
     "image": "rose-portrait-1539639.webp"
+  },
+  {
+    "giftId": "165093",
+    "name": "Rosie Agooy",
+    "points": 1,
+    "image": "rosie-agooy-165093.webp"
   },
   {
     "giftId": "363067",
@@ -14500,6 +14584,12 @@
     "name": "Show Roxo",
     "points": 1,
     "image": "show-roxo-79316.webp"
+  },
+  {
+    "giftId": "26784",
+    "name": "Showman de la Famille",
+    "points": 1,
+    "image": "showman-de-la-famille-26784.webp"
   },
   {
     "giftId": "126272",
@@ -16452,6 +16542,12 @@
     "image": "yousif-falcon-32356.webp"
   },
   {
+    "giftId": "119797",
+    "name": "Youssra Rose",
+    "points": 1,
+    "image": "youssra-rose-119797.webp"
+  },
+  {
     "giftId": "26991",
     "name": "yovera",
     "points": 1,
@@ -16654,6 +16750,12 @@
     "name": "Асхаттың Ашлямфуы",
     "points": 1,
     "image": "gift-50763.webp"
+  },
+  {
+    "giftId": "560610",
+    "name": "Бабуся Лайк",
+    "points": 1,
+    "image": "gift-560610.webp"
   },
   {
     "giftId": "408160",
@@ -17466,6 +17568,12 @@
     "image": "gift-24496.webp"
   },
   {
+    "giftId": "42854",
+    "name": "นี่แหละลี่",
+    "points": 1,
+    "image": "gift-42854.webp"
+  },
+  {
     "giftId": "170580",
     "name": "เปิดไพ่ทำนาย",
     "points": 1,
@@ -17602,6 +17710,12 @@
     "name": "누누 베이비",
     "points": 1,
     "image": "gift-26847.webp"
+  },
+  {
+    "giftId": "22031",
+    "name": "눈꽃 아인",
+    "points": 1,
+    "image": "gift-22031.webp"
   },
   {
     "giftId": "412249",
@@ -19254,6 +19368,12 @@
     "image": "gift-1490238.webp"
   },
   {
+    "giftId": "25150",
+    "name": "貝拉嘟嘴",
+    "points": 1,
+    "image": "gift-25150.webp"
+  },
+  {
     "giftId": "38461",
     "name": "賑やかな絆",
     "points": 1,
@@ -19882,6 +20002,12 @@
     "name": "Dallah",
     "points": 10,
     "image": "dallah-8097.webp"
+  },
+  {
+    "giftId": "1590030",
+    "name": "DJ Cactus",
+    "points": 10,
+    "image": "dj-cactus-1590030.webp"
   },
   {
     "giftId": "767562",
@@ -22126,6 +22252,12 @@
     "name": "Flower Family",
     "points": 199,
     "image": "flower-family-1314667.webp"
+  },
+  {
+    "giftId": "1590036",
+    "name": "Flower Festival",
+    "points": 199,
+    "image": "flower-festival-1590036.webp"
   },
   {
     "giftId": "8004",
@@ -25570,6 +25702,12 @@
     "name": "Fish and Chips",
     "points": 500,
     "image": "fish-and-chips-11375.webp"
+  },
+  {
+    "giftId": "1601134",
+    "name": "Five Elements",
+    "points": 500,
+    "image": "five-elements-1601134.webp"
   },
   {
     "giftId": "15864",
@@ -29472,6 +29610,12 @@
     "image": "turtle-at-the-lake-1177528.webp"
   },
   {
+    "giftId": "1593315",
+    "name": "Turtle at the Lake",
+    "points": 5000,
+    "image": "turtle-at-the-lake-1593315.webp"
+  },
+  {
     "giftId": "5348",
     "name": "Unicorn Fantasy",
     "points": 5000,
@@ -29626,6 +29770,12 @@
     "name": "Sword of Maiden",
     "points": 5999,
     "image": "sword-of-maiden-1493447.webp"
+  },
+  {
+    "giftId": "1590039",
+    "name": "Valley Festival",
+    "points": 5999,
+    "image": "valley-festival-1590039.webp"
   },
   {
     "giftId": "1548734",
@@ -30510,6 +30660,12 @@
     "image": "amethyst-tiger-17428.webp"
   },
   {
+    "giftId": "1593292",
+    "name": "Amethyst Tiger",
+    "points": 15000,
+    "image": "amethyst-tiger-1593292.webp"
+  },
+  {
     "giftId": "1124954",
     "name": "Arabian Cheetah",
     "points": 15000,
@@ -31116,6 +31272,12 @@
     "image": "yacht-9843.webp"
   },
   {
+    "giftId": "9852",
+    "name": "Dragon Gate",
+    "points": 20888,
+    "image": "dragon-gate-9852.webp"
+  },
+  {
     "giftId": "1012760",
     "name": "Dragon Gate",
     "points": 20888,
@@ -31126,6 +31288,12 @@
     "name": "Pop Out",
     "points": 21000,
     "image": "pop-out-952974.webp"
+  },
+  {
+    "giftId": "1593265",
+    "name": "Throne of LIVE",
+    "points": 21000,
+    "image": "throne-of-live-1593265.webp"
   },
   {
     "giftId": "1177529",
@@ -31204,6 +31372,12 @@
     "name": "Phoenix",
     "points": 25999,
     "image": "phoenix-1261984.webp"
+  },
+  {
+    "giftId": "1593260",
+    "name": "Phoenix",
+    "points": 25999,
+    "image": "phoenix-1593260.webp"
   },
   {
     "giftId": "101862",
