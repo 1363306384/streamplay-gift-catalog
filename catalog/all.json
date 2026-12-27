@@ -24,6 +24,12 @@
     "image": "a-shard-of-hope-59881.webp"
   },
   {
+    "giftId": "1480243",
+    "name": "ARJ",
+    "points": 1,
+    "image": "arj-1480243.webp"
+  },
+  {
     "giftId": "10716",
     "name": "Blow a kiss",
     "points": 1,
@@ -892,6 +898,12 @@
     "name": "رنوو الطائي",
     "points": 1,
     "image": "gift-33920.webp"
+  },
+  {
+    "giftId": "527353",
+    "name": "ريتال والسيلفي",
+    "points": 1,
+    "image": "gift-527353.webp"
   },
   {
     "giftId": "48439",
@@ -6450,6 +6462,12 @@
     "image": "ab97-1236696.webp"
   },
   {
+    "giftId": "58814",
+    "name": "Abanicos de Ceci",
+    "points": 1,
+    "image": "abanicos-de-ceci-58814.webp"
+  },
+  {
     "giftId": "44528",
     "name": "AbbieLou Wolf",
     "points": 1,
@@ -6678,6 +6696,12 @@
     "image": "alezinha-lua-25552.webp"
   },
   {
+    "giftId": "23256",
+    "name": "Alfresi Orejitas",
+    "points": 1,
+    "image": "alfresi-orejitas-23256.webp"
+  },
+  {
     "giftId": "19897",
     "name": "Alianda Lemon",
     "points": 1,
@@ -6886,6 +6910,12 @@
     "name": "Angara Bebesi",
     "points": 1,
     "image": "angara-bebesi-1510896.webp"
+  },
+  {
+    "giftId": "267864",
+    "name": "Angel",
+    "points": 1,
+    "image": "angel-267864.webp"
   },
   {
     "giftId": "31726",
@@ -8166,6 +8196,12 @@
     "image": "cheite-sevi-30248.webp"
   },
   {
+    "giftId": "39595",
+    "name": "Chelss Snowflake",
+    "points": 1,
+    "image": "chelss-snowflake-39595.webp"
+  },
+  {
     "giftId": "10569",
     "name": "Chequered Flag",
     "points": 1,
@@ -8560,6 +8596,12 @@
     "name": "Congratulations",
     "points": 1,
     "image": "congratulations-14543.webp"
+  },
+  {
+    "giftId": "1566347",
+    "name": "Cookie",
+    "points": 1,
+    "image": "cookie-1566347.webp"
   },
   {
     "giftId": "16212",
@@ -8968,6 +9010,12 @@
     "name": "Deivio Dobilas",
     "points": 1,
     "image": "deivio-dobilas-52296.webp"
+  },
+  {
+    "giftId": "1371381",
+    "name": "Deli Smile",
+    "points": 1,
+    "image": "deli-smile-1371381.webp"
   },
   {
     "giftId": "32883",
@@ -10758,6 +10806,12 @@
     "image": "i-love-tr-1467940.webp"
   },
   {
+    "giftId": "1508640",
+    "name": "I love u Mitty",
+    "points": 1,
+    "image": "i-love-u-mitty-1508640.webp"
+  },
+  {
     "giftId": "7842",
     "name": "Ice Cube",
     "points": 1,
@@ -10846,6 +10900,12 @@
     "name": "Iris Live",
     "points": 1,
     "image": "iris-live-1526410.webp"
+  },
+  {
+    "giftId": "83505",
+    "name": "ISA",
+    "points": 1,
+    "image": "isa-83505.webp"
   },
   {
     "giftId": "93428",
@@ -11436,10 +11496,22 @@
     "image": "karine-clover-105833.webp"
   },
   {
+    "giftId": "223981",
+    "name": "Karl 89 tt a vit",
+    "points": 1,
+    "image": "karl-89-tt-a-vit-223981.webp"
+  },
+  {
     "giftId": "92480",
     "name": "Karmel Pupil",
     "points": 1,
     "image": "karmel-pupil-92480.webp"
+  },
+  {
+    "giftId": "53878",
+    "name": "Karolina Panther",
+    "points": 1,
+    "image": "karolina-panther-53878.webp"
   },
   {
     "giftId": "92557",
@@ -11538,6 +11610,12 @@
     "image": "keth-smile-51435.webp"
   },
   {
+    "giftId": "176559",
+    "name": "𝒦𝒽𝒶𝒹ℴ𝓊𝒿𝒶",
+    "points": 1,
+    "image": "khadouja-176559.webp"
+  },
+  {
     "giftId": "24802",
     "name": "Khez Travel",
     "points": 1,
@@ -11578,6 +11656,12 @@
     "name": "KING 222 Toji",
     "points": 1,
     "image": "king-222-toji-41948.webp"
+  },
+  {
+    "giftId": "62926",
+    "name": "King Alasow",
+    "points": 1,
+    "image": "king-alasow-62926.webp"
   },
   {
     "giftId": "1276786",
@@ -11790,6 +11874,12 @@
     "image": "laboriel-771436.webp"
   },
   {
+    "giftId": "425100",
+    "name": "Laboxeuse",
+    "points": 1,
+    "image": "laboxeuse-425100.webp"
+  },
+  {
     "giftId": "108838",
     "name": "Lacaagjeclos",
     "points": 1,
@@ -11800,6 +11890,12 @@
     "name": "Lady Guard Van",
     "points": 1,
     "image": "lady-guard-van-1302806.webp"
+  },
+  {
+    "giftId": "1456402",
+    "name": "Lagusanita",
+    "points": 1,
+    "image": "lagusanita-1456402.webp"
   },
   {
     "giftId": "45415",
@@ -12366,6 +12462,12 @@
     "image": "lunettes-roses-121127.webp"
   },
   {
+    "giftId": "177469",
+    "name": "LUVFAM",
+    "points": 1,
+    "image": "luvfam-177469.webp"
+  },
+  {
     "giftId": "27881",
     "name": "luvluv",
     "points": 1,
@@ -12598,6 +12700,12 @@
     "name": "Maracas",
     "points": 1,
     "image": "maracas-7032.webp"
+  },
+  {
+    "giftId": "88977",
+    "name": "Marbie Glow",
+    "points": 1,
+    "image": "marbie-glow-88977.webp"
   },
   {
     "giftId": "78340",
@@ -13254,6 +13362,12 @@
     "image": "muro-rahat-1496239.webp"
   },
   {
+    "giftId": "183321",
+    "name": "Murodova Toji",
+    "points": 1,
+    "image": "murodova-toji-183321.webp"
+  },
+  {
     "giftId": "1061482",
     "name": "Muscle Mami",
     "points": 1,
@@ -13810,6 +13924,12 @@
     "name": "Palautog ako",
     "points": 1,
     "image": "palautog-ako-1277801.webp"
+  },
+  {
+    "giftId": "919520",
+    "name": "Pamelita amor",
+    "points": 1,
+    "image": "pamelita-amor-919520.webp"
   },
   {
     "giftId": "771294",
@@ -15468,6 +15588,12 @@
     "image": "sikandar-lala-46423.webp"
   },
   {
+    "giftId": "282547",
+    "name": "SIKARIO",
+    "points": 1,
+    "image": "sikario-282547.webp"
+  },
+  {
     "giftId": "10148",
     "name": "Silver Fern",
     "points": 1,
@@ -16486,6 +16612,12 @@
     "name": "Techno Planet",
     "points": 1,
     "image": "techno-planet-34626.webp"
+  },
+  {
+    "giftId": "102152",
+    "name": "Tedd fel a kezed",
+    "points": 1,
+    "image": "tedd-fel-a-kezed-102152.webp"
   },
   {
     "giftId": "261815",
@@ -17532,6 +17664,12 @@
     "image": "yona-pink-bolt-367075.webp"
   },
   {
+    "giftId": "235905",
+    "name": "You deserve food",
+    "points": 1,
+    "image": "you-deserve-food-235905.webp"
+  },
+  {
     "giftId": "15232",
     "name": "You're awesome",
     "points": 1,
@@ -17662,6 +17800,12 @@
     "name": "Zeynep nazar",
     "points": 1,
     "image": "zeynep-nazar-94851.webp"
+  },
+  {
+    "giftId": "107500",
+    "name": "Zeyno",
+    "points": 1,
+    "image": "zeyno-107500.webp"
   },
   {
     "giftId": "1068032",
@@ -17992,6 +18136,12 @@
     "name": "Крылья Sofi",
     "points": 1,
     "image": "sofi-496325.webp"
+  },
+  {
+    "giftId": "128281",
+    "name": "Ксю Блискавка",
+    "points": 1,
+    "image": "gift-128281.webp"
   },
   {
     "giftId": "33254",
@@ -19284,6 +19434,12 @@
     "image": "gift-117796.webp"
   },
   {
+    "giftId": "197140",
+    "name": "알미버드",
+    "points": 1,
+    "image": "gift-197140.webp"
+  },
+  {
     "giftId": "32212",
     "name": "야구여신 공서영",
     "points": 1,
@@ -20254,6 +20410,12 @@
     "name": "小星是我麻麻",
     "points": 1,
     "image": "gift-1524848.webp"
+  },
+  {
+    "giftId": "32494",
+    "name": "小曦子",
+    "points": 1,
+    "image": "gift-32494.webp"
   },
   {
     "giftId": "34365",
@@ -23836,6 +23998,12 @@
     "name": "Love Rain",
     "points": 199,
     "image": "love-rain-14047.webp"
+  },
+  {
+    "giftId": "1321404",
+    "name": "LUVFAM",
+    "points": 199,
+    "image": "luvfam-1321404.webp"
   },
   {
     "giftId": "1341630",
