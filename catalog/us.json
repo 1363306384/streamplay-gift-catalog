@@ -2325,14 +2325,6 @@
   },
   {
     "giftIds": [
-      "1345069"
-    ],
-    "name": "Tooth",
-    "points": 1,
-    "image": "tooth-1345069.webp"
-  },
-  {
-    "giftIds": [
       "34986"
     ],
     "name": "Tori Blue",
@@ -3045,14 +3037,6 @@
     "name": "Bravo!",
     "points": 15,
     "image": "bravo-19443.webp"
-  },
-  {
-    "giftIds": [
-      "1357140"
-    ],
-    "name": "Cosmic Whale",
-    "points": 15,
-    "image": "cosmic-whale-1357140.webp"
   },
   {
     "giftIds": [
@@ -6157,14 +6141,6 @@
   },
   {
     "giftIds": [
-      "1345076"
-    ],
-    "name": "Wake Up",
-    "points": 399,
-    "image": "wake-up-1345076.webp"
-  },
-  {
-    "giftIds": [
       "919330"
     ],
     "name": "Wind on Kemenche",
@@ -7627,14 +7603,6 @@
     "name": "Trending Figure",
     "points": 999,
     "image": "trending-figure-9138.webp"
-  },
-  {
-    "giftIds": [
-      "1350132"
-    ],
-    "name": "Bigheads",
-    "points": 1000,
-    "image": "bigheads-1350132.webp"
   },
   {
     "giftIds": [
@@ -12034,6 +12002,14 @@
   },
   {
     "giftIds": [
+      "1305151"
+    ],
+    "name": "Bellagamer",
+    "points": 1,
+    "image": "bellagamer-1305151.webp"
+  },
+  {
+    "giftIds": [
       "25392"
     ],
     "name": "Bellusia",
@@ -12504,6 +12480,14 @@
     "name": "Bruno",
     "points": 1,
     "image": "bruno-33598.webp"
+  },
+  {
+    "giftIds": [
+      "52079"
+    ],
+    "name": "Bujang Manis",
+    "points": 1,
+    "image": "bujang-manis-52079.webp"
   },
   {
     "giftIds": [
@@ -14064,6 +14048,14 @@
   },
   {
     "giftIds": [
+      "1482714"
+    ],
+    "name": "Doble F",
+    "points": 1,
+    "image": "doble-f-1482714.webp"
+  },
+  {
+    "giftIds": [
       "299053"
     ],
     "name": "Doğan",
@@ -15032,6 +15024,14 @@
     "name": "Galactic",
     "points": 1,
     "image": "galactic-104159.webp"
+  },
+  {
+    "giftIds": [
+      "29572"
+    ],
+    "name": "Gamoń Martii",
+    "points": 1,
+    "image": "gamon-martii-29572.webp"
   },
   {
     "giftIds": [
@@ -17301,6 +17301,14 @@
   },
   {
     "giftIds": [
+      "159630"
+    ],
+    "name": "La Mily Coqueta",
+    "points": 1,
+    "image": "la-mily-coqueta-159630.webp"
+  },
+  {
+    "giftIds": [
       "92489"
     ],
     "name": "Lá Radiante",
@@ -17531,6 +17539,22 @@
     "name": "Léon",
     "points": 1,
     "image": "leon-132568.webp"
+  },
+  {
+    "giftIds": [
+      "117580"
+    ],
+    "name": "León Hogwarts",
+    "points": 1,
+    "image": "leon-hogwarts-117580.webp"
+  },
+  {
+    "giftIds": [
+      "1361280"
+    ],
+    "name": "León Real",
+    "points": 1,
+    "image": "leon-real-1361280.webp"
   },
   {
     "giftIds": [
@@ -18648,6 +18672,14 @@
   },
   {
     "giftIds": [
+      "39902"
+    ],
+    "name": "Miau Roz",
+    "points": 1,
+    "image": "miau-roz-39902.webp"
+  },
+  {
+    "giftIds": [
       "26095"
     ],
     "name": "Michi Turquesa",
@@ -19240,6 +19272,14 @@
   },
   {
     "giftIds": [
+      "42661"
+    ],
+    "name": "Nelliebees Bunny",
+    "points": 1,
+    "image": "nelliebees-bunny-42661.webp"
+  },
+  {
+    "giftIds": [
       "21016"
     ],
     "name": "Nemy Ninja",
@@ -19464,6 +19504,14 @@
   },
   {
     "giftIds": [
+      "1383521"
+    ],
+    "name": "Noxmer",
+    "points": 1,
+    "image": "noxmer-1383521.webp"
+  },
+  {
+    "giftIds": [
       "48840"
     ],
     "name": "Nụ Cười Tri Ân",
@@ -19645,6 +19693,14 @@
     "name": "oneartur",
     "points": 1,
     "image": "oneartur-1020704.webp"
+  },
+  {
+    "giftIds": [
+      "32282"
+    ],
+    "name": "Ook wel P",
+    "points": 1,
+    "image": "ook-wel-p-32282.webp"
   },
   {
     "giftIds": [
@@ -20005,6 +20061,14 @@
     "name": "Perisai Bossteam",
     "points": 1,
     "image": "perisai-bossteam-39644.webp"
+  },
+  {
+    "giftIds": [
+      "73747"
+    ],
+    "name": "Perritos",
+    "points": 1,
+    "image": "perritos-73747.webp"
   },
   {
     "giftIds": [
@@ -20624,6 +20688,14 @@
     "name": "Queenisback",
     "points": 1,
     "image": "queenisback-1267354.webp"
+  },
+  {
+    "giftIds": [
+      "41980"
+    ],
+    "name": "Queso",
+    "points": 1,
+    "image": "queso-41980.webp"
   },
   {
     "giftIds": [
@@ -23198,6 +23270,14 @@
   },
   {
     "giftIds": [
+      "1345069"
+    ],
+    "name": "Tooth",
+    "points": 1,
+    "image": "tooth-1345069.webp"
+  },
+  {
+    "giftIds": [
       "25571"
     ],
     "name": "Topi Hoodie",
@@ -24268,6 +24348,14 @@
     "name": "Zaga Charge",
     "points": 1,
     "image": "zaga-charge-71272.webp"
+  },
+  {
+    "giftIds": [
+      "57410"
+    ],
+    "name": "Zaina Rap",
+    "points": 1,
+    "image": "zaina-rap-57410.webp"
   },
   {
     "giftIds": [
@@ -25551,6 +25639,14 @@
   },
   {
     "giftIds": [
+      "139371"
+    ],
+    "name": "الـميث",
+    "points": 1,
+    "image": "gift-139371.webp"
+  },
+  {
+    "giftIds": [
       "44072"
     ],
     "name": "اوراس الأزرق",
@@ -25924,6 +26020,14 @@
     "name": "زعيمة القبعة",
     "points": 1,
     "image": "gift-1543375.webp"
+  },
+  {
+    "giftIds": [
+      "29020"
+    ],
+    "name": "زيتـونة",
+    "points": 1,
+    "image": "gift-29020.webp"
   },
   {
     "giftIds": [
@@ -26932,6 +27036,14 @@
     "name": "두부 댕댕",
     "points": 1,
     "image": "gift-91670.webp"
+  },
+  {
+    "giftIds": [
+      "429932"
+    ],
+    "name": "두쫀쿠 타임",
+    "points": 1,
+    "image": "gift-429932.webp"
   },
   {
     "giftIds": [
@@ -29407,6 +29519,14 @@
   },
   {
     "giftIds": [
+      "1186735"
+    ],
+    "name": "雨ちうん",
+    "points": 1,
+    "image": "gift-1186735.webp"
+  },
+  {
+    "giftIds": [
       "31980"
     ],
     "name": "青春の絆",
@@ -30661,6 +30781,14 @@
     "name": "Corgi Halloween",
     "points": 15,
     "image": "corgi-halloween-1450450.webp"
+  },
+  {
+    "giftIds": [
+      "1357140"
+    ],
+    "name": "Cosmic Whale",
+    "points": 15,
+    "image": "cosmic-whale-1357140.webp"
   },
   {
     "giftIds": [
@@ -33818,6 +33946,14 @@
   },
   {
     "giftIds": [
+      "1345076"
+    ],
+    "name": "Wake Up",
+    "points": 399,
+    "image": "wake-up-1345076.webp"
+  },
+  {
+    "giftIds": [
       "14110",
       "16418",
       "16422",
@@ -35060,6 +35196,14 @@
     "name": "Behind the Clouds",
     "points": 1000,
     "image": "behind-the-clouds-1468083.webp"
+  },
+  {
+    "giftIds": [
+      "1350132"
+    ],
+    "name": "Bigheads",
+    "points": 1000,
+    "image": "bigheads-1350132.webp"
   },
   {
     "giftIds": [
