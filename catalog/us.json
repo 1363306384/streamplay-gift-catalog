@@ -10426,7 +10426,8 @@
   },
   {
     "giftIds": [
-      "15438"
+      "15438",
+      "16457"
     ],
     "name": "LIVE Legends",
     "points": 29999,
@@ -13246,6 +13247,14 @@
   },
   {
     "giftIds": [
+      "699488"
+    ],
+    "name": "Coen Strijder",
+    "points": 1,
+    "image": "coen-strijder-699488.webp"
+  },
+  {
+    "giftIds": [
       "268136"
     ],
     "name": "Coeur de Little",
@@ -13367,11 +13376,27 @@
   },
   {
     "giftIds": [
+      "90245"
+    ],
+    "name": "Coroana Roxy",
+    "points": 1,
+    "image": "coroana-roxy-90245.webp"
+  },
+  {
+    "giftIds": [
       "40756"
     ],
     "name": "Corona Cañita",
     "points": 1,
     "image": "corona-canita-40756.webp"
+  },
+  {
+    "giftIds": [
+      "117049"
+    ],
+    "name": "Corona Sinlife",
+    "points": 1,
+    "image": "corona-sinlife-117049.webp"
   },
   {
     "giftIds": [
@@ -15099,6 +15124,14 @@
   },
   {
     "giftIds": [
+      "63837"
+    ],
+    "name": "Gämzies",
+    "points": 1,
+    "image": "gamzies-63837.webp"
+  },
+  {
+    "giftIds": [
       "40332"
     ],
     "name": "Gashi Grinst",
@@ -15761,6 +15794,14 @@
     "name": "Headphone",
     "points": 1,
     "image": "headphone-10715.webp"
+  },
+  {
+    "giftIds": [
+      "41041"
+    ],
+    "name": "Healing Pal",
+    "points": 1,
+    "image": "healing-pal-41041.webp"
   },
   {
     "giftIds": [
@@ -16461,6 +16502,14 @@
   },
   {
     "giftIds": [
+      "34261"
+    ],
+    "name": "Jennerous",
+    "points": 1,
+    "image": "jennerous-34261.webp"
+  },
+  {
+    "giftIds": [
       "214631"
     ],
     "name": "Jennifer 00",
@@ -16874,6 +16923,14 @@
     "name": "Kapitány Mutat",
     "points": 1,
     "image": "kapitany-mutat-230845.webp"
+  },
+  {
+    "giftIds": [
+      "50264"
+    ],
+    "name": "Kapten Ijal",
+    "points": 1,
+    "image": "kapten-ijal-50264.webp"
   },
   {
     "giftIds": [
@@ -17378,6 +17435,14 @@
     "name": "Kuya Kyaw",
     "points": 1,
     "image": "kuya-kyaw-539363.webp"
+  },
+  {
+    "giftIds": [
+      "1616511"
+    ],
+    "name": "kuya shaO",
+    "points": 1,
+    "image": "kuya-shao-1616511.webp"
   },
   {
     "giftIds": [
@@ -19360,7 +19425,8 @@
   },
   {
     "giftIds": [
-      "5588"
+      "5588",
+      "1614637"
     ],
     "name": "Nasi Lemak",
     "points": 1,
@@ -21139,6 +21205,14 @@
   },
   {
     "giftIds": [
+      "173001"
+    ],
+    "name": "Reina Rosa",
+    "points": 1,
+    "image": "reina-rosa-173001.webp"
+  },
+  {
+    "giftIds": [
       "23328"
     ],
     "name": "Reino de Atlantis",
@@ -21272,6 +21346,14 @@
     "name": "Rije Pelz",
     "points": 1,
     "image": "rije-pelz-58005.webp"
+  },
+  {
+    "giftIds": [
+      "95945"
+    ],
+    "name": "Riri",
+    "points": 1,
+    "image": "riri-95945.webp"
   },
   {
     "giftIds": [
@@ -22293,6 +22375,14 @@
   },
   {
     "giftIds": [
+      "123523"
+    ],
+    "name": "Soy Tico",
+    "points": 1,
+    "image": "soy-tico-123523.webp"
+  },
+  {
+    "giftIds": [
       "1085386"
     ],
     "name": "Soyinsanoh1",
@@ -22507,6 +22597,14 @@
     "name": "Stivencito Aprueba",
     "points": 1,
     "image": "stivencito-aprueba-48912.webp"
+  },
+  {
+    "giftIds": [
+      "20360"
+    ],
+    "name": "STKA Cash",
+    "points": 1,
+    "image": "stka-cash-20360.webp"
   },
   {
     "giftIds": [
@@ -23350,6 +23448,14 @@
   },
   {
     "giftIds": [
+      "148716"
+    ],
+    "name": "Tieniu",
+    "points": 1,
+    "image": "tieniu-148716.webp"
+  },
+  {
+    "giftIds": [
       "42980"
     ],
     "name": "Tiger Labu",
@@ -23678,6 +23784,14 @@
   },
   {
     "giftIds": [
+      "145150"
+    ],
+    "name": "Tubinhas",
+    "points": 1,
+    "image": "tubinhas-145150.webp"
+  },
+  {
+    "giftIds": [
       "15948"
     ],
     "name": "Tulip",
@@ -23739,6 +23853,14 @@
     "name": "TV7 Hilare",
     "points": 1,
     "image": "tv7-hilare-55684.webp"
+  },
+  {
+    "giftIds": [
+      "22842"
+    ],
+    "name": "Tygrysie Czorty",
+    "points": 1,
+    "image": "tygrysie-czorty-22842.webp"
   },
   {
     "giftIds": [
@@ -24372,6 +24494,14 @@
     "name": "Yanek Respect",
     "points": 1,
     "image": "yanek-respect-1363012.webp"
+  },
+  {
+    "giftIds": [
+      "126963"
+    ],
+    "name": "Yaneth",
+    "points": 1,
+    "image": "yaneth-126963.webp"
   },
   {
     "giftIds": [
@@ -25039,6 +25169,14 @@
   },
   {
     "giftIds": [
+      "1527786"
+    ],
+    "name": "Ириска",
+    "points": 1,
+    "image": "gift-1527786.webp"
+  },
+  {
+    "giftIds": [
       "982050"
     ],
     "name": "Ислам",
@@ -25076,6 +25214,14 @@
     "name": "Команда Артема",
     "points": 1,
     "image": "gift-56695.webp"
+  },
+  {
+    "giftIds": [
+      "330232"
+    ],
+    "name": "Корона Мяу",
+    "points": 1,
+    "image": "gift-330232.webp"
   },
   {
     "giftIds": [
@@ -25519,6 +25665,14 @@
   },
   {
     "giftIds": [
+      "346743"
+    ],
+    "name": "Ягодка",
+    "points": 1,
+    "image": "gift-346743.webp"
+  },
+  {
+    "giftIds": [
       "734146"
     ],
     "name": "Яна Искры",
@@ -25532,6 +25686,14 @@
     "name": "נשיקת עומר עמר",
     "points": 1,
     "image": "gift-23266.webp"
+  },
+  {
+    "giftIds": [
+      "416192"
+    ],
+    "name": "آرش کمانکش",
+    "points": 1,
+    "image": "gift-416192.webp"
   },
   {
     "giftIds": [
@@ -25636,6 +25798,14 @@
     "name": "أونلي ضيف",
     "points": 1,
     "image": "gift-658120.webp"
+  },
+  {
+    "giftIds": [
+      "1293290"
+    ],
+    "name": "إبن تونس",
+    "points": 1,
+    "image": "gift-1293290.webp"
   },
   {
     "giftIds": [
@@ -26183,6 +26353,14 @@
   },
   {
     "giftIds": [
+      "135059"
+    ],
+    "name": "دود فراشات",
+    "points": 1,
+    "image": "gift-135059.webp"
+  },
+  {
+    "giftIds": [
       "33144"
     ],
     "name": "دودو الفضائية",
@@ -26372,6 +26550,14 @@
     "name": "شماغ مشاري",
     "points": 1,
     "image": "gift-1361467.webp"
+  },
+  {
+    "giftIds": [
+      "422025"
+    ],
+    "name": "شناوي تاج",
+    "points": 1,
+    "image": "gift-422025.webp"
   },
   {
     "giftIds": [
@@ -28151,6 +28337,14 @@
   },
   {
     "giftIds": [
+      "27433"
+    ],
+    "name": "티디 팸",
+    "points": 1,
+    "image": "gift-27433.webp"
+  },
+  {
+    "giftIds": [
       "28332"
     ],
     "name": "티요닝 파자마",
@@ -29023,6 +29217,14 @@
   },
   {
     "giftIds": [
+      "20389"
+    ],
+    "name": "俏皮丸子",
+    "points": 1,
+    "image": "gift-20389.webp"
+  },
+  {
+    "giftIds": [
       "684114"
     ],
     "name": "倩倩公主",
@@ -29359,6 +29561,14 @@
   },
   {
     "giftIds": [
+      "133414"
+    ],
+    "name": "晴光比心",
+    "points": 1,
+    "image": "gift-133414.webp"
+  },
+  {
+    "giftIds": [
       "997656"
     ],
     "name": "杏鈊瑤",
@@ -29476,6 +29686,14 @@
     "name": "獨寵墨凡",
     "points": 1,
     "image": "gift-30708.webp"
+  },
+  {
+    "giftIds": [
+      "22706"
+    ],
+    "name": "玉米同在",
+    "points": 1,
+    "image": "gift-22706.webp"
   },
   {
     "giftIds": [
@@ -32327,6 +32545,14 @@
   },
   {
     "giftIds": [
+      "1614726"
+    ],
+    "name": "Borneo",
+    "points": 199,
+    "image": "borneo-1614726.webp"
+  },
+  {
+    "giftIds": [
       "1319047"
     ],
     "name": "BRAZY WOOSHINGS",
@@ -32340,6 +32566,14 @@
     "name": "Chada Ansu",
     "points": 199,
     "image": "chada-ansu-1315303.webp"
+  },
+  {
+    "giftIds": [
+      "1614757"
+    ],
+    "name": "Char Kway Teow",
+    "points": 199,
+    "image": "char-kway-teow-1614757.webp"
   },
   {
     "giftIds": [
@@ -32702,6 +32936,14 @@
     "name": "MCQUEEN",
     "points": 199,
     "image": "mcqueen-1319019.webp"
+  },
+  {
+    "giftIds": [
+      "1614750"
+    ],
+    "name": "Minangkabau House",
+    "points": 199,
+    "image": "minangkabau-house-1614750.webp"
   },
   {
     "giftIds": [
@@ -34104,11 +34346,12 @@
   },
   {
     "giftIds": [
+      "13511",
       "62461"
     ],
     "name": "LIVE Pro Badge",
     "points": 350,
-    "image": "live-pro-badge-62461.webp"
+    "image": "live-pro-badge-13511.webp"
   },
   {
     "giftIds": [
@@ -35709,6 +35952,14 @@
     "name": "Lightning your world",
     "points": 1000,
     "image": "lightning-your-world-15106.webp"
+  },
+  {
+    "giftIds": [
+      "13512"
+    ],
+    "name": "LIVE Pro Trophy",
+    "points": 1000,
+    "image": "live-pro-trophy-13512.webp"
   },
   {
     "giftIds": [
@@ -37570,6 +37821,14 @@
   },
   {
     "giftIds": [
+      "16455"
+    ],
+    "name": "Master's Crown",
+    "points": 5000,
+    "image": "master-s-crown-16455.webp"
+  },
+  {
+    "giftIds": [
       "9974"
     ],
     "name": "Moon Bear",
@@ -38518,11 +38777,12 @@
   },
   {
     "giftIds": [
+      "16456",
       "56334"
     ],
     "name": "Gate of Glory",
     "points": 13500,
-    "image": "gate-of-glory-56334.webp"
+    "image": "gate-of-glory-16456.webp"
   },
   {
     "giftIds": [
